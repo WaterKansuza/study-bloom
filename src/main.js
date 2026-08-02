@@ -1,5 +1,6 @@
 // main.js
 
+import "./loader.js";
 import { state } from "./state.js";
 import { render } from "./router.js";
 import { initThemeToggle } from "./pages/changePage.js";
