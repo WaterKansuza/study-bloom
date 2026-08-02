@@ -1,0 +1,46 @@
+body input {
+    width: 100%;
+    max-width: 220px;
+    height: 45px;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1.5px solid var(--text);
+    outline: none;
+    transition: all 0.3s cubic-bezier(0.19, 1, 0.22, 1);
+    box-shadow: 0px 0px 20px -18px;
+}
+
+body input:hover {
+    border: 2px solid lightgrey;
+    box-shadow: 0px 0px 20px -17px;
+}
+
+body input:active {
+    transform: scale(0.95);
+}
+
+body input:focus {
+    border: 2px solid grey;
+}
+
+#fileInput {
+    align-items: center;
+
+    padding-bottom: 1rem;
+    width: 11rem;
+
+    height: 1rem;
+}
+
+.name-input {
+    height: 0.5rem;
+}
+
+.cant-parse {
+    display: inline-grid;
+
+}
+
+.cant-parse .popup-btn {
+    padding-top: 1.5rem;
+}
