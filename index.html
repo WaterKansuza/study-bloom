@@ -2,137 +2,291 @@
 <html lang="vi" data-theme="dark">
 
 <head>
-  <meta charset="UTF-8">
-  <title>StudyBloom 🌸</title>
-  <link rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>🌸</text></svg>">
-  <link rel="stylesheet" href="src/css/style.css">
-  <link rel="stylesheet" href="src/css/themes.css">
-  <link rel="stylesheet" href="src/css/navigation.css">
-  <link rel="stylesheet" href="src/css/popup.css">
-  <link rel="stylesheet" href="src/css/button.css">
-  <link rel="stylesheet" href="src/css/input.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#1F1E1B" id="metaThemeColor" />
+    <meta name="description" content="Study Bloom — Công cụ ôn tập trắc nghiệm offline tối giản" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Study Bloom — Ôn tập trắc nghiệm</title>
+
+    <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+    <link rel="apple-touch-icon" href="./assets/icon.svg" />
+    <link rel="manifest" href="./manifest.json" />
+
+    <!-- KaTeX (Toán học, tự động cache offline qua Service Worker) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css"
+        crossorigin="anonymous" />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <script>
+        // Áp dụng theme sớm tránh chớp sáng khi tải trang
+        (function () {
+            const saved = localStorage.getItem('sb_theme') || 'dark';
+            document.documentElement.setAttribute('data-theme', saved);
+            const meta = document.getElementById('metaThemeColor');
+            if (meta) meta.setAttribute('content', saved === 'dark' ? '#1F1E1B' : '#F5F4EF');
+        })();
+    </script>
 </head>
 
 <body>
-  <div class="custom-loader"></div>
-  <header id="navbar">
-    <section class="top-left">
-      <div class="container">
+    <div class="app-shell">
+        <!-- Top Navigation -->
+        <header class="topbar">
+            <div class="topbar-inner">
+                <a href="#decks" class="brand" id="brandHome" aria-label="Study Bloom">
+                    <span class="brand-icon" aria-hidden="true">
+                        <svg width="22" height="22" viewBox="0 0 32 32" fill="none">
+                            <rect width="32" height="32" rx="10" fill="currentColor" fill-opacity="0.12" />
+                            <path d="M16 7C16 12 20 16 25 16C20 16 16 20 16 25C16 20 12 16 7 16C12 16 16 12 16 7Z"
+                                fill="currentColor" />
+                        </svg>
+                    </span>
+                    <span class="brand-name">Study Bloom</span>
+                </a>
 
-        <span class="nav-left-icon">🌸</span>
+                <nav class="nav-pills" aria-label="Điều hướng chính">
+                    <button class="nav-pill active" data-view="decks">Bộ đề</button>
+                    <button class="nav-pill" data-view="import">Nạp đề</button>
+                    <button class="nav-pill" data-view="dashboard">Thống kê</button>
+                </nav>
 
-        <div class="nav-left-label">
-          <p class="up">Study</p>
-          <p class="down">Bloom</p>
-        </div>
-      </div>
-    </section>
-    <nav class="goto">
+                <div class="topbar-actions">
+                    <span id="offlineBadge" class="offline-badge hidden" title="Đang chạy không cần mạng">Offline</span>
+                    <button id="backupBtn" class="icon-btn" title="Sao lưu / Khôi phục dữ liệu"
+                        aria-label="Sao lưu và khôi phục">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="7 10 12 15 17 10" />
+                            <line x1="12" y1="15" x2="12" y2="3" />
+                        </svg>
+                    </button>
+                    <button id="themeToggle" class="icon-btn" title="Đổi giao diện Sáng / Tối"
+                        aria-label="Đổi giao diện">
+                        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="5" />
+                            <line x1="12" y1="1" x2="12" y2="3" />
+                            <line x1="12" y1="21" x2="12" y2="23" />
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                            <line x1="1" y1="12" x2="3" y2="12" />
+                            <line x1="21" y1="12" x2="23" y2="12" />
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                        </svg>
+                        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </header>
 
-      <button class="nav-button" id="gotoHome" data-page="home">
-        <span class="nav-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            class="lucide lucide-house-icon lucide-house">
-            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
-            <path
-              d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
-          </svg>
-        </span>
-        <span class="nav-label">Home</span>
-      </button>
+        <!-- Main Content -->
+        <main class="main-container">
+            <!-- VIEW 1: DECKS -->
+            <section id="view-decks" class="view active">
+                <div class="section-header">
+                    <div>
+                        <h1>Bộ đề của bạn</h1>
+                        <p class="subtitle">Lưu trực tiếp trên thiết bị, sẵn sàng ôn tập ngay cả khi mất mạng.</p>
+                    </div>
+                    <button id="goImportBtn" class="btn btn-primary">+ Thêm bộ đề</button>
+                </div>
 
-      <button class="nav-button" id="gotoTimer" data-page="timer">
-        <span class="nav-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            class="lucide lucide-clock3-icon lucide-clock-3">
-            <circle cx="12" cy="12" r="10" />
-            <path d="M12 6v6h4" />
-          </svg>
-        </span>
-        <span class="nav-label">Timer</span>
-      </button>
+                <div id="decksGrid" class="decks-grid"></div>
+            </section>
 
-      <button class="nav-button" id="gotoMusic" data-page="music">
-        <span class="nav-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            class="lucide lucide-music-icon lucide-music">
-            <path d="M9 18V5l12-2v13" />
-            <circle cx="6" cy="18" r="3" />
-            <circle cx="18" cy="16" r="3" />
-          </svg>
-        </span>
-        <span class="nav-label">Music</span>
-      </button>
+            <!-- VIEW 2: IMPORT -->
+            <section id="view-import" class="view">
+                <div class="section-header">
+                    <div>
+                        <h1>Nạp bộ câu hỏi mới</h1>
+                        <p class="subtitle">Hỗ trợ file JSON chuẩn hoặc file Word (.docx) tách tự động bằng mẫu / Regex.
+                        </p>
+                    </div>
+                </div>
 
-      <button class="nav-button" id="gotoQuiz" data-page="quiz">
-        <span class="nav-icon">
-          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-            class="lucide lucide-book-open-text-icon lucide-book-open-text">
-            <path d="M12 5v16" />
-            <path d="M16 13h2" />
-            <path d="M16 9h2" />
-            <path
-              d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
-            <path d="M6 13h2" />
-            <path d="M6 9h2" />
-          </svg>
-        </span>
-        <span class="nav-label">Quiz</span>
-      </button>
+                <div class="card import-card">
+                    <div class="form-group">
+                        <label for="deckTitleInput">Tên môn học / Bộ đề</label>
+                        <input type="text" id="deckTitleInput" class="input"
+                            placeholder="Ví dụ: Kiến trúc máy tính - Chương 3" />
+                    </div>
 
-    </nav>
-    <section class="top-right">
+                    <!-- Import Tabs -->
+                    <div class="segmented-control" role="tablist">
+                        <button class="seg-btn active" data-import-tab="word">Từ Word (.docx) / Văn bản</button>
+                        <button class="seg-btn" data-import-tab="json">Từ JSON</button>
+                    </div>
 
-      <div class="btn-light-dark">
-        <button class="btn-icon" id="themeToggle" title="Đổi giao diện">🌙</button>
-      </div>
-      <div class="profile-page"></div>
-    </section>
-  </header>
+                    <!-- TAB WORD / REGEX -->
+                    <div id="import-tab-word" class="import-panel active">
+                        <div class="upload-dropzone" id="wordDropzone">
+                            <input type="file" id="wordFileInput" accept=".docx,.txt" hidden />
+                            <div class="dropzone-content">
+                                <div class="dropzone-icon">📄</div>
+                                <p><strong>Chọn file Word (.docx)</strong> hoặc kéo thả vào đây</p>
+                                <span class="hint">Xử lý 100% trên trình duyệt, hỗ trợ giữ lại bảng biểu trong
+                                    Word</span>
+                            </div>
+                        </div>
 
-  <main>
-    <div class="home-page" id="homePage">
+                        <div class="form-group">
+                            <div class="label-row">
+                                <label for="rawTextInput">Hoặc dán nội dung câu hỏi trực tiếp</label>
+                                <button type="button" id="loadSampleWordBtn" class="link-btn">Điền mẫu thử</button>
+                            </div>
+                            <textarea id="rawTextInput" class="textarea" rows="7"
+                                placeholder="Câu 1: Máy tính điện tử là gì?&#10;A. Thiết bị lưu trữ thông tin&#10;B. Thiết bị số hóa và biến đổi thông tin&#10;C. Thiết bị lưu trữ và xử lý thông tin&#10;D. Thiết bị tạo và biến đổi thông tin&#10;ANSWER: Thiết bị lưu trữ và xử lý thông tin"></textarea>
+                        </div>
 
+                        <!-- Preset & Friendly Mode -->
+                        <div class="preset-box">
+                            <div class="form-group">
+                                <label for="presetSelect">Định dạng nhận diện câu hỏi</label>
+                                <select id="presetSelect" class="select">
+                                    <option value="standard">Mẫu chuẩn: Câu 1: ... A. B. C. D. ANSWER: ...</option>
+                                    <option value="vn-dapan">Mẫu tiếng Việt: Câu 1. ... A. B. C. D. Đáp án: ...</option>
+                                    <option value="en-question">Mẫu tiếng Anh: Question 1: ... A) B) C) D) Answer: ...
+                                    </option>
+                                    <option value="custom-regex">Nâng cao: Tự nhập Regex (hoặc lấy từ AI)</option>
+                                </select>
+                            </div>
+
+                            <!-- Advanced Regex & AI Prompt (Ẩn mặc định cho user không rành IT) -->
+                            <div id="advancedRegexBox" class="advanced-box hidden">
+                                <div class="ai-helper-banner">
+                                    <div>
+                                        <strong>File Word có 400+ câu và định dạng lạ?</strong>
+                                        <p>Chỉ cần lấy 1-2 câu đầu gửi AI để xin 1 dòng Regex, sau đó chạy offline cho
+                                            toàn bộ file.</p>
+                                    </div>
+                                    <button type="button" id="copyAiPromptBtn" class="btn btn-secondary btn-sm">Copy
+                                        Prompt hỏi AI</button>
+                                </div>
+
+                                <div class="regex-inputs">
+                                    <div class="form-group" style="flex: 1;">
+                                        <label for="customRegexInput">Biểu thức Regex (JS)</label>
+                                        <input type="text" id="customRegexInput" class="input mono"
+                                            placeholder="(?<question>[\s\S]*?)A\.(?<optA>[\s\S]*?)..." />
+                                    </div>
+                                    <div class="form-group" style="width: 110px;">
+                                        <label for="customFlagsInput">Flags</label>
+                                        <input type="text" id="customFlagsInput" class="input mono" value="gms" />
+                                    </div>
+                                </div>
+                                <p class="hint">Hỗ trợ named groups: <code>question</code>, <code>optA</code>,
+                                    <code>optB</code>, <code>optC</code>, <code>optD</code>, <code>answer</code> (hoặc 6
+                                    group theo thứ tự).
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="action-row">
+                            <button type="button" id="parseWordBtn" class="btn btn-secondary">Tách & Xem trước câu
+                                hỏi</button>
+                        </div>
+                    </div>
+
+                    <!-- TAB JSON -->
+                    <div id="import-tab-json" class="import-panel">
+                        <div class="upload-dropzone" id="jsonDropzone">
+                            <input type="file" id="jsonFileInput" accept=".json" hidden />
+                            <div class="dropzone-content">
+                                <div class="dropzone-icon">{ }</div>
+                                <p><strong>Chọn file .json</strong> hoặc kéo thả vào đây</p>
+                                <span class="hint">Định dạng mảng câu hỏi
+                                    <code>[{ question, options, answer }]</code></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <div class="label-row">
+                                <label for="jsonTextInput">Hoặc dán nội dung JSON</label>
+                                <button type="button" id="loadSampleJsonBtn" class="link-btn">Xem mẫu JSON</button>
+                            </div>
+                            <textarea id="jsonTextInput" class="textarea mono" rows="7"
+                                placeholder="[{&quot;question&quot;: &quot;...&quot;, &quot;options&quot;: [&quot;A&quot;, &quot;B&quot;, &quot;C&quot;, &quot;D&quot;], &quot;answer&quot;: &quot;A&quot;}]"></textarea>
+                        </div>
+
+                        <div class="action-row">
+                            <button type="button" id="parseJsonBtn" class="btn btn-secondary">Kiểm tra & Xem trước
+                                JSON</button>
+                        </div>
+                    </div>
+
+                    <!-- Live Preview Area -->
+                    <div id="importPreviewArea" class="preview-area hidden">
+                        <div class="preview-header">
+                            <div>
+                                <h3 id="previewSummary">Đã nhận diện 0 câu hỏi</h3>
+                                <p id="previewWarning" class="warning-text hidden"></p>
+                            </div>
+                            <button type="button" id="saveDeckBtn" class="btn btn-primary">Lưu bộ đề này</button>
+                        </div>
+                        <div id="previewList" class="preview-list"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VIEW 3: DASHBOARD -->
+            <section id="view-dashboard" class="view">
+                <div class="section-header">
+                    <div>
+                        <h1>Thống kê ôn tập</h1>
+                        <p class="subtitle">Số lần hoàn thành được tính khi làm trọn vẹn toàn bộ bộ đề.</p>
+                    </div>
+                </div>
+
+                <div id="statsSummaryGrid" class="stats-grid"></div>
+
+                <div class="card chart-card">
+                    <div class="chart-header">
+                        <div>
+                            <h3>Đồ thị điểm số (thang 10)</h3>
+                            <p class="subtitle">Theo dõi sự tiến bộ qua các lần hoàn thành toàn bộ đề</p>
+                        </div>
+                        <select id="chartDeckFilter" class="select select-sm">
+                            <option value="all">Tất cả bộ đề</option>
+                        </select>
+                    </div>
+                    <div id="scoreChartContainer" class="chart-container"></div>
+                </div>
+
+                <div class="card">
+                    <h3 style="margin-bottom: 14px;">Chi tiết theo từng bộ đề</h3>
+                    <div id="deckStatsTable" class="stats-table-wrap"></div>
+                </div>
+            </section>
+
+            <!-- VIEW 4: QUIZ RUNNER -->
+            <section id="view-quiz" class="view">
+                <!-- Rendered dynamically by quiz.js -->
+            </section>
+        </main>
     </div>
 
-    <div class="popup-overlay hidden" id="popupOverlay">
-
+    <!-- Modal: Exam Config / Backup / Confirm -->
+    <div id="modalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+        <div class="modal-card" id="modalContent"></div>
     </div>
 
-    <div class="timer-page" id="timerPage">
+    <!-- Toast -->
+    <div id="toastContainer" class="toast-container" aria-live="polite"></div>
 
-    </div>
+    <!-- Libraries (Cached offline by Service Worker) -->
+    <script src="https://cdn.jsdelivr.net/npm/mammoth@1.13.1/mammoth.browser.min.js" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/auto-render.min.js"
+        crossorigin="anonymous"></script>
 
-    <div class="music-page" id="musicPage">
-
-    </div>
-
-    <div class="quiz-page" id="quizPage">
-
-    </div>
-
-    <div class="inner-quiz" id="innerQuiz">
-
-    </div>
-  </main>
-  <script type="module" src="src/main.js"></script>
-  <!-- Font -->
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-    @import url('https://fonts.googleapis.com/css2?family=Jersey+10&display=swap');
-    @import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double:wght@100..900&display=swap');
-    @import url('https://fonts.googleapis.com/css2?family=Mali:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-    @import url('https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap');
-  </style>
-
-  <footer>
-
-  </footer>
+    <script type="module" src="./js/app.js"></script>
 </body>
 
 </html>

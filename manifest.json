@@ -1,0 +1,19 @@
+{
+    "name": "Study Bloom — Ôn tập trắc nghiệm",
+    "short_name": "Study Bloom",
+    "description": "Công cụ ôn tập trắc nghiệm offline tối giản, hỗ trợ bảng và công thức toán.",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#1F1E1B",
+    "theme_color": "#1F1E1B",
+    "orientation": "any",
+    "icons": [
+        {
+            "src": "./assets/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}

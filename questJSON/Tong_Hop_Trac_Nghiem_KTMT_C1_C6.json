@@ -1,0 +1,3461 @@
+[
+  {
+    "question": "Máy tính điện tử là gì?",
+    "options": [
+      "Thiết bị lưu trữ thông tin",
+      "Thiết bị số hóa và biến đổi thông tin",
+      "Thiết bị lưu trữ và xử lý thông tin",
+      "Thiết bị tạo và biến đổi thông tin"
+    ],
+    "answer": "Thiết bị lưu trữ và xử lý thông tin"
+  },
+  {
+    "question": "Một ví dụ nổi bật của máy tính thế hệ đầu tiên là:",
+    "options": [
+      "ENIAC",
+      "IBM 360",
+      "UNIVAC 1108",
+      "Altair 8800"
+    ],
+    "answer": "ENIAC"
+  },
+  {
+    "question": "Máy tính thế hệ nào bắt đầu sử dụng hệ điều hành",
+    "options": [
+      "Thế hệ 1",
+      "Thế hệ 2",
+      "Thế hệ 3",
+      "Thế hệ 4"
+    ],
+    "answer": "Thế hệ 3"
+  },
+  {
+    "question": "Chức năng cơ bản nào sau đây không phải là công việc mà máy tính thực hiện?",
+    "options": [
+      "Nhận thông tin đầu vào",
+      "Xử lý thông tin theo chương trình được lưu trong bộ nhớ",
+      "Đưa thông tin ra",
+      "Tự động sửa chữa phần cứng khi gặp sự cố"
+    ],
+    "answer": "Tự động sửa chữa phần cứng khi gặp sự cố"
+  },
+  {
+    "question": "Máy tính đầu tiên ENIAC sử dụng linh kiện nào trong số các linh kiện sau?",
+    "options": [
+      "Transistor lưỡng cực",
+      "Transistor trường",
+      "Đèn điện tử",
+      "IC bán dẫn"
+    ],
+    "answer": "Đèn điện tử"
+  },
+  {
+    "question": "Đặc điểm nổi bật của máy tính thế hệ thứ tư là gì?",
+    "options": [
+      "Dùng IC",
+      "Có hệ điều hành dạng DOS",
+      "Sử dụng vi xử lý – Microprocessor",
+      "Kích thước lớn"
+    ],
+    "answer": "Sử dụng vi xử lý – Microprocessor"
+  },
+  {
+    "question": "Các thành phần cơ bản của một máy tính gồm:",
+    "options": [
+      "Bộ nhớ trong, CPU và khối phối ghép vào ra",
+      "Bộ nhớ trong, CPU và thiết bị ngoại vi",
+      "Bộ nhớ trong, CPU, khối phối ghép vào ra và thiết bị ngoại vi",
+      "Bộ nhớ trong, CPU, bộ nhớ ngoài, bộ phối ghép vào ra và thiết bị ngoại vi"
+    ],
+    "answer": "Bộ nhớ trong, CPU, bộ nhớ ngoài, bộ phối ghép vào ra và thiết bị ngoại vi"
+  },
+  {
+    "question": "Một ví dụ về phần dẻo (Firmware) trong máy tính là:",
+    "options": [
+      "Hệ điều hành MS DOS",
+      "Chương trình điều khiển trong ROM BIOS",
+      "Chương trình Driver cho Card màn hình của máy tính",
+      "Phần mềm ứng dụng của người dùng"
+    ],
+    "answer": "Chương trình điều khiển trong ROM BIOS"
+  },
+  {
+    "question": "Việc trao đổi dữ liệu giữa thiết bị ngoại vi và máy tính được thực hiện qua:",
+    "options": [
+      "Một thanh ghi điều khiển",
+      "Một cổng",
+      "Thanh ghi AX",
+      "Thanh ghi cờ"
+    ],
+    "answer": "Một cổng"
+  },
+  {
+    "question": "Phần mềm của máy tính là:",
+    "options": [
+      "Các bộ điều phối thiết bị giúp cho việc ghép nối và ra được thực hiện một cách linh hoạt.",
+      "Cơ cấu trao đổi dữ liệu giữa các thiết bị phần cứng trong máy tính",
+      "Chương trình được cài đặt trong bộ nhớ ROM",
+      "Bộ vi xử lý và các vi mạch hỗ trợ cho nó"
+    ],
+    "answer": "Các bộ điều phối thiết bị giúp cho việc ghép nối và ra được thực hiện một cách linh hoạt."
+  },
+  {
+    "question": "Theo định luật Moore, số lượng transistor trên chip vi xử lý sẽ:",
+    "options": [
+      "Giảm một nửa sau 2 năm",
+      "Tăng gấp đôi sau 2 năm",
+      "Tăng gấp đôi sau 10 năm",
+      "Không thay đổi theo thời gian"
+    ],
+    "answer": "Tăng gấp đôi sau 2 năm"
+  },
+  {
+    "question": "Theo xu hướng từ định luật Moore, kích thước transistor sẽ?",
+    "options": [
+      "Giảm dần",
+      "Tăng dần",
+      "Không thay đổi",
+      "Biến động không xác định"
+    ],
+    "answer": "Giảm dần"
+  },
+  {
+    "question": "Khi số lượng transistor tăng, hiệu năng của vi xử lý sẽ:",
+    "options": [
+      "Giảm",
+      "Tăng",
+      "Không đổi",
+      "Giảm sau một thời gian"
+    ],
+    "answer": "Tăng"
+  },
+  {
+    "question": "Theo định luật Moore, việc tăng số lượng transistor ảnh hưởng thế nào đến giá thành của vi xử lý?",
+    "options": [
+      "Giá tăng",
+      "Giá giảm",
+      "Giá không đổi",
+      "Giá biến động mạnh"
+    ],
+    "answer": "Giá giảm"
+  },
+  {
+    "question": "Một hệ quả của việc thu nhỏ transistor theo định luật Moore là:",
+    "options": [
+      "Tăng điện năng tiêu thụ",
+      "Giảm tốc độ xử lý",
+      "Tăng mật độ transistor trên chip",
+      "Tăng kích thước vi xử lý"
+    ],
+    "answer": "Tăng mật độ transistor trên chip"
+  },
+  {
+    "question": "Hiện nay, kích thước transistor hiện đại được tính bằng đơn vị nào?",
+    "options": [
+      "Micro mét",
+      "Nano mét",
+      "Centi mét",
+      "Mili mét"
+    ],
+    "answer": "Nano mét"
+  },
+  {
+    "question": "Trong các bộ phận sau, bộ phận nào không thuộc bộ xử lý trung tâm:",
+    "options": [
+      "Đơn vị phối ghép vào ra",
+      "Khối số học và logic",
+      "Tập các thanh ghi đa năng",
+      "Khối điều khiển"
+    ],
+    "answer": "Đơn vị phối ghép vào ra"
+  },
+  {
+    "question": "Trong các bộ phận sau, bộ phận nào không thuộc bộ xử lý trung tâm:",
+    "options": [
+      "Bộ nhớ trong",
+      "Khối số học và logic",
+      "Tập các thanh ghi đa năng",
+      "Khối điều khiển để thi hành lệnh một cách tuần tự và tác động lên các mạch chức năng nhằm thi hành lệnh."
+    ],
+    "answer": "Bộ nhớ trong"
+  },
+  {
+    "question": "Thiết bị nào sau đây không phải là thiết bị ngoại vi?",
+    "options": [
+      "Bàn phím (Keyboard)",
+      "Bộ nhớ RAM",
+      "Chuột (Mouse)",
+      "Máy in (Printer)"
+    ],
+    "answer": "Bộ nhớ RAM"
+  },
+  {
+    "question": "Hạn chế lớn nhất của kiến trúc Harvard so với Von Neumann là gì?",
+    "options": [
+      "Truy cập dữ liệu chậm hơn",
+      "Thiết kế phức tạp hơn",
+      "Không hỗ trợ song song",
+      "Không dùng trong hệ nhúng"
+    ],
+    "answer": "Thiết kế phức tạp hơn"
+  },
+  {
+    "question": "Kiến trúc Harvard có thể sử dụng trong CPU hiện đại không?",
+    "options": [
+      "Không bao giờ",
+      "Có, đặc biệt là trong phần xử lý lệnh/dữ liệu riêng biệt",
+      "Chỉ khi không cần tốc độ cao",
+      "Chỉ khi dùng với RAM động"
+    ],
+    "answer": "Có, đặc biệt là trong phần xử lý lệnh/dữ liệu riêng biệt"
+  },
+  {
+    "question": "Điều gì xảy ra nếu trộn kiến trúc Harvard và Von Neumann?",
+    "options": [
+      "Không thể kết hợp",
+      "Tăng tốc độ truy xuất lệnh nhưng giảm bảo mật",
+      "Dẫn đến kiến trúc Harvard biến thể",
+      "Hỏng hệ thống"
+    ],
+    "answer": "Dẫn đến kiến trúc Harvard biến thể"
+  },
+  {
+    "question": "Trong kiến trúc Harvard, khi lệnh được lấy từ bộ nhớ chương trình, dữ liệu được lấy từ đâu?",
+    "options": [
+      "Cùng bộ nhớ chương trình",
+      "ROM",
+      "Bộ nhớ dữ liệu riêng",
+      "Cache"
+    ],
+    "answer": "Bộ nhớ dữ liệu riêng"
+  },
+  {
+    "question": "Trong kiến trúc Harvard, bộ xử lý có thể thực hiện gì cùng lúc?",
+    "options": [
+      "Chỉ đọc dữ liệu",
+      "Chỉ thực hiện lệnh",
+      "Đọc dữ liệu và thực hiện lệnh đồng thời",
+      "Không thể thực hiện thao tác đồng thời"
+    ],
+    "answer": "Đọc dữ liệu và thực hiện lệnh đồng thời"
+  },
+  {
+    "question": "Kiến trúc Harvard có đặc điểm gì nổi bật?",
+    "options": [
+      "Dùng chung bộ nhớ cho lệnh và dữ liệu",
+      "Dùng riêng bộ nhớ cho lệnh và dữ liệu",
+      "Không có bộ nhớ",
+      "Sử dụng hệ thống bus chung"
+    ],
+    "answer": "Dùng riêng bộ nhớ cho lệnh và dữ liệu"
+  },
+  {
+    "question": "Ưu điểm của kiến trúc Harvard so với Von Neumann là gì?",
+    "options": [
+      "Bộ nhớ rẻ hơn",
+      "Truy cập song song lệnh và dữ liệu",
+      "Ít tiêu tốn tài nguyên hơn",
+      "Không có ưu điểm"
+    ],
+    "answer": "Truy cập song song lệnh và dữ liệu"
+  },
+  {
+    "question": "Trong các bộ phận sau, bộ phận nào thuộc bộ xử lý trung tâm:",
+    "options": [
+      "Bộ nhớ trong",
+      "Đơn vị phối ghép vào ra",
+      "Tập các thanh ghi đa năng",
+      "Khối điều khiển Bus hệ thống"
+    ],
+    "answer": "Tập các thanh ghi đa năng"
+  },
+  {
+    "question": "Tại sao bộ nhớ trong của máy tính được gọi là bộ nhớ truy cập ngẫu nhiên?",
+    "options": [
+      "Giá trị các ô nhớ là ngẫu nhiên",
+      "Thời gian truy cập vào một ô nhớ bất kỳ là như nhau",
+      "Bộ nhớ gồm các module có thứ tự sắp xếp ngẫu nhiên",
+      "Thời gian truy cập vào một ô nhớ bất kỳ là ngẫu nhiên"
+    ],
+    "answer": "Thời gian truy cập vào một ô nhớ bất kỳ là như nhau"
+  },
+  {
+    "question": "Tốc độ đồng hồ hệ thống được đo bằng đơn vị gì?",
+    "options": [
+      "Bit/s",
+      "Baud",
+      "Byte",
+      "Hz"
+    ],
+    "answer": "Hz"
+  },
+  {
+    "question": "Người ta đánh giá sự phát triển của máy tính điện tử số qua các giai đoạn dựa vào tiêu chí nào trong các tiêu chí sau đây?",
+    "options": [
+      "Tốc độ tính toán của máy tính",
+      "Mức độ tích hợp của các vi mạch điện tử trong máy tính",
+      "Chức năng của máy tính",
+      "Cả 3 tiêu chí trên"
+    ],
+    "answer": "Cả 3 tiêu chí trên"
+  },
+  {
+    "question": "Chọn một phương án đúng trong các phương án sau:",
+    "options": [
+      "Máy Turing gồm một băng ghi (tape) và một bộ xử lý trung tâm",
+      "Máy Turing gồm một bộ điều khiển trạng thái hữu hạn, một băng ghi, và một đầu đọc ghi",
+      "Máy Turing gồm một bộ xử lý trung tâm và một cơ cấu lưu trữ gồm các IC nhớ",
+      "Máy Turing gồm một đầu đọc ghi, một bộ xử lý trung tâm, và một băng ghi"
+    ],
+    "answer": "Máy Turing gồm một bộ điều khiển trạng thái hữu hạn, một băng ghi, và một đầu đọc ghi"
+  },
+  {
+    "question": "Một trong các nội dung của nguyên lý Von Neumann là:",
+    "options": [
+      "Máy tính có thể hoạt động theo một chương trình đã được lưu trữ",
+      "Máy tính có thể điều khiển mọi hoạt động bằng một chương trình duy nhất",
+      "Bộ nhớ máy tính không thể địa chỉ hóa được",
+      "Mỗi câu lệnh phải có một vùng nhớ chứa địa chỉ lệnh tiếp theo"
+    ],
+    "answer": "Máy tính có thể hoạt động theo một chương trình đã được lưu trữ"
+  },
+  {
+    "question": "Trong các phát biểu sau, phát biểu nào không thuộc nội dung của nguyên lý Von Neumann?",
+    "options": [
+      "Máy tính có thể hoạt động theo một chương trình đã được lưu trữ",
+      "Máy tính sử dụng một bộ đếm chương trình để chỉ ra vị trí câu lệnh kế tiếp",
+      "Bộ nhớ của máy tính được địa chỉ hóa",
+      "Mỗi câu lệnh phải có một vùng nhớ chứa địa chỉ lệnh tiếp theo"
+    ],
+    "answer": "Mỗi câu lệnh phải có một vùng nhớ chứa địa chỉ lệnh tiếp theo"
+  },
+  {
+    "question": "Trong các phát biểu sau, phát biểu nào thuộc nội dung của nguyên lý Von Neumann?",
+    "options": [
+      "Máy tính sử dụng một bộ đếm chương trình để chỉ ra vị trí câu lệnh kế tiếp",
+      "Máy tính có thể điều khiển mọi hoạt động bằng một chương trình duy nhất",
+      "Bộ nhớ máy tính không thể địa chỉ hóa được",
+      "Mỗi câu lệnh phải có một vùng nhớ chứa địa chỉ lệnh tiếp theo"
+    ],
+    "answer": "Máy tính sử dụng một bộ đếm chương trình để chỉ ra vị trí câu lệnh kế tiếp"
+  },
+  {
+    "question": "Theo định luật Moore, số lượng transistor sẽ tăng gấp đôi sau mỗi:",
+    "options": [
+      "6 tháng",
+      "12 tháng",
+      "18 tháng",
+      "24 tháng"
+    ],
+    "answer": "24 tháng"
+  },
+  {
+    "question": "Phát biểu sau đây thuộc nội dung của nguyên lý Von Neumann?",
+    "options": [
+      "Các chương trình chỉ được nạp khi thực hiện",
+      "Máy tính có thể điều khiển mọi hoạt động bằng một chương trình duy nhất",
+      "Bộ nhớ máy tính không thể địa chỉ hóa được",
+      "Bộ nhớ của máy tính được địa chỉ hóa"
+    ],
+    "answer": "Bộ nhớ của máy tính được địa chỉ hóa"
+  },
+  {
+    "question": "Theo nguyên lý Von Neumann, để thay đổi thứ tự các lệnh được thực hiện, ta chỉ cần:",
+    "options": [
+      "Thay đổi nội dung thanh ghi con trỏ lệnh bằng địa chỉ lệnh cần thực hiện tiếp",
+      "Thay đổi nội dung trong vùng nhớ chứa địa chỉ chương trình đang thực hiện",
+      "Thay đổi nội dung thanh ghi mảng mã lệnh",
+      "Thay đổi nội dung thanh ghi mảng dữ liệu"
+    ],
+    "answer": "Thay đổi nội dung thanh ghi con trỏ lệnh bằng địa chỉ lệnh cần thực hiện tiếp"
+  },
+  {
+    "question": "Theo nguyên lý Von Neumann, để truy cập một khối dữ liệu, ta cần:",
+    "options": [
+      "Xác định địa chỉ và trạng thái của khối dữ liệu",
+      "Xác định địa chỉ của khối dữ liệu",
+      "Xác định trạng thái của khối dữ liệu",
+      "Xác định nội dung của khối dữ liệu"
+    ],
+    "answer": "Xác định địa chỉ của khối dữ liệu"
+  },
+  {
+    "question": "Theo nguyên lý Von Neumann, việc cài đặt dữ liệu vào máy tính được thực hiện bằng:",
+    "options": [
+      "Đục lỗ trên băng giấy",
+      "Đục lỗ trên bìa và đưa vào bằng tay",
+      "Xung điện",
+      "Xung điện từ"
+    ],
+    "answer": "Xung điện từ"
+  },
+  {
+    "question": "Máy tính thế hệ thứ nhất sử dụng thành phần điện tử nào?",
+    "options": [
+      "Transistor",
+      "Mạch tích hợp",
+      "Ống chân không (vacuum tube)",
+      "Vi xử lý"
+    ],
+    "answer": "Ống chân không (vacuum tube)"
+  },
+  {
+    "question": "Theo Định luật Moore do Gordon Moore đưa ra, khả năng của máy tính (tức là số lượng bóng bán dẫn trên một chip) sẽ tăng lên gấp đôi sau khoảng thời gian bao lâu với giá thành là như nhau?",
+    "options": [
+      "6 tháng",
+      "12 tháng",
+      "18 tháng",
+      "24 tháng"
+    ],
+    "answer": "24 tháng"
+  },
+  {
+    "question": "Máy tính thế hệ thứ nhất (từ năm 1950 – 1959) được xây dựng dựa trên công nghệ linh kiện chủ yếu nào?",
+    "options": [
+      "Linh kiện bán dẫn rời (như Diode, Transistor).",
+      "Vi mạch cỡ lớn (LSI) và cực lớn (VLSI).",
+      "Bóng điện tử chân không.",
+      "Vi mạch cỡ nhỏ (SSI) và cỡ vừa (MSI)"
+    ],
+    "answer": "Bóng điện tử chân không."
+  },
+  {
+    "question": "Máy tính thế hệ thứ hai (1959 – 1963) được chế tạo dựa trên công nghệ linh kiện chủ yếu nào?",
+    "options": [
+      "Bóng điện tử chân không.",
+      "Vi mạch cỡ lớn (LSI) và cực lớn (VLSI).",
+      "Linh kiện bán dẫn rời (như Diode, Transistor).",
+      "Vi mạch cỡ nhỏ (SSI) và cỡ vừa (MSI)"
+    ],
+    "answer": "Linh kiện bán dẫn rời (như Diode, Transistor)."
+  },
+  {
+    "question": "Bộ mã ASCII mở rộng gồm bao nhiêu kí tự?",
+    "options": [
+      "128",
+      "256",
+      "512",
+      "1024"
+    ],
+    "answer": "256"
+  },
+  {
+    "question": "Bộ mã ASCII cơ sở gồm bao nhiêu kí tự?",
+    "options": [
+      "128",
+      "256",
+      "512",
+      "1024"
+    ],
+    "answer": "128"
+  },
+  {
+    "question": "Bộ mã ASCII cơ sở gồm các kí tự được mã hóa bằng bao nhiêu bit?",
+    "options": [
+      "6 bit",
+      "7 bit",
+      "8 bit",
+      "9 bit"
+    ],
+    "answer": "7 bit"
+  },
+  {
+    "question": "Các kí tự được bổ sung trong bộ mã ASCII mở rộng là các kí tự gì?",
+    "options": [
+      "Kí tự điều khiển",
+      "Kí tự đồ họa",
+      "Kí tự chữ cái",
+      "Kí tự chữ số"
+    ],
+    "answer": "Kí tự đồ họa"
+  },
+  {
+    "question": "Trong số dấu chấm động biểu diễn dạng 32 bit trong máy tính, thành phần dấu có độ dài bao nhiêu bit?",
+    "options": [
+      "1 bit",
+      "2 bit",
+      "3 bit",
+      "5 bit"
+    ],
+    "answer": "1 bit"
+  },
+  {
+    "question": "Trong số dấu chấm động biểu diễn dạng 32 bit trong máy tính, thành phần số mũ có độ dài bao nhiêu bit?",
+    "options": [
+      "6 bit",
+      "7 bit",
+      "8 bit",
+      "9 bit"
+    ],
+    "answer": "8 bit"
+  },
+  {
+    "question": "Trong hệ nhị phân số 11101.11(2) tương ứng với giá trị thập phân nào trong các giá trị sau đây:",
+    "options": [
+      "26,75",
+      "29,75",
+      "29,65",
+      "26,65"
+    ],
+    "answer": "29,75"
+  },
+  {
+    "question": "Trong hệ nhị phân số 10101.11(2) tương ứng với giá trị thập phân nào trong các giá trị sau đây:",
+    "options": [
+      "21.75",
+      "23.75",
+      "21.65",
+      "23.65"
+    ],
+    "answer": "21.75"
+  },
+  {
+    "question": "Trong hệ đếm bát phân, số 235.64(8) tương ứng với giá trị thập phân nào trong các giá trị sau đây:",
+    "options": [
+      "157.8125",
+      "165.8125",
+      "157.825",
+      "165.825"
+    ],
+    "answer": "157.8125"
+  },
+  {
+    "question": "Trong hệ đếm bát phân số 237.64(8) tương ứng với giá trị thập phân nào trong các giá trị sau đây:",
+    "options": [
+      "157.8125",
+      "159.8125",
+      "157.825",
+      "159.825"
+    ],
+    "answer": "159.8125"
+  },
+  {
+    "question": "Trong hệ đếm thập lục phân số 34F5(16) tương ứng với giá trị thập phân nào trong các giá trị sau đây:",
+    "options": [
+      "13557",
+      "15775",
+      "15459",
+      "13267"
+    ],
+    "answer": "13557"
+  },
+  {
+    "question": "Trong hệ đếm thập lục phân (Hexa) số 3CF5(16) tương ứng với giá trị thập phân nào trong các giá trị sau đây:",
+    "options": [
+      "13537",
+      "15725",
+      "15605",
+      "13287"
+    ],
+    "answer": "15605"
+  },
+  {
+    "question": "Số 267(10) tương ứng với giá trị nhị phân nào trong các giá trị sau đây:",
+    "options": [
+      "100001011(2)",
+      "101001011(2)",
+      "100101011(2)",
+      "100101011(2)"
+    ],
+    "answer": "100001011(2)"
+  },
+  {
+    "question": "Số 841(10) tương ứng với giá trị bát phân nào trong các giá trị sau đây:",
+    "options": [
+      "1505(8)",
+      "1511(8)",
+      "1531(8)",
+      "1551(8)"
+    ],
+    "answer": "1511(8)"
+  },
+  {
+    "question": "Tổng hai số nhị phân 1010101(2) và 1101011(2) bằng số nhị phân nào trong các số sau:",
+    "options": [
+      "11000000(2)",
+      "10100000(2)",
+      "10010000(2)",
+      "10001000(2)"
+    ],
+    "answer": "11000000(2)"
+  },
+  {
+    "question": "Tổng hai số nhị phân 1010101(2) và 1100011(2) bằng số nhị phân nào trong các số sau:",
+    "options": [
+      "11000000(2)",
+      "10111000(2)",
+      "10011000(2)",
+      "10001000(2)"
+    ],
+    "answer": "10111000(2)"
+  },
+  {
+    "question": "Tổng hai số nhị phân 1010101(2) và 1101001(2) bằng số nhị phân nào trong các số sau:",
+    "options": [
+      "10011000(2)",
+      "10101000(2)",
+      "10111110(2)",
+      "10111010(2)"
+    ],
+    "answer": "10111110(2)"
+  },
+  {
+    "question": "Kết quả cộng hai số nhị phân 1010111(2) và 1101011(2) bằng số nhị phân nào trong các số sau:",
+    "options": [
+      "10011000(2)",
+      "11000010(2)",
+      "10010000(2)",
+      "10001000(2)"
+    ],
+    "answer": "11000010(2)"
+  },
+  {
+    "question": "Tổng hai số nhị phân 1001101(2) và 1101001(2) bằng số nhị phân nào trong các số sau:",
+    "options": [
+      "10010010(2)",
+      "10100000(2)",
+      "10110110(2)",
+      "10001000(2)"
+    ],
+    "answer": "10110110(2)"
+  },
+  {
+    "question": "Số dấu chấm động A được lưu trữ trong máy tính dưới dạng 32 bit sau: 11001001110100011110100000000000, hỏi số A nhận giá trị nào sau đây:",
+    "options": [
+      "– 0.1101000111101 x 29",
+      "0.1101000111101 x 29",
+      "– 0.1101000111101 x 27",
+      "0.1101000111101 x 27"
+    ],
+    "answer": "– 0.1101000111101 x 29"
+  },
+  {
+    "question": "Số dấu chấm động A được lưu trữ trong máy tính dưới dạng 32 bit sau: 01001000110100011110100000000000, hỏi số A nhận giá trị nào sau đây:",
+    "options": [
+      "– 0.1101000111101 x 26",
+      "– 0.1101000111101 x 28",
+      "0.1101000111101 x 28",
+      "0.1101000111101 x 27"
+    ],
+    "answer": "0.1101000111101 x 28"
+  },
+  {
+    "question": "Số dấu chấm động A được lưu trữ trong máy tính dưới dạng 32 bit sau: 01001000110100010110100000000000, hỏi số A nhận giá trị nào sau đây:",
+    "options": [
+      "– 0.1101000111101 x 27",
+      "0.1101000101101 x 28",
+      "– 0.1101000111101 x 27",
+      "0.1101000101101 x 28"
+    ],
+    "answer": "0.1101000101101 x 28"
+  },
+  {
+    "question": "Số dấu chấm động A được lưu trữ trong máy tính dưới dạng 32 bit sau: 11001011110100011110100000000000, hỏi số A nhận giá trị nào sau đây:",
+    "options": [
+      "– 0.1101000111101 x 211",
+      "– 0.1101000110101 x 210",
+      "0.1101000111101 x 29",
+      "0.1101000111101 x 28"
+    ],
+    "answer": "– 0.1101000111101 x 211"
+  },
+  {
+    "question": "Số dấu chấm động A được lưu trữ trong máy tính dưới dạng 32 bit sau: 01001110110100011110100000000000, hỏi số A nhận giá trị nào sau đây:",
+    "options": [
+      "– 0.1101000111101 x 212",
+      "– 0.1101000110101 x 213",
+      "0.1101000111101 x 214",
+      "0.1101000110101 x 215"
+    ],
+    "answer": "0.1101000111101 x 214"
+  },
+  {
+    "question": "Biểu diễn số (-1) sử dụng thanh ghi 4 bit và mã bù hai?",
+    "options": [
+      "0001",
+      "1100",
+      "1111",
+      "1010"
+    ],
+    "answer": "1111"
+  },
+  {
+    "question": "Biểu diễn số (-8) sử dụng thanh ghi 4 bit và mã bù hai?",
+    "options": [
+      "1000",
+      "1100",
+      "1110",
+      "1010"
+    ],
+    "answer": "1000"
+  },
+  {
+    "question": "Hệ thống biểu diễn mã bù hai có thể biểu diễn số có dấu nào khi dùng thanh ghi 4 bit?",
+    "options": [
+      "-8 đến 8",
+      "-8 đến 7",
+      "0 đến 15",
+      "-15 đến 15"
+    ],
+    "answer": "-8 đến 7"
+  },
+  {
+    "question": "Số 5 biểu diễn bằng thanh ghi 8 bít có giá trị nhị phân là?",
+    "options": [
+      "0000 0101",
+      "0000 1010",
+      "1111 1010",
+      "0000 0011"
+    ],
+    "answer": "0000 0101"
+  },
+  {
+    "question": "Số nào dưới đây được biểu diễn trong hệ thống mã bù hai với 8 bit?",
+    "options": [
+      "-128",
+      "128",
+      "256",
+      "-257"
+    ],
+    "answer": "-128"
+  },
+  {
+    "question": "Hệ thống biểu diễn mã bù hai có thể biểu diễn số nguyên nào khi dùng thanh ghi 8 bit?",
+    "options": [
+      "-127 đến 127",
+      "-128 đến 127",
+      "-255 đến 255",
+      "0 đến 256"
+    ],
+    "answer": "-128 đến 127"
+  },
+  {
+    "question": "Khi biểu diễn số nguyên có dấu theo mã bù 2 số 0 có đặc điểm gì?",
+    "options": [
+      "Được biểu diễn là tất cả các bit đều bằng 0",
+      "Được biểu diễn là tất cả các bit đều bằng 1",
+      "Được biểu diễn là 1 bit dấu bằng 0 và các bit còn lại bằng 1",
+      "Không thể biểu diễn số 0 trong hệ thống này"
+    ],
+    "answer": "Được biểu diễn là tất cả các bit đều bằng 0"
+  },
+  {
+    "question": "Cho biểu diễn dưới dạng IEEE 754 32 bit như sau: 4376 0000 H. Giá trị thập phân của nó là:",
+    "options": [
+      "– 1,921875 x 27",
+      "– 1,921875 x 26",
+      "1,921875 x 27",
+      "1,922875 x 26"
+    ],
+    "answer": "1,921875 x 27"
+  },
+  {
+    "question": "Giá trị -13 khi được biểu diễn bằng thanh ghi 8 bit với mã bù 2 là",
+    "options": [
+      "11110011",
+      "11110010",
+      "11101110",
+      "00001101"
+    ],
+    "answer": "11110011"
+  },
+  {
+    "question": "Biểu diễn số thực A= (- 9.75)10 dưới dạng dấu phẩy động 32 bit theo chuẩn IEEE 754.",
+    "options": [
+      "1100 0010 0001 1100 0000 0000 0000 0000",
+      "1100 0001 0001 1100 0000 0000 0000 0000",
+      "1100 0000 1111 0110 0000 0000 0000 0000",
+      "1100 1010 1111 0110 0000 0000 0000 0000"
+    ],
+    "answer": "1100 0001 0001 1100 0000 0000 0000 0000"
+  },
+  {
+    "question": "Giá trị -23 khi được biểu diễn bằng thanh ghi 8 bit với mã bù 2 là",
+    "options": [
+      "00010111",
+      "11101000",
+      "11101001",
+      "11101100"
+    ],
+    "answer": "11101001"
+  },
+  {
+    "question": "Dải biểu diễn số nguyên không dấu với n bit:",
+    "options": [
+      "0 -> 2n",
+      "0 -> 2n – 1",
+      "-2n​-1 -> 2n",
+      "0 -> 2n-1"
+    ],
+    "answer": "0 -> 2n – 1"
+  },
+  {
+    "question": "Dải biểu diễn số nguyên có dấu (dạng bù hai) với n bit:",
+    "options": [
+      "-2n-1 ​ -> 2n-1 -1",
+      "-2n-1​-1 -> 2n-1",
+      "-2n​-1 -> 2n",
+      "-2n-1 ​ -> 2n-1"
+    ],
+    "answer": "-2n-1 ​ -> 2n-1 -1"
+  },
+  {
+    "question": "Thực hiện phép cộng 2 số nguyên có dấu sau: -71 + (25)",
+    "options": [
+      "10011011",
+      "11010010",
+      "11011010",
+      "10011011"
+    ],
+    "answer": "11010010"
+  },
+  {
+    "question": "Thực hiện phép tính 2 số nguyên có dấu sau: 80+(– 58)",
+    "options": [
+      "10011011",
+      "00010110",
+      "10001011",
+      "00010111"
+    ],
+    "answer": "00010110"
+  },
+  {
+    "question": "Biểu diễn số sau -12.652 sang chuẩn IEEE 754/32 bit",
+    "options": [
+      "C14A0000H",
+      "D14A0000H",
+      "B14C0000H",
+      "A14E0000H"
+    ],
+    "answer": "C14A0000H"
+  },
+  {
+    "question": "Biểu diễn các số thực 371,6875 dưới dạng dấu phẩy động 32 bit theo chuẩn IEEE 754",
+    "options": [
+      "1100 0011 1011 1001 1101 1000 0000 0000",
+      "1101 0011 1011 1001 1101 1000 0000 0000",
+      "1000 0011 1011 1001 1101 1000 0000 0000",
+      "1101 0011 1011 1001 1101 1000 0000 0000"
+    ],
+    "answer": "1100 0011 1011 1001 1101 1000 0000 0000"
+  },
+  {
+    "question": "Tại sao thông tin trong máy tính cần được mã hóa thành số nhị phân?",
+    "options": [
+      "Để làm cho chương trình chạy nhanh hơn.",
+      "Bản chất vật lý của việc biểu diễn thông tin trong mạch điện tử là điện áp, tương ứng với 0 và 1.",
+      "Để giảm dung lượng lưu trữ.",
+      "Để bảo vệ dữ liệu khỏi bị sao chép."
+    ],
+    "answer": "Bản chất vật lý của việc biểu diễn thông tin trong mạch điện tử là điện áp, tương ứng với 0 và 1."
+  },
+  {
+    "question": "Biểu diễn bù 2 của kết quả nhân -4 và -7 (8-bit) là:",
+    "options": [
+      "11100100",
+      "00011100",
+      "11110100",
+      "00011010"
+    ],
+    "answer": "00011100"
+  },
+  {
+    "question": "Khi kết quả phép nhân hai số có dấu bị tràn, xử lý như thế nào?",
+    "options": [
+      "Cắt bỏ bớt bit",
+      "Dừng chương trình",
+      "Sử dụng bit tràn",
+      "Tăng độ dài thanh ghi"
+    ],
+    "answer": "Tăng độ dài thanh ghi"
+  },
+  {
+    "question": "Khi chia số âm cho số dương, phần dư sau chia thường có đặc điểm gì?",
+    "options": [
+      "Dư âm",
+      "Dư dương",
+      "Luôn bằng 0",
+      "Không xác định"
+    ],
+    "answer": "Dư âm"
+  },
+  {
+    "question": "Trong thuật toán Booth, tổ hợp bit nào dẫn đến phép trừ số bị nhân?",
+    "options": [
+      "01",
+      "10",
+      "11",
+      "00"
+    ],
+    "answer": "10"
+  },
+  {
+    "question": "Thuật toán Booth được sử dụng trong nhân số có dấu vì:",
+    "options": [
+      "Giảm số lần cộng/trừ",
+      "Đơn giản hóa phần cứng",
+      "Giúp nhân nhanh hơn số không dấu",
+      "Tăng kích thước thanh ghi"
+    ],
+    "answer": "Giảm số lần cộng/trừ"
+  },
+  {
+    "question": "Trong thuật toán Booth, nếu bit hiện tại và bit thêm đều là 0 hoặc đều là 1, bước tiếp theo là:",
+    "options": [
+      "Cộng số nhân",
+      "Trừ số nhân",
+      "Dịch phải",
+      "Dừng lặp"
+    ],
+    "answer": "Dịch phải"
+  },
+  {
+    "question": "Trong thuật toán Booth, nếu chuỗi bit số nhân là 00011110, thuật toán sẽ thực hiện bao nhiêu phép cộng/trừ?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": "2"
+  },
+  {
+    "question": "Khi nhân hai số âm, kết quả là:",
+    "options": [
+      "Luôn âm",
+      "Dương",
+      "0",
+      "Không xác định"
+    ],
+    "answer": "Dương"
+  },
+  {
+    "question": "Số nào là biểu diễn bù 2 8-bit của -1?",
+    "options": [
+      "11111111",
+      "00000001",
+      "10000001",
+      "01111111"
+    ],
+    "answer": "11111111"
+  },
+  {
+    "question": "Mã bù 2 được sử dụng trong cả phép nhân và chia có dấu vì:",
+    "options": [
+      "Tính đơn giản",
+      "Hỗ trợ phần cứng sẵn có",
+      "Hợp nhất các phép toán cộng/trừ",
+      "Tránh lỗi logic"
+    ],
+    "answer": "Hợp nhất các phép toán cộng/trừ"
+  },
+  {
+    "question": "Cho hai số có dấu: -7 (11111001) và 3 (00000011). Kết quả phép nhân bằng bao nhiêu trong hệ bù 2 8-bit?",
+    "options": [
+      "11111001",
+      "11110111",
+      "11110111",
+      "00010101"
+    ],
+    "answer": "11110111"
+  },
+  {
+    "question": "Khi thực hiện phép chia không phục hồi, nếu phép trừ đầu tiên cho kết quả âm, bước tiếp theo là:",
+    "options": [
+      "Kết thúc phép chia",
+      "Phục hồi lại giá trị ban đầu",
+      "Dịch trái và cộng lại",
+      "Dịch phải và ghi 0 vào thương"
+    ],
+    "answer": "Dịch trái và cộng lại"
+  },
+  {
+    "question": "Trong phép chia số có dấu, nếu số bị chia là âm và số chia là dương, kết quả có dấu như thế nào?",
+    "options": [
+      "Âm",
+      "Dương",
+      "Không xác định",
+      "Tùy theo dư"
+    ],
+    "answer": "Âm"
+  },
+  {
+    "question": "Kết quả nhân của -6 và -5 trong hệ bù 2 8-bit là:",
+    "options": [
+      "11100010",
+      "11111010",
+      "00011110",
+      "00011111"
+    ],
+    "answer": "00011110"
+  },
+  {
+    "question": "Thuật toán Booth hoạt động hiệu quả nhất khi số nhân có dạng:",
+    "options": [
+      "Dạng ngẫu nhiên",
+      "Nhiều số 1 liên tục",
+      "Xen kẽ 0 và 1",
+      "Có nhiều số 0"
+    ],
+    "answer": "Nhiều số 1 liên tục"
+  },
+  {
+    "question": "Trong thuật toán chia phục hồi, nếu sau bước trừ mà kết quả dương, ta làm gì?",
+    "options": [
+      "Phục hồi lại",
+      "Ghi 1 vào thương",
+      "Ghi 0 vào thương",
+      "Kết thúc lặp"
+    ],
+    "answer": "Ghi 1 vào thương"
+  },
+  {
+    "question": "Để nhân 2 số 4-bit có dấu, cần ít nhất bao nhiêu bit để lưu kết quả không bị tràn?",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "8"
+  },
+  {
+    "question": "Khi chia -15 cho -3 trong hệ bù 2 8-bit, thương là:",
+    "options": [
+      "00000101",
+      "11111101",
+      "00000011",
+      "11111111"
+    ],
+    "answer": "00000101"
+  },
+  {
+    "question": "Khi nhân hai số có dấu trong máy tính, nếu chỉ dùng 8 bit lưu kết quả, lỗi phổ biến là:",
+    "options": [
+      "Lỗi dấu",
+      "Lỗi chia",
+      "Tràn số",
+      "Tràn dấu"
+    ],
+    "answer": "Tràn số"
+  },
+  {
+    "question": "Trong cộng số dấu phẩy động, nếu hai số có số mũ khác nhau thì",
+    "options": [
+      "Giữ nguyên số mũ lớn hơn",
+      "Số mũ nhỏ hơn phải tăng lên",
+      "Dịch phần trị của số có số mũ nhỏ hơn",
+      "Bỏ qua số nhỏ hơn"
+    ],
+    "answer": "Số mũ nhỏ hơn phải tăng lên"
+  },
+  {
+    "question": "Sau khi căn chỉnh số mũ và cộng phần trị, bước tiếp theo là:",
+    "options": [
+      "Chuẩn hóa lại kết quả",
+      "Trừ ngược lại số mũ",
+      "Làm tròn xuống",
+      "Không làm gì cả"
+    ],
+    "answer": "Chuẩn hóa lại kết quả"
+  },
+  {
+    "question": "Chuẩn hóa kết quả trong cộng số dấu phẩy động có nghĩa là:",
+    "options": [
+      "Đảm bảo phần trị nằm trong khoảng cho phép",
+      "Đảm bảo phần trị = 0",
+      "Làm phần trị lớn nhất có thể",
+      "Thay đổi số mũ về 0"
+    ],
+    "answer": "Đảm bảo phần trị nằm trong khoảng cho phép"
+  },
+  {
+    "question": "Trong phép chia số có dấu trong máy tính, phần dư có dấu như thế nào?",
+    "options": [
+      "Cùng dấu với số chia",
+      "Cùng dấu với số bị chia",
+      "Luôn dương",
+      "Luôn âm"
+    ],
+    "answer": "Cùng dấu với số bị chia"
+  },
+  {
+    "question": "Giả sử phép chia 15:(-4) trong máy tính theo chuẩn chia số nguyên có dấu, kết quả thương và dư lần lượt là:",
+    "options": [
+      "Thương = -4, dư = -1",
+      "Thương = -3, dư = 3",
+      "Thương = -3, dư = -3",
+      "Thương = 4, dư = -1"
+    ],
+    "answer": "Thương = -3, dư = 3"
+  },
+  {
+    "question": "Trong máy tính, nếu phép chia số dương cho số dương cho kết quả dư khác 0, phần chuẩn hóa thường yêu cầu:",
+    "options": [
+      "Giữ nguyên thương và dư",
+      "Đảo dấu thương, giữ nguyên dư",
+      "Đảo dấu thương và dư",
+      "Giữ nguyên thương, đảo dấu phần dư"
+    ],
+    "answer": "Giữ nguyên thương và dư"
+  },
+  {
+    "question": "Trong máy tính, nếu phép chia số âm cho số âm cho kết quả dư khác 0, phần chuẩn hóa thường yêu cầu:",
+    "options": [
+      "Giữ nguyên thương và dư",
+      "Đảo dấu thương, giữ nguyên dư",
+      "Đảo dấu thương và dư",
+      "Giữ nguyên thương, đảo dấu phần dư"
+    ],
+    "answer": "Giữ nguyên thương, đảo dấu phần dư"
+  },
+  {
+    "question": "Trong máy tính, nếu phép chia số âm cho số dương cho kết quả dư khác 0, phần chuẩn hóa thường yêu cầu:",
+    "options": [
+      "Giữ nguyên thương và dư",
+      "Đảo dấu thương, giữ nguyên dư",
+      "Đảo dấu thương và dư",
+      "Lấy giá trị tuyệt đối dư"
+    ],
+    "answer": "Đảo dấu thương và dư"
+  },
+  {
+    "question": "Trong máy tính, nếu phép chia số dương cho số âm cho kết quả dư khác 0, phần chuẩn hóa thường yêu cầu:",
+    "options": [
+      "Làm tròn thương lên",
+      "Làm tròn thương xuống",
+      "Giữ nguyên thương",
+      "Lấy giá trị tuyệt đối dư"
+    ],
+    "answer": "Giữ nguyên thương"
+  },
+  {
+    "question": "Tại sao cần chuẩn hóa kết quả phép chia số có dấu trong máy tính?",
+    "options": [
+      "Để dễ dàng kiểm tra kết quả",
+      "Để đảm bảo tính nhất quán thương và dư",
+      "Để làm cho phần dư bằng 0",
+      "Để tối ưu bộ nhớ"
+    ],
+    "answer": "Để đảm bảo tính nhất quán thương và dư"
+  },
+  {
+    "question": "Khi chia số dương cho số âm trong máy tính thì kết quả số dư là?",
+    "options": [
+      "Dương",
+      "Âm",
+      "Không xác định",
+      "Phụ thuộc bit nhớ"
+    ],
+    "answer": "Dương"
+  },
+  {
+    "question": "Bảng dưới đây mô tả quá trình thực hiện phép tính nào\n| Các bước thực hiện | C | A | Q |\n| :--- | :--- | :--- | :--- |\n| Giá trị khởi tạo | 0 | 0000 | 1101 |\n| Chu kỳ 1: Do Q0=1. Thực hiện phép cộng A ← A+M. Dịch phải C, A, Q | 0 0 | 1011 0101 | 1101 1110 |\n| Chu kỳ 2: Do Q0=0. Thực hiện dịch phải C, A, Q | 0 | 0010 | 1111 |\n| Chu kỳ 3: Do Q0=1. Thực hiện phép cộng A ← A+M. Dịch phải C, A, Q | 0 0 | 1101 0110 | 1111 1111 |\n| Chu kỳ 4: Do Q0=1. Thực hiện phép cộng A ← A+M. Dịch phải C, A, Q | 1 1 | 0001 1000 | 1111 1111 |",
+    "options": [
+      "11*13",
+      "10*11",
+      "13*10",
+      "-11*13"
+    ],
+    "answer": "11*13"
+  },
+  {
+    "question": "Khi cộng hai số dấu phẩy động, bước đầu tiên cần làm là:",
+    "options": [
+      "Cộng trực tiếp các phần trị (mantissa)",
+      "Cộng trực tiếp các số",
+      "Căn chỉnh lại số mũ (exponent)",
+      "Đổi sang số nguyên"
+    ],
+    "answer": "Căn chỉnh lại số mũ (exponent)"
+  },
+  {
+    "question": "Bước đầu tiên trong thuật toán cộng hoặc trừ số dấu phẩy động là gì?",
+    "options": [
+      "Chuẩn hóa kết quả.",
+      "Kiểm tra số mũ để xác định số mũ chuẩn.",
+      "Cộng hoặc trừ phần định trị.",
+      "Quy đồng phần định trị."
+    ],
+    "answer": "Kiểm tra số mũ để xác định số mũ chuẩn."
+  },
+  {
+    "question": "Cho A= - 0,101. 2-101; B= - 0,1. 2-1000 Kết quả thực hiện phép tính +B là",
+    "options": [
+      "0,10101. 2-100",
+      "0,10101. 2-1000",
+      "1,0101. 2-100",
+      "0,101011. 2-101"
+    ],
+    "answer": "0,10101. 2-100"
+  },
+  {
+    "question": "Cho A= - 0,101. 2-101; B= - 0,1. 2-1000 Kết quả thực hiện phép tính - B là",
+    "options": [
+      "0,10101. 2-100",
+      "0,10111.2-100",
+      "1,0101. 2-100",
+      "0,10101. 2-101"
+    ],
+    "answer": "0,10101. 2-101"
+  },
+  {
+    "question": "Kết quả của phép nhân hai số nguyên nhị phân n bit không dấu có độ dài tối đa là bao nhiêu bit?",
+    "options": [
+      "n bit.",
+      "n+1 bit.",
+      "2n bit.",
+      "2n+1 bit"
+    ],
+    "answer": "2n bit."
+  },
+  {
+    "question": "Phép nhân số nguyên nhị phân không dấu thường được thực hiện dựa trên thuật toán nào?",
+    "options": [
+      "Thuật toán Booth",
+      "Phép trừ liên tiếp",
+      "Cộng và dịch (Add and Shift)",
+      "Chia dần cho"
+    ],
+    "answer": "Cộng và dịch (Add and Shift)"
+  },
+  {
+    "question": "Cho M (số bị nhân) = 0101 (5) và Q (số nhân) = 0011 (3). Sử dụng thuật toán cộng và dịch cho phép nhân không dấu (4-bit), giá trị của (A:Q) sau bước dịch phải đầu tiên là bao nhiêu? (A khởi tạo là 0000, C khởi tạo là 0 và là bit nhớ ra ngoài)",
+    "options": [
+      "A=0000, Q=11101.",
+      "A=0101, Q=00111.",
+      "A=0011, Q=11001.",
+      "A=0010, Q=1001"
+    ],
+    "answer": "A=0010, Q=1001"
+  },
+  {
+    "question": "Cho M (số bị nhân) = 0101 (5) và Q (số nhân) = 0011 (3). Sử dụng thuật toán cộng và dịch cho phép nhân không dấu (4-bit), kết quả cuối cùng (A:Q) là bao nhiêu? (A khởi tạo là 0000, C khởi tạo là 0 và là bit nhớ ra ngoài)",
+    "options": [
+      "A=0000, Q=00001.",
+      "A=0001, Q=11101.",
+      "A=0011, Q=11001.",
+      "A=0000, Q=1111"
+    ],
+    "answer": "A=0000, Q=1111"
+  },
+  {
+    "question": "Trong thuật toán nhân không dấu, nếu bit Q0 là 0, hành động tiếp theo là gì?",
+    "options": [
+      "Cộng số bị nhân vào thanh ghi A",
+      "Báo lỗi tràn số",
+      "Chỉ thực hiện phép dịch phải (Shift Right)",
+      "Dừng thuật toán"
+    ],
+    "answer": "Chỉ thực hiện phép dịch phải (Shift Right)"
+  },
+  {
+    "question": "Thuật toán nào được sử dụng để nhân các số nguyên bù hai (số có dấu) một cách hiệu quả?",
+    "options": [
+      "Thuật toán Cộng và Dịch",
+      "Thuật toán Phục hồi",
+      "Thuật toán Booth",
+      "Thuật toán Euclid"
+    ],
+    "answer": "Thuật toán Booth"
+  },
+  {
+    "question": "Trong thuật toán Booth, thanh ghi Q-1 ban đầu được khởi tạo bằng giá trị nào?",
+    "options": [
+      "1",
+      "0.",
+      "Bit dấu của số nhân",
+      "Bit dấu của số bị nhân"
+    ],
+    "answer": "0."
+  },
+  {
+    "question": "Trong thuật toán Booth, nếu hai bit Q0 Q-1 là 10, hành động tiếp theo là gì?",
+    "options": [
+      "Thực hiện phép trừ A = A - M và sau đó dịch phải A, Q, Q-1",
+      "Thực hiện phép cộng A = A + M và sau đó dịch phải A, Q, Q-1",
+      "Chỉ dịch phải A, Q, Q-1",
+      "Dừng thuật toán và báo lỗi."
+    ],
+    "answer": "Thực hiện phép trừ A = A - M và sau đó dịch phải A, Q, Q-1"
+  },
+  {
+    "question": "Trong thuật toán Booth, phép dịch phải được thực hiện là loại dịch gì để giữ nguyên dấu của các số trong A và Q?",
+    "options": [
+      "Dịch trái logic",
+      "Dịch phải logic",
+      "Dịch trái số học",
+      "Dịch phải số học (Arithmetic Shift Right)"
+    ],
+    "answer": "Dịch phải số học (Arithmetic Shift Right)"
+  },
+  {
+    "question": "Cho M = 1011 (-5) và Q = 1010 (-6). Sử dụng thuật toán Booth (4-bit), giá trị của (A:Q:Q-1) sau chu kỳ thứ 2 là bao nhiêu? (A khởi tạo 0000, Q-1 khởi tạo 0)",
+    "options": [
+      "A=0000, Q=0101, Q-1=0",
+      "A=0010, Q=1010, Q-1=1",
+      "A=0101, Q=1010, Q-1=1",
+      "A=1110, Q=1101, Q-1=0"
+    ],
+    "answer": "A=0010, Q=1010, Q-1=1"
+  },
+  {
+    "question": "Cho M = 1011 (-5) và Q = 1010 (-6). Sử dụng thuật toán Booth (4-bit), kết quả cuối cùng của (A:Q) là bao nhiêu?",
+    "options": [
+      "1011 1010",
+      "1110 1101",
+      "0000 0000",
+      "0001 1110"
+    ],
+    "answer": "0001 1110"
+  },
+  {
+    "question": "Trong thuật toán Booth, nếu Q0Q-1 là 01, hành động tiếp theo là gì?",
+    "options": [
+      "Thực hiện phép trừ A = A - M và sau đó dịch phải A, Q, Q-1.",
+      "Thực hiện phép cộng A = A + M và sau đó dịch phải A, Q, Q-1",
+      "Chỉ dịch phải A, Q, Q-1",
+      "Dừng thuật toán và báo lỗi"
+    ],
+    "answer": "Thực hiện phép cộng A = A + M và sau đó dịch phải A, Q, Q-1"
+  },
+  {
+    "question": "Khi thực hiện phép nhân bằng thuật toán Booth, nếu Q0Q-1 là 00 hoặc 11, điều gì xảy ra?",
+    "options": [
+      "Phép cộng hoặc trừ được thực hiện",
+      "Chỉ thực hiện phép dịch phải số học",
+      "Báo hiệu tràn số",
+      "Thuật toán kết thúc"
+    ],
+    "answer": "Chỉ thực hiện phép dịch phải số học"
+  },
+  {
+    "question": "Phép chia số nguyên nhị phân không dấu có thể được thực hiện dựa trên nguyên tắc cơ bản nào?",
+    "options": [
+      "Cộng và dịch",
+      "Trừ và dịch liên tiếp",
+      "Nhân liên tiếp",
+      "So sánh bit dấu"
+    ],
+    "answer": "Trừ và dịch liên tiếp"
+  },
+  {
+    "question": "Trong thuật toán chia số nguyên không dấu (khôi phục), nếu sau khi trừ A = A - M, giá trị A trở thành âm, hành động tiếp theo là gì?",
+    "options": [
+      "Đặt bit Q0 = 1",
+      "Khôi phục A = A + M và đặt bit Q0 = 0",
+      "Khôi phục A = A + M và đặt bit Q0 = 1",
+      "Dừng thuật toán và báo lỗi"
+    ],
+    "answer": "Khôi phục A = A + M và đặt bit Q0 = 0"
+  },
+  {
+    "question": "Cho Q (số bị chia) = 1001 (9) và M (số chia) = 0011 (3). Sử dụng thuật toán chia không dấu (4-bit) , giá trị của (A:Q) sau chu kỳ thứ 1 là bao nhiêu? (A khởi tạo 0000)",
+    "options": [
+      "A=0000, Q=1001",
+      "A=0001, Q=0010",
+      "A=1110, Q=0010",
+      "A=0001, Q=0010"
+    ],
+    "answer": "A=0001, Q=0010"
+  },
+  {
+    "question": "Bước đầu tiên trong thuật toán chia số nguyên có dấu là gì?",
+    "options": [
+      "Hiệu chỉnh dấu của kết quả.",
+      "Chuyển đổi số bị chia và số chia về thành số dương tương ứng.",
+      "Thực hiện phép chia không dấu",
+      "Kiểm tra tràn số"
+    ],
+    "answer": "Chuyển đổi số bị chia và số chia về thành số dương tương ứng."
+  },
+  {
+    "question": "Nếu số bị chia là dương và số chia là âm, dấu của thương số và số dư sẽ được hiệu chỉnh như thế nào?",
+    "options": [
+      "Thương giữ nguyên, số dư đảo dấu",
+      "Thương đảo dấu, số dư giữ nguyên",
+      "Cả thương và số dư đều đảo dấu",
+      "Cả thương và số dư đều giữ nguyên"
+    ],
+    "answer": "Thương đảo dấu, số dư giữ nguyên"
+  },
+  {
+    "question": "Nếu số bị chia là âm và số chia là dương, theo nguồn tài liệu, dấu của thương số và số dư sẽ được hiệu chỉnh như thế nào?",
+    "options": [
+      "Thương giữ nguyên, số dư đảo dấu",
+      "Thương đảo dấu, số dư giữ nguyên",
+      "Cả thương và số dư đều đảo dấu",
+      "Cả thương và số dư đều giữ nguyên"
+    ],
+    "answer": "Cả thương và số dư đều đảo dấu"
+  },
+  {
+    "question": "Nếu cả số bị chia và số chia đều là âm, theo nguồn tài liệu, dấu của thương số và số dư sẽ được hiệu chỉnh như thế nào?",
+    "options": [
+      "Thương giữ nguyên, số dư đảo dấu",
+      "Thương đảo dấu, số dư giữ nguyên",
+      "Cả thương và số dư đều đảo dấu",
+      "Thương giữ nguyên, số dư đảo dấu"
+    ],
+    "answer": "Thương giữ nguyên, số dư đảo dấu"
+  },
+  {
+    "question": "Cổng AND nhân được mấy tín hiệu đầu vào?",
+    "options": [
+      "Một",
+      "Hai",
+      "Ba",
+      "Hai hoặc nhiều"
+    ],
+    "answer": "Hai hoặc nhiều"
+  },
+  {
+    "question": "Cổng NOR có thể được thiết lập bằng cách:",
+    "options": [
+      "Mắc nối tiếp một cổng OR với một cổng AND",
+      "Mắc nối tiếp một cổng OR với một cổng NOT",
+      "Mắc nối tiếp một cổng AND với một cổng NOT",
+      "Mắc nối tiếp một cổng AND với một cổng AND"
+    ],
+    "answer": "Mắc nối tiếp một cổng OR với một cổng NOT"
+  },
+  {
+    "question": "Cổng NAND có thể được thiết lập bằng cách:",
+    "options": [
+      "Mắc nối tiếp một cổng OR với một cổng NOR",
+      "Mắc nối tiếp một cổng OR với một cổng NOT",
+      "Mắc nối tiếp một cổng AND với một cổng NOT",
+      "Mắc nối tiếp một cổng AND với một cổng NOR"
+    ],
+    "answer": "Mắc nối tiếp một cổng AND với một cổng NOT"
+  },
+  {
+    "question": "Công dụng của cổng OR là:",
+    "options": [
+      "Cộng logic hai hoặc nhiều tín hiệu đầu vào thành một tín hiệu đầu ra và tạo ra kết quả logic phức tạp từ các tín hiệu đơn giản như mạch cộng tín hiệu, mạch điều khiển đóng ngắt....",
+      "Nhân logic hai hoặc nhiều tín hiệu đâu vào thành một tín hiệu đầu ra và tạo ra kết quả logic phức tạp từ các tín hiệu đơn giản như mạch nhân tín hiệu, mạch điều khiển đóng/ngắt.",
+      "Đảo ngược trạng thái tín hiệu đầu vào hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biên,...",
+      "đảo ngược trạng thái của mạch cộng logic hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biến"
+    ],
+    "answer": "Cộng logic hai hoặc nhiều tín hiệu đầu vào thành một tín hiệu đầu ra và tạo ra kết quả logic phức tạp từ các tín hiệu đơn giản như mạch cộng tín hiệu, mạch điều khiển đóng ngắt...."
+  },
+  {
+    "question": "Công dụng của cổng AND là:",
+    "options": [
+      "Cộng logic hai hoặc nhiều tín hiệu đầu vào thành một tín hiệu đầu ra và tạo ra kết quả logic phức tạp từ các tín hiệu đơn giản như mạch cộng tín hiệu, mạch điều khiển đóng ngắt....",
+      "Nhân logic hai hoặc nhiều tín hiệu đâu vào thành một tín hiệu đầu ra và tạo ra kết quả logic phức tạp từ các tín hiệu đơn giản như mạch nhân tín hiệu, mạch điều khiển đóng/ngắt.",
+      "Đảo ngược trạng thái tín hiệu đầu vào hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biên,...",
+      "đảo ngược trạng thái của mạch cộng logic hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biến"
+    ],
+    "answer": "Nhân logic hai hoặc nhiều tín hiệu đâu vào thành một tín hiệu đầu ra và tạo ra kết quả logic phức tạp từ các tín hiệu đơn giản như mạch nhân tín hiệu, mạch điều khiển đóng/ngắt."
+  },
+  {
+    "question": "Công dụng của cổng NOT là:",
+    "options": [
+      "Cộng logic hai hoặc nhiều tín hiệu đầu vào thành một tín hiệu đầu ra và tạo ra kết quả logic phức tạp từ các tín hiệu đơn giản như mạch cộng tín hiệu, mạch điều khiển đóng ngắt....",
+      "Nhân logic hai hoặc nhiều tín hiệu đâu vào thành một tín hiệu đầu ra và tạo ra kết quả logic phức tạp từ các tín hiệu đơn giản như mạch nhân tín hiệu, mạch điều khiển đóng/ngắt.",
+      "Đảo ngược trạng thái tín hiệu đầu vào hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biên,...",
+      "đảo ngược trạng thái của mạch cộng logic hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biến"
+    ],
+    "answer": "Đảo ngược trạng thái tín hiệu đầu vào hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biên,..."
+  },
+  {
+    "question": "Công dụng của cổng NOR là:",
+    "options": [
+      "Cộng logic hai hoặc nhiều tín hiệu đầu vào thành một tín hiệu đầu ra và tạo ra kết quả logic phức tạp từ các tín hiệu đơn giản như mạch cộng tín hiệu, mạch điều khiển đóng ngắt....",
+      "Nhân logic hai hoặc nhiều tín hiệu đâu vào thành một tín hiệu đầu ra và tạo ra kết quả logic phức tạp từ các tín hiệu đơn giản như mạch nhân tín hiệu, mạch điều khiển đóng/ngắt.",
+      "Đảo ngược trạng thái tín hiệu đầu vào hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biên,...",
+      "đảo ngược trạng thái của mạch cộng logic hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biến"
+    ],
+    "answer": "đảo ngược trạng thái của mạch cộng logic hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biến"
+  },
+  {
+    "question": "Công dụng của cổng NAND là:",
+    "options": [
+      "Cộng logic hai hoặc nhiều tín hiệu đầu vào thành một tín hiệu đầu ra và tạo ra kết quả logic phức tạp từ các tín hiệu đơn giản như mạch cộng tín hiệu, mạch điều khiển đóng ngắt....",
+      "Đảo ngược trạng thái của mạch nhân logic hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biến,…",
+      "Đảo ngược trạng thái tín hiệu đầu vào hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biên,...",
+      "đảo ngược trạng thái của mạch cộng logic hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biến"
+    ],
+    "answer": "Đảo ngược trạng thái của mạch nhân logic hoặc điều khiển các tín hiệu logic trong mạch điện tử, mạch cảm biến,…"
+  },
+  {
+    "question": "Hàm logic của cổng OR là:",
+    "options": [
+      "y = x₁ + x₂",
+      "y = x₁ · x₂",
+      "y = ¬(x₁ · x₂)",
+      "y = ¬(x₁ + x₂)"
+    ],
+    "answer": "y = x₁ + x₂"
+  },
+  {
+    "question": "Hàm logic của cổng NOR là:",
+    "options": [
+      "y = x₁ + x₂",
+      "y = x₁ · x₂",
+      "y = ¬(x₁ · x₂)",
+      "y = ¬(x₁ + x₂)"
+    ],
+    "answer": "y = ¬(x₁ + x₂)"
+  },
+  {
+    "question": "Trong đại số Boole, định lý DeMorgan phát biểu rằng đảo của một tích bằng tổng các đảo thành phần. Vậy biểu thức ¬(A·B) tương đương với:",
+    "options": [
+      "A̅ · B̅",
+      "A̅ + B̅",
+      "A + B",
+      "A·B"
+    ],
+    "answer": "A̅ + B̅"
+  },
+  {
+    "question": "Theo luật hấp thụ trong đại số Boole, biểu thức A+AB bằng gì:",
+    "options": [
+      "B",
+      "A+B",
+      "A",
+      "1"
+    ],
+    "answer": "A"
+  },
+  {
+    "question": "Theo luật phân phối trong đại số Boole, biểu thức (A+B)(A+C)có thể rút gọn thành:",
+    "options": [
+      "A+BC",
+      "A+B+C",
+      "AB +C",
+      "ABC"
+    ],
+    "answer": "A+BC"
+  },
+  {
+    "question": "Trong đại số Boole, biểu thức A · A̅ luôn cho kết quả bằng:",
+    "options": [
+      "0",
+      "1",
+      "A̅",
+      "A"
+    ],
+    "answer": "0"
+  },
+  {
+    "question": "Biểu thức A + A̅ · B có thể được rút gọn thành biểu thức nào dưới đây:",
+    "options": [
+      "A",
+      "B",
+      "A + B",
+      "AB"
+    ],
+    "answer": "A + B"
+  },
+  {
+    "question": "Biểu thức Boolean A . (B + C) đơn giản hóa thành:",
+    "options": [
+      "A . B . C",
+      "A + B + C",
+      "A + (B . C)",
+      "A . B + A . C"
+    ],
+    "answer": "A . B + A . C"
+  },
+  {
+    "question": "Ký hiệu dấu tròn (bubble) ở ngõ ra của một cổng logic (ví dụ cổng NAND, NOR) biểu thị chức năng gì?",
+    "options": [
+      "Khuếch đại tín hiệu.",
+      "Thực hiện phép cộng logic.",
+      "Thực hiện đảo mức logic (Inverter).",
+      "Chỉ báo ngõ ra bị lỗi"
+    ],
+    "answer": "Thực hiện đảo mức logic (Inverter)."
+  },
+  {
+    "question": "Bảng Karnaugh 4 biến có tổng cộng bao nhiêu ô?",
+    "options": [
+      "8",
+      "12",
+      "16",
+      "32"
+    ],
+    "answer": "16"
+  },
+  {
+    "question": "Khi nhóm các ô trong bảng Karnaugh, số lượng ô trong một vòng nhóm hợp lệ phải tuân theo quy tắc nào?",
+    "options": [
+      "Là một số chẵn bất kỳ.",
+      "Là một lũy thừa của 2 (1, 2, 4, 8, 16...).",
+      "Là một số lẻ.",
+      "Tùy ý thích của người thiết kế"
+    ],
+    "answer": "Là một lũy thừa của 2 (1, 2, 4, 8, 16...)."
+  },
+  {
+    "question": "Trong bảng Karnaugh 4 biến (A, B, C, D), một vòng nhóm hợp lệ gồm 4 ô liền kề (chứa số 1) sẽ cho ra số hạng tích rút gọn còn lại bao nhiêu biến?",
+    "options": [
+      "1 biến",
+      "2 biến",
+      "3 biến",
+      "4 biến"
+    ],
+    "answer": "2 biến"
+  },
+  {
+    "question": "Khi khoanh nhóm trên bảng Karnaugh, ưu tiên hàng đầu của người thiết kế là gì?",
+    "options": [
+      "Tạo ra càng nhiều nhóm nhỏ càng tốt.",
+      "Ưu tiên tạo các vòng nhóm có số ô lớn nhất có thể để biểu thức gọn nhất.",
+      "Không được nhóm các ô ở rìa bản đồ.",
+      "Chỉ nhóm theo cột dọc"
+    ],
+    "answer": "Ưu tiên tạo các vòng nhóm có số ô lớn nhất có thể để biểu thức gọn nhất."
+  },
+  {
+    "question": "Mạch tổ hợp (Combinational Circuit) có đặc tính cốt lõi nào sau đây?",
+    "options": [
+      "Ngõ ra phụ thuộc vào ngõ vào hiện tại và trạng thái ngõ vào trong quá khứ.",
+      "Luôn cần có xung đồng hồ (Clock) để hoạt động.",
+      "Ngõ ra hoàn toàn tùy thuộc vào tổ hợp các trạng thái ngõ vào tại chính thời điểm đó.",
+      "Bắt buộc phải chứa phần tử nhớ (như Flip-Flop)"
+    ],
+    "answer": "Ngõ ra hoàn toàn tùy thuộc vào tổ hợp các trạng thái ngõ vào tại chính thời điểm đó."
+  },
+  {
+    "question": "Mạch nửa cộng (Half-Adder) dùng để thực hiện chức năng gì?",
+    "options": [
+      "Cộng 2 bit nhị phân.",
+      "Cộng 3 bit nhị phân.",
+      "Trừ 2 bit nhị phân.",
+      "So sánh 2 bit nhị phân"
+    ],
+    "answer": "Cộng 2 bit nhị phân."
+  },
+  {
+    "question": "Mạch toàn cộng (Full-Adder) khác biệt với mạch nửa cộng (Half-Adder) ở điểm nào?",
+    "options": [
+      "Có thêm ngõ ra mượn (Borrow).",
+      "Có thêm ngõ vào số nhớ (Carry in - Cin).",
+      "Không có ngõ ra Tổng (Sum).",
+      "Có thể thực hiện phép nhân nhị phân"
+    ],
+    "answer": "Có thêm ngõ vào số nhớ (Carry in - Cin)."
+  },
+  {
+    "question": "Mạch đa hợp (Multiplexer - MUX) thực hiện chức năng nào dưới đây?",
+    "options": [
+      "Phân kênh dữ liệu từ 1 ngõ vào ra nhiều ngõ ra.",
+      "Lựa chọn 1 ngõ vào trong số nhiều ngõ vào để truyền dữ liệu tới 1 ngõ ra duy nhất.",
+      "Giải mã nhị phân sang LED 7 đoạn.",
+      "Chuyển tín hiệu tương tự sang tín hiệu số"
+    ],
+    "answer": "Lựa chọn 1 ngõ vào trong số nhiều ngõ vào để truyền dữ liệu tới 1 ngõ ra duy nhất."
+  },
+  {
+    "question": "Để thiết kế một mạch MUX 4-to-1 (4 ngõ vào dữ liệu I0, I1, I2, I3), người ta cần dùng bao nhiêu bit chọn kênh (Select inputs)?",
+    "options": [
+      "1 bit",
+      "2 bit",
+      "3 bit",
+      "4 bit"
+    ],
+    "answer": "2 bit"
+  },
+  {
+    "question": "Mạch giải đa hợp (Demultiplexer - DEMUX) thực hiện chức năng gì?",
+    "options": [
+      "Chuyển dữ liệu từ 1 ngõ vào tới 1 ngõ ra tương ứng trong số nhiều ngõ ra dựa trên mã chọn kênh.",
+      "Gộp nhiều đường truyền thành một đường duy nhất.",
+      "Cộng các tín hiệu nhị phân.",
+      "Mã hóa bàn phím thập phân sang BCD."
+    ],
+    "answer": "Chuyển dữ liệu từ 1 ngõ vào tới 1 ngõ ra tương ứng trong số nhiều ngõ ra dựa trên mã chọn kênh."
+  },
+  {
+    "question": "Một mạch giải mã (Decoder) cơ bản có N bit ngõ vào thì sẽ có tối đa bao nhiêu ngõ ra?",
+    "options": [
+      "N ngõ ra",
+      "N^2 ngõ ra",
+      "2N ngõ ra",
+      "2^N ngõ ra"
+    ],
+    "answer": "2N ngõ ra"
+  },
+  {
+    "question": "Chức năng của bộ vi xử lý trong máy tính là gì?",
+    "options": [
+      "Điều khiển hoạt động của các thiết bị ngoại vi",
+      "Đọc dữ liệu từ bộ nhớ, xử lý theo từng câu lệnh và ghi kết quả vào bộ nhớ hay thiết bị ngoại vi",
+      "Đọc dữ liệu từ các thiết bị ngoại vi và ghi vào bộ nhớ",
+      "Đọc dữ liệu từ các thiết bị ngoại vi và ghi vào bộ nhớ"
+    ],
+    "answer": "Đọc dữ liệu từ bộ nhớ, xử lý theo từng câu lệnh và ghi kết quả vào bộ nhớ hay thiết bị ngoại vi"
+  },
+  {
+    "question": "Các bộ vi xử lý 80x86 được cấu thành từ các khối cơ bản nào?",
+    "options": [
+      "EU, BIU, AU và CU",
+      "EU, BIU, AU và IU",
+      "ALU, AU, IU và CU",
+      "ALU, IU, CU và EU"
+    ],
+    "answer": "EU, BIU, AU và IU"
+  },
+  {
+    "question": "Thành phần nào sau đây không phải là một bộ phận của bộ vi xử lý?",
+    "options": [
+      "ALU",
+      "CU",
+      "Các thanh ghi",
+      "Bus hệ thống"
+    ],
+    "answer": "Bus hệ thống"
+  },
+  {
+    "question": "Khối EU trong bộ vi xử lý gồm các thành phần nào?",
+    "options": [
+      "ALU, CU và các thanh ghi",
+      "ALU, CU và hàng nhận lệnh",
+      "ALU và hàng nhận lệnh",
+      "ALU và CU"
+    ],
+    "answer": "ALU, CU và các thanh ghi"
+  },
+  {
+    "question": "Chức năng của khối EU trong bộ vi xử lý là gì?",
+    "options": [
+      "Nhận lệnh",
+      "Thực hiện lệnh",
+      "Giải mã lệnh",
+      "Biên dịch lệnh"
+    ],
+    "answer": "Thực hiện lệnh"
+  },
+  {
+    "question": "Bộ vi xử lý 32 bit có:",
+    "options": [
+      "32 thanh ghi",
+      "32 thiết bị vào ra",
+      "32 Megabyte RAM",
+      "Các thanh ghi và Bus 32 bit"
+    ],
+    "answer": "Các thanh ghi và Bus 32 bit"
+  },
+  {
+    "question": "Các bộ vi xử lý kiểu CISC có đặc điểm là:",
+    "options": [
+      "Có số lượng các lệnh ít hơn so với các bộ vi xử lý kiểu RISC",
+      "Sử dụng nhiều RAM hơn so với các bộ vi xử lý kiểu RISC",
+      "Có tốc độ đồng hồ trung bình",
+      "Sử dụng các lệnh có kích thước khác nhau"
+    ],
+    "answer": "Sử dụng các lệnh có kích thước khác nhau"
+  },
+  {
+    "question": "Các bộ vi xử lý kiểu RISC điển hình có đặc điểm là:",
+    "options": [
+      "Có các bộ nhớ Cache với dung lượng lớn hơn so với các bộ vi xử lý kiểu CISC",
+      "Có ít thanh ghi hơn so với các bộ vi xử lý kiểu CISC",
+      "Kém tin cậy hơn so với các bộ vi xử lý kiểu CISC",
+      "Thường thực hiện mỗi lệnh trong một xung nhịp Clock"
+    ],
+    "answer": "Thường thực hiện mỗi lệnh trong một xung nhịp Clock"
+  },
+  {
+    "question": "Khối địa chỉ trong bộ xử lý 80286 được viết tắt là gì?",
+    "options": [
+      "ALU",
+      "AU",
+      "EU",
+      "IU"
+    ],
+    "answer": "AU"
+  },
+  {
+    "question": "Khối thực hiện lệnh trong bộ xử lý 80286 được viết tắt là gì?",
+    "options": [
+      "ALU",
+      "AU",
+      "EU",
+      "IU"
+    ],
+    "answer": "EU"
+  },
+  {
+    "question": "Đơn vị lệnh trong bộ xử lý 80286 được viết tắt là gì?",
+    "options": [
+      "ALU",
+      "AU",
+      "EU",
+      "IU"
+    ],
+    "answer": "IU"
+  },
+  {
+    "question": "Khối tính toán số học-logic trong bộ xử lý 80286 được viết tắt là gì?",
+    "options": [
+      "ALU",
+      "AU",
+      "EU",
+      "IU"
+    ],
+    "answer": "ALU"
+  },
+  {
+    "question": "Trong hệ vi xử lý, đối với bộ xử lý 80286 thì kênh địa chỉ có hướng như thế nào?",
+    "options": [
+      "Là kênh đường ra",
+      "Là kênh đường vào",
+      "Là kênh hai chiều",
+      "Không cố định, tuỳ thuộc vào cấu trúc của hệ vi xử lý"
+    ],
+    "answer": "Là kênh đường ra"
+  },
+  {
+    "question": "Bộ vi xử lý 8086 là bộ vi xử lý bao nhiêu bit?",
+    "options": [
+      "8 bit",
+      "16 bit",
+      "32 bit",
+      "64 bit"
+    ],
+    "answer": "16 bit"
+  },
+  {
+    "question": "Trong hệ vi xử lý, đối với bộ xử lý 80286 thì kênh dữ liệu có hướng như thế nào?",
+    "options": [
+      "Là kênh đường ra",
+      "Là kênh đường vào",
+      "Là kênh hai chiều",
+      "Không xác định, tuỳ thuộc vào cấu trúc của hệ vi xử lý"
+    ],
+    "answer": "Là kênh hai chiều"
+  },
+  {
+    "question": "Trong hệ vi xử lý, đối với bộ xử lý 80286 thì kênh điều khiển có hướng như thế nào?",
+    "options": [
+      "Là kênh đường ra",
+      "Là kênh đường vào",
+      "Là kênh hai chiều",
+      "Không xác định, tuỳ thuộc vào từng tín hiệu điều khiển"
+    ],
+    "answer": "Không xác định, tuỳ thuộc vào từng tín hiệu điều khiển"
+  },
+  {
+    "question": "Tất cả các thanh ghi và đường truyền dữ liệu trong 80286 có độ dài bao nhiêu?",
+    "options": [
+      "8 bit",
+      "16 bit",
+      "24 bit",
+      "32 bit"
+    ],
+    "answer": "16 bit"
+  },
+  {
+    "question": "Không gian nhớ thực tối đa mà bộ vi xử lý 80286 có thể quản lý được là bao nhiêu?",
+    "options": [
+      "8 MB",
+      "12 MB",
+      "16 MB",
+      "24 MB"
+    ],
+    "answer": "16 MB"
+  },
+  {
+    "question": "Số đường địa chỉ trong 80286 là bao nhiêu?",
+    "options": [
+      "8",
+      "12",
+      "16",
+      "24"
+    ],
+    "answer": "24"
+  },
+  {
+    "question": "Tần số đồng hồ cực đại của 80286 là bao nhiêu?",
+    "options": [
+      "12 MHz",
+      "16 MHz",
+      "24 MHz",
+      "32 MHz"
+    ],
+    "answer": "12 MHz"
+  },
+  {
+    "question": "Cơ chế xử lý đường ống (pipeline) của bộ vi xử lý 80286 có tác dụng gì?",
+    "options": [
+      "Làm tăng tốc độ truy cập bộ nhớ RAM",
+      "Làm tăng tốc độ truy cập bộ nhớ ROM",
+      "Cho phép truy cập đồng thời cả ROM và RAM",
+      "Cho phép bộ vi xử lý tận dụng thời gian thực hiện lệnh trước để đọc lệnh tiếp theo từ bộ nhớ*"
+    ],
+    "answer": "Cho phép bộ vi xử lý tận dụng thời gian thực hiện lệnh trước để đọc lệnh tiếp theo từ bộ nhớ*"
+  },
+  {
+    "question": "Chức năng của vi mạch 8284 là:",
+    "options": [
+      "Tạo tín hiệu Reset bộ vi xử lý",
+      "Tạo tín hiệu xung nhịp đồng hồ",
+      "Tạo tín hiệu điều khiển hệ thống Bus",
+      "Tạo tín hiệu điều khiển hệ thống vào ra"
+    ],
+    "answer": "Tạo tín hiệu xung nhịp đồng hồ"
+  },
+  {
+    "question": "Bộ vi xử lý 8086 có bao nhiêu thanh ghi 8 bit?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": "8"
+  },
+  {
+    "question": "Tốc độ đồng hồ của một máy tính có thể đạt giá trị khoảng:",
+    "options": [
+      "500 Hz",
+      "500 KHz",
+      "500 MHz",
+      "500 GHz"
+    ],
+    "answer": "500 MHz"
+  },
+  {
+    "question": "Tốc độ truy nhập của các thanh ghi so với bộ nhớ RAM thì:",
+    "options": [
+      "Nhanh hơn",
+      "Chậm hơn",
+      "Xấp xỉ nhau",
+      "Không so sánh được"
+    ],
+    "answer": "Nhanh hơn"
+  },
+  {
+    "question": "Khi muốn đọc lệnh tiếp theo từ ROM thì trước hết nội dung thanh ghi nào cần tăng lên?",
+    "options": [
+      "IP",
+      "IP và SI",
+      "DI",
+      "SP"
+    ],
+    "answer": "IP"
+  },
+  {
+    "question": "Thanh ghi nào trong các thanh ghi sau đây thuộc nhóm thanh ghi con trỏ:",
+    "options": [
+      "DI",
+      "CX",
+      "DS",
+      "BP"
+    ],
+    "answer": "BP"
+  },
+  {
+    "question": "Thanh ghi nào trong các thanh ghi sau đây thuộc nhóm thanh ghi chỉ số:",
+    "options": [
+      "DI",
+      "CX",
+      "DS",
+      "BP"
+    ],
+    "answer": "DI"
+  },
+  {
+    "question": "Thanh ghi nào trong các thanh ghi sau đây thuộc nhóm thanh ghi dữ liệu:",
+    "options": [
+      "DI",
+      "DX",
+      "DS",
+      "BP"
+    ],
+    "answer": "DX"
+  },
+  {
+    "question": "Thanh ghi nào trong các thanh ghi sau đây thuộc nhóm thanh ghi đoạn:",
+    "options": [
+      "DI",
+      "CX",
+      "DS",
+      "BP"
+    ],
+    "answer": "DS"
+  },
+  {
+    "question": "Thanh ghi nào trong các thanh ghi sau đây là thanh ghi đếm?",
+    "options": [
+      "DI",
+      "CS",
+      "IP",
+      "CX"
+    ],
+    "answer": "CX"
+  },
+  {
+    "question": "Thanh ghi nào trong các thanh ghi sau đây là thanh ghi đoạn ngăn xếp?",
+    "options": [
+      "SP",
+      "CS",
+      "SS",
+      "DS"
+    ],
+    "answer": "SS"
+  },
+  {
+    "question": "Thanh ghi nào trong các thanh ghi sau đây là thanh ghi chỉ số nguồn?",
+    "options": [
+      "SI",
+      "CS",
+      "DI",
+      "SP"
+    ],
+    "answer": "SI"
+  },
+  {
+    "question": "Thanh ghi nào trong các thanh ghi sau đây là thanh ghi chỉ số đích:",
+    "options": [
+      "DI",
+      "SI",
+      "DS",
+      "IP"
+    ],
+    "answer": "DI"
+  },
+  {
+    "question": "Thanh ghi nào trong các thanh ghi sau đây là thanh ghi con trỏ ngăn xếp?",
+    "options": [
+      "SI",
+      "SP",
+      "IP",
+      "SS"
+    ],
+    "answer": "SP"
+  },
+  {
+    "question": "Thanh ghi IP cho biết thông tin gì?",
+    "options": [
+      "Địa chỉ bắt đầu của đoạn chương trình hiện hành trong bộ nhớ",
+      "Địa chỉ segment của lệnh kế tiếp sẽ được thực hiện",
+      "Địa chỉ offset của lệnh kế tiếp sẽ được thực hiện",
+      "Địa chỉ dữ liệu dạng chuỗi phục vụ cho chương trình hiện hành"
+    ],
+    "answer": "Địa chỉ offset của lệnh kế tiếp sẽ được thực hiện"
+  },
+  {
+    "question": "Thanh ghi CS cho biết thông tin gì?",
+    "options": [
+      "Địa chỉ bắt đầu của đoạn chương trình hiện hành trong bộ nhớ",
+      "Địa chỉ bắt đầu của đoạn dữ liệu phục vụ cho chương trình hiện hành",
+      "Địa chỉ bắt đầu của đoạn ngăn xếp trong bộ nhớ",
+      "Địa chỉ dữ liệu dạng chuỗi phục vụ cho chương trình hiện hành"
+    ],
+    "answer": "Địa chỉ bắt đầu của đoạn chương trình hiện hành trong bộ nhớ"
+  },
+  {
+    "question": "Thanh ghi DS cho biết thông tin gì?",
+    "options": [
+      "Địa chỉ bắt đầu của đoạn chương trình hiện hành trong bộ nhớ",
+      "Địa chỉ bắt đầu của đoạn dữ liệu chứa các biến của chương trình hiện hành",
+      "Địa chỉ bắt đầu của đoạn ngăn xếp trong bộ nhớ",
+      "Địa chỉ dữ liệu dạng chuỗi phục vụ cho chương trình hiện hành"
+    ],
+    "answer": "Địa chỉ bắt đầu của đoạn dữ liệu chứa các biến của chương trình hiện hành"
+  },
+  {
+    "question": "Thanh ghi SS cho biết thông tin gì?",
+    "options": [
+      "Địa chỉ bắt đầu của đoạn chương trình hiện hành trong bộ nhớ",
+      "Địa chỉ bắt đầu của đoạn dữ liệu phục vụ cho chương trình hiện hành",
+      "Địa chỉ bắt đầu của đoạn ngăn xếp trong bộ nhớ",
+      "Địa chỉ dữ liệu dạng chuỗi phục vụ cho chương trình hiện hành"
+    ],
+    "answer": "Địa chỉ bắt đầu của đoạn ngăn xếp trong bộ nhớ"
+  },
+  {
+    "question": "Thanh ghi ES cho biết thông tin gì?",
+    "options": [
+      "Địa chỉ bắt đầu của đoạn chương trình hiện hành trong bộ nhớ",
+      "Địa chỉ kết thúc của đoạn dữ liệu phục vụ cho chương trình hiện hành",
+      "Địa chỉ bắt đầu của đoạn ngăn xếp trong bộ nhớ",
+      "Địa chỉ đoạn dữ liệu mở rộng phục vụ cho chương trình hiện hành"
+    ],
+    "answer": "Địa chỉ đoạn dữ liệu mở rộng phục vụ cho chương trình hiện hành"
+  },
+  {
+    "question": "Cặp thanh ghi CS:IP cho biết thông tin gì?",
+    "options": [
+      "Địa chỉ bắt đầu của đoạn dữ liệu dành cho chương trình hiện hành trong bộ nhớ",
+      "Địa chỉ của lệnh vừa được thực hiện",
+      "Địa chỉ của lệnh kế tiếp sẽ được thực hiện",
+      "Địa chỉ bắt đầu của đoạn ngăn xếp trong bộ nhớ"
+    ],
+    "answer": "Địa chỉ của lệnh kế tiếp sẽ được thực hiện"
+  },
+  {
+    "question": "Đặc điểm của chế độ MIN đối với bộ vi xử lý 8086 là:",
+    "options": [
+      "CPU tự phát ra các tín hiệu điều khiển cho hệ thống Bus",
+      "CPU chỉ phát ra các tín hiệu trạng thái tới chip điều khiển Bus",
+      "CPU đồng thời phát ra tín hiệu điều khiển tới cả Bus và chip điều khiển Bus",
+      "CPU phát ra tín hiệu trạng thái tới chip điều khiển Bus trước, sau đó phát tín hiệu điều khiển các Bus sau"
+    ],
+    "answer": "CPU tự phát ra các tín hiệu điều khiển cho hệ thống Bus"
+  },
+  {
+    "question": "Đặc điểm của chế độ MAX đối với bộ vi xử lý 8086 là:",
+    "options": [
+      "CPU tự phát ra các tín hiệu điều khiển cho các Bus",
+      "CPU chỉ phát ra các tín hiệu trạng thái tới chíp điều khiển Bus",
+      "CPU đồng thời phát ra tín hiệu điều khiển tới cả Bus và chíp điều khiển Bus",
+      "CPU phát ra tín hiệu trạng thái tới chíp điều khiển Bus trước, sau đó phát tín hiệu điều khiển các Bus sau"
+    ],
+    "answer": "CPU chỉ phát ra các tín hiệu trạng thái tới chíp điều khiển Bus"
+  },
+  {
+    "question": "Khi gặp một ngắt, bộ vi xử lý thực hiện như thế nào?",
+    "options": [
+      "Chạy hết chương trình đang thực hiện dở rồi phục vụ ngắt",
+      "Bỏ qua lệnh đang thực hiện và quay ra phục vụ ngắt ngay lập tức nếu ngắt là hợp lệ",
+      "Thực hiện xong lệnh đang thực hiện dở rồi quay ra phục vụ ngắt nêu ngắt là hợp lệ",
+      "Bỏ qua ngắt nếu bộ vi xử lý đang thực hiện dở một chương trình khác"
+    ],
+    "answer": "Thực hiện xong lệnh đang thực hiện dở rồi quay ra phục vụ ngắt nêu ngắt là hợp lệ"
+  },
+  {
+    "question": "Sau khi thực hiện xong chương trình con phục vụ ngắt, bộ vi xử lý thực hiện như thế nào?",
+    "options": [
+      "Trở về thực hiện tiếp chương trình đã bị gián đoạn do ngắt",
+      "Khởi động lại chương trình đã bị gián đoạn do ngắt",
+      "Khởi động lại máy tính để thực hiện lại chương trình đã bị gián đoạn do ngắt",
+      "Trở về thực hiện lại câu lệnh trước khi có ngắt"
+    ],
+    "answer": "Trở về thực hiện tiếp chương trình đã bị gián đoạn do ngắt"
+  },
+  {
+    "question": "Địa chỉ quay về chương trình chính từ chương trình con phục vụ ngắt được lưu vào đâu trước khi chương trình con phục vụ ngắt được thực hiện?",
+    "options": [
+      "Bảng vectơ ngắt",
+      "Vùng nhớ dành riêng cho chương trình",
+      "Vùng nhớ ngăn xếp",
+      "Cặp thanh ghi CS:IP"
+    ],
+    "answer": "Vùng nhớ ngăn xếp"
+  },
+  {
+    "question": "Ngắt mà được gọi bởi một lệnh trong chương trình ngôn ngữ máy thì được gọi là ngắt gì trong các loại ngắt sau đây:",
+    "options": [
+      "Ngắt cứng che được bằng cờ ngắt",
+      "Ngắt cứng không che được bằng cờ ngắt",
+      "Ngắt mềm",
+      "Ngoại lệ phát sinh từ chính CPU"
+    ],
+    "answer": "Ngắt mềm"
+  },
+  {
+    "question": "Ngắt phát sinh từ thiết bị ngoại vi thì được gọi là ngắt gì trong các loại ngắt sau đây:",
+    "options": [
+      "Ngắt cứng che được bằng cờ ngắt",
+      "Ngắt cứng không che được bằng cờ ngắt",
+      "Ngắt mềm",
+      "Ngoại lệ phát sinh từ chính CPU"
+    ],
+    "answer": "Ngắt cứng che được bằng cờ ngắt"
+  },
+  {
+    "question": "Ngắt phát sinh do hỏng hóc phần cứng nghiêm trọng thì được gọi là ngắt gì trong các loại ngắt sau đây:",
+    "options": [
+      "Ngắt cứng che được bằng cờ ngắt",
+      "Ngắt cứng không che được bằng cờ ngắt",
+      "Ngắt mềm",
+      "Ngoại lệ phát sinh từ chính CPU"
+    ],
+    "answer": "Ngắt cứng không che được bằng cờ ngắt"
+  },
+  {
+    "question": "Ngắt phát sinh do lỗi chia cho 0 trong chương trình thì được gọi là ngắt gì trong các loại ngắt sau đây:",
+    "options": [
+      "Ngắt cứng che được bằng cờ ngắt",
+      "Ngắt cứng không che được bằng cờ ngắt",
+      "Ngắt mềm",
+      "Ngoại lệ phát sinh từ chính CPU"
+    ],
+    "answer": "Ngoại lệ phát sinh từ chính CPU"
+  },
+  {
+    "question": "Ngắt phát sinh do tràn bộ nhớ của bộ đồng xử lý thì được gọi là ngắt gì trong các loại ngắt sau đây:",
+    "options": [
+      "Ngắt cứng che được bằng cờ ngắt",
+      "Ngắt cứng không che được bằng cờ ngắt",
+      "Ngắt mềm",
+      "Ngoại lệ phát sinh từ chính CPU"
+    ],
+    "answer": "Ngoại lệ phát sinh từ chính CPU"
+  },
+  {
+    "question": "Ngắt phát sinh do mã toán không hợp lệ thì được gọi là ngắt gì trong các loại ngắt sau đây:",
+    "options": [
+      "Ngắt cứng che được bằng cờ ngắt",
+      "Ngắt cứng không che được bằng cờ ngắt",
+      "Ngắt mềm",
+      "Ngoại lệ phát sinh từ chính CPU"
+    ],
+    "answer": "Ngoại lệ phát sinh từ chính CPU"
+  },
+  {
+    "question": "DMA là viết tắt của:",
+    "options": [
+      "Direct Management Access",
+      "Direct Memory Application Access",
+      "Direct Memory Access",
+      "Direct Mainboard Administration"
+    ],
+    "answer": "Direct Memory Access"
+  },
+  {
+    "question": "Tốc độ đồng hồ của một máy tính có thể đạt giá trị khoảng:",
+    "options": [
+      "500 Hz",
+      "500 KHz",
+      "500 MHz",
+      "500 GHz"
+    ],
+    "answer": "500 MHz"
+  },
+  {
+    "question": "Khi chương trình con được gọi, địa chỉ quay về được cất vào:",
+    "options": [
+      "Ngăn xếp",
+      "Thanh ghi con trỏ ngăn xếp",
+      "Cặp thanh ghi CS:IP",
+      "Bộ đếm chương trình"
+    ],
+    "answer": "Ngăn xếp"
+  },
+  {
+    "question": "Thông thường khi một chương trình con phục vụ ngắt được thực hiện xong:",
+    "options": [
+      "Bộ vi xử lý phải được khởi động lại",
+      "Một yêu cầu ngắt xuất hiện",
+      "Chương trình bị tạm dừng sẽ được tiếp tục thực hiện",
+      "Hệ thống bị dừng (Halt)"
+    ],
+    "answer": "Chương trình bị tạm dừng sẽ được tiếp tục thực hiện"
+  },
+  {
+    "question": "Một tín hiệu vào của bộ vi xử lý làm cho nó tạm dừng chương trình đang thực hiện thì được gọi là:",
+    "options": [
+      "Nghỉ (Break)",
+      "Ngắt (Interrupt)",
+      "Dừng (Stop)",
+      "Đợi (Wait)"
+    ],
+    "answer": "Ngắt (Interrupt)"
+  },
+  {
+    "question": "Các ngắt mà bộ vi xử lý có thể bỏ qua được gọi là:",
+    "options": [
+      "Ưu tiên cao",
+      "Có thể che được",
+      "Nhiều mức",
+      "Không thể bị che"
+    ],
+    "answer": "Có thể che được"
+  },
+  {
+    "question": "Nguyên tắc hoạt động chung của bộ nhớ cache là gì?",
+    "options": [
+      "Truy cập tuần tự các khối nhớ",
+      "Dự đoán lệnh CPU sẽ cần và nạp vào cache trước",
+      "Sử dụng địa chỉ vật lý để truy cập trực tiếp",
+      "Trao đổi dữ liệu theo byte"
+    ],
+    "answer": "Dự đoán lệnh CPU sẽ cần và nạp vào cache trước"
+  },
+  {
+    "question": "Nguyên lý cục bộ hóa tham chiếu bộ nhớ (locality of memory reference) là cơ sở cho hoạt động của bộ nhớ nào",
+    "options": [
+      "Bộ nhớ chính",
+      "Bộ nhớ ngoài",
+      "Bộ nhớ cache",
+      "Tập các thanh ghi"
+    ],
+    "answer": "Bộ nhớ cache"
+  },
+  {
+    "question": "Tốc độ truy cập của bộ nhớ cache so với bộ nhớ chính là",
+    "options": [
+      "Chậm hơn nhiều",
+      "Phụ thuộc vào loại dữ liệu",
+      "Nhanh hơn nhiều",
+      "Bằng nhau"
+    ],
+    "answer": "Nhanh hơn nhiều"
+  },
+  {
+    "question": "Bộ nhớ cache được đặt ở vị trí nào trong hệ thống máy tính?",
+    "options": [
+      "Giữa bộ nhớ ngoài và bộ nhớ chính",
+      "Bên trong CPU",
+      "Giữa CPU và bộ nhớ chính",
+      "Giữa CPU và bộ nhớ ngoài"
+    ],
+    "answer": "Giữa CPU và bộ nhớ chính"
+  },
+  {
+    "question": "Bộ nhớ cache thường được xây dựng từ công nghệ nào?",
+    "options": [
+      "Đĩa từ",
+      "Đĩa quang",
+      "Băng từ",
+      "Bộ nhớ bán dẫn tốc độ cao"
+    ],
+    "answer": "Bộ nhớ bán dẫn tốc độ cao"
+  },
+  {
+    "question": "Dung lượng của bộ nhớ cache so với ổ cứng là:",
+    "options": [
+      "Lớn hơn nhiều",
+      "Bằng nhau",
+      "Rất nhỏ",
+      "Tương đương"
+    ],
+    "answer": "Rất nhỏ"
+  },
+  {
+    "question": "Đơn vị trao đổi dữ liệu giữa CPU và bộ nhớ cache là gì?",
+    "options": [
+      "Từ nhớ",
+      "Khối nhớ",
+      "Byte",
+      "Bit"
+    ],
+    "answer": "Từ nhớ"
+  },
+  {
+    "question": "Đơn vị trao đổi dữ liệu giữa bộ nhớ cache và bộ nhớ chính là gì?",
+    "options": [
+      "Từ nhớ",
+      "Khối nhớ",
+      "Byte",
+      "Bit"
+    ],
+    "answer": "Khối nhớ"
+  },
+  {
+    "question": "Thuật ngữ \"Cache Miss\" mô tả điều gì?",
+    "options": [
+      "Dữ liệu yêu cầu đã có sẵn trong cache",
+      "Dữ liệu yêu cầu không có trong cache",
+      "Tốc độ truy cập cache cao",
+      "Dữ liệu được đọc từ bộ nhớ chính"
+    ],
+    "answer": "Dữ liệu yêu cầu không có trong cache"
+  },
+  {
+    "question": "Khi CPU yêu cầu một nội dung từ bộ nhớ, thao tác đầu tiên mà CPU thực hiện liên quan đến cache là gì?",
+    "options": [
+      ".Đọc dữ liệu trực tiếp từ bộ nhớ chính",
+      "Kiểm tra dữ liệu đó có trong cache hay không",
+      "Phát tín hiệu ngắt cho cache",
+      "Ghi dữ liệu vào cache"
+    ],
+    "answer": "Kiểm tra dữ liệu đó có trong cache hay không"
+  },
+  {
+    "question": "Nếu xảy ra Cache Miss, thao tác tiếp theo mà hệ thống thực hiện là gì?",
+    "options": [
+      "Dừng hoạt động",
+      "Đọc dữ liệu trực tiếp từ bộ nhớ chính đến CPU",
+      "Đọc Block nhớ chứa dữ liệu từ bộ nhớ chính vào cache",
+      "Xóa toàn bộ nội dung cache"
+    ],
+    "answer": "Đọc Block nhớ chứa dữ liệu từ bộ nhớ chính vào cache"
+  },
+  {
+    "question": "Thuật ngữ \"Cache HIT\" mô tả điều gì?",
+    "options": [
+      "Dữ liệu yêu cầu không có trong cache",
+      "Dữ liệu yêu cầu đã có sẵn trong cache",
+      "Lỗi khi truy cập cache",
+      "Dữ liệu được ghi vào cache"
+    ],
+    "answer": "Dữ liệu yêu cầu đã có sẵn trong cache"
+  },
+  {
+    "question": "Nếu xảy ra Cache Miss, thao tác tiếp theo mà hệ thống thực hiện là gì?",
+    "options": [
+      "Dừng hoạt động",
+      "Đọc dữ liệu trực tiếp từ bộ nhớ chính đến CPU",
+      "Đọc Block nhớ chứa dữ liệu từ bộ nhớ chính vào cache",
+      "Xóa toàn bộ nội dung cache"
+    ],
+    "answer": "Đọc Block nhớ chứa dữ liệu từ bộ nhớ chính vào cache"
+  },
+  {
+    "question": "Thành phần địa chỉ nào giúp CPU phân biệt các Block khi đưa vào trong Cache?",
+    "options": [
+      "Địa chỉ WORD",
+      "Địa chỉ LINE",
+      "Địa chỉ TAG",
+      "Địa chỉ SET"
+    ],
+    "answer": "Địa chỉ TAG"
+  },
+  {
+    "question": "Phương pháp ánh xạ nào mà mỗi Block của bộ nhớ chính chỉ có thể đặt vào một Line cụ thể trong cache?",
+    "options": [
+      "Ánh xạ trực tiếp (Direct mapping)",
+      "Ánh xạ liên kết toàn phần (Fully Associative mapping)",
+      "Ánh xạ liên kết tập hợp (Set-Associative mapping)",
+      "Ánh xạ ngẫu nhiên"
+    ],
+    "answer": "Ánh xạ trực tiếp (Direct mapping)"
+  },
+  {
+    "question": "Trong phương pháp ánh xạ trực tiếp, địa chỉ bộ nhớ chính được chia thành các trường nào?",
+    "options": [
+      "TAG, SET, WORD",
+      "TAG, LINE, WORD",
+      "TAG, BLOCK, OFFSET",
+      "SET, WORD"
+    ],
+    "answer": "TAG, LINE, WORD"
+  },
+  {
+    "question": "Trong phương pháp ánh xạ trực tiếp, trường LINE trong địa chỉ bộ nhớ chính dùng để xác định điều gì?",
+    "options": [
+      "Vị trí của từ nhớ trong Block",
+      "Block nào của bộ nhớ chính đang nằm trong cache",
+      "Line cụ thể trong cache mà Block sẽ được ánh xạ tới",
+      "Kích thước của Block"
+    ],
+    "answer": "Line cụ thể trong cache mà Block sẽ được ánh xạ tới"
+  },
+  {
+    "question": "Trong phương pháp ánh xạ trực tiếp, trường TAG trong địa chỉ bộ nhớ chính dùng để xác định điều gì?",
+    "options": [
+      "Vị trí của từ nhớ trong Block",
+      "Block nào của bộ nhớ chính đang nằm trong cache",
+      "Line cụ thể trong cache mà Block sẽ được ánh xạ tới",
+      "Kích thước của Block"
+    ],
+    "answer": "Block nào của bộ nhớ chính đang nằm trong cache"
+  },
+  {
+    "question": "Giả sử bộ nhớ chính có 16 từ nhớ, mỗi Block 2 từ nhớ. Cache có dung lượng 8 từ nhớ. Số bit địa chỉ bộ nhớ chính n là bao nhiêu?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "answer": "4"
+  },
+  {
+    "question": "Giả sử bộ nhớ chính có 32 từ nhớ, mỗi Block 5 từ nhớ. Cache có dung lượng 17 từ nhớ. Số bit cho trường LINE (r) là bao nhiêu theo phương pháp ánh xạ trực tiếp?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": "Đề lỗi số liệu (kích thước Block 5 và Cache 17 không phải lũy thừa của 2)"
+  },
+  {
+    "question": "Giả sử bộ nhớ chính có 32 từ nhớ, mỗi Block 5 từ nhớ. Cache có dung lượng 17 từ nhớ. Số bit cho trường TAG (s) là bao nhiêu theo phương pháp ánh xạ liên kết toàn phần?",
+    "options": [
+      "27",
+      "28",
+      "29",
+      "30"
+    ],
+    "answer": "Đề lỗi số liệu (kích thước Block 5 và Cache 17 không phải lũy thừa của 2)"
+  },
+  {
+    "question": "Không gian địa chỉ bộ nhớ chính = 64 MB. Dung lượng bộ nhớ cache là 64 KB. Kích thước Line (Block) = 64 byte. Xác định số bit của các trường địa chỉ ánh xạ trực tiếp",
+    "options": [
+      "Tag:10 Line:10 Word: 6",
+      "Tag:10 Line:11 Word: 5",
+      "Tag:11 Line:10 Word: 6",
+      "Tag:11 Line:10 Word: 5"
+    ],
+    "answer": "Tag:10 Line:10 Word: 6"
+  },
+  {
+    "question": "Không gian địa chỉ bộ nhớ chính = 64 MB. Dung lượng bộ nhớ cache là 64 KB. Kích thước Line (Block) = 64 byte. Xác định số bit của các trường địa chỉ ánh xạ liên kết toàn phần?",
+    "options": [
+      "Tag:19 Word: 6",
+      "Tag: 20 Word: 6",
+      "Tag: 21 Word: 5",
+      "Tag: 21 Word: 6"
+    ],
+    "answer": "Tag: 20 Word: 6"
+  },
+  {
+    "question": "Cho không gian địa chỉ bộ nhớ 4GB, dung lượng bộ nhớ Cache là 256KB, kích thước line là 32 byte. Xác định số bit của trường địa chỉ theo ánh xạ trực tiếp?",
+    "options": [
+      "Tag: 14 Line: 13 Word: 5",
+      "Tag: 14 Line:13 Word: 6",
+      "Tag: 13 Line:14 Word: 5",
+      "Tag: 13 Line:14 Word: 6"
+    ],
+    "answer": "Tag: 14 Line: 13 Word: 5"
+  },
+  {
+    "question": "Cho không gian địa chỉ bộ nhớ 4GB, dung lượng bộ nhớ Cache là 256KB, kích thước line là 32 byte. Xác định số bit của trường địa chỉ theo ánh xạ liên kết toàn phần?",
+    "options": [
+      "Tag: 27 Word: 5",
+      "Tag: 26 Word: 6",
+      "Tag: 27 Word: 6"
+    ],
+    "answer": "Tag: 27 Word: 5"
+  },
+  {
+    "question": "Cho không gian địa chỉ bộ nhớ 4GB, dung lượng bộ nhớ Cache là 256KB, kích thước line là 32 byte. Xác định số bit của trường địa chỉ theo ánh xạ liên kết tập hợp 4 line?",
+    "options": [
+      "Tag: 16 Set: 11 Word: 5",
+      "Tag: 16 Set: 10 Word: 6",
+      "Tag: 15 Set: 12 Word: 6",
+      "Tag: 14 Set: 13 Word: 5"
+    ],
+    "answer": "Tag: 16 Set: 11 Word: 5"
+  },
+  {
+    "question": "Phương pháp ánh xạ nào cho phép một Block của bộ nhớ chính có thể đặt ở bất kỳ vị trí (Line) nào trong cache",
+    "options": [
+      "Ánh xạ trực tiếp",
+      "Ánh xạ liên kết toàn phần",
+      "Ánh xạ liên kết tập hợp",
+      "Ánh xạ ngẫu nhiên"
+    ],
+    "answer": "Ánh xạ liên kết toàn phần"
+  },
+  {
+    "question": "Trong phương pháp ánh xạ liên kết toàn phần, địa chỉ bộ nhớ chính được chia thành các trường nào?",
+    "options": [
+      "TAG, SET, WORD",
+      "TAG, LINE, WORD",
+      "TAG, WORD",
+      "SET, WORD"
+    ],
+    "answer": "TAG, WORD"
+  },
+  {
+    "question": "Đặc điểm nào sau đây KHÔNG phải là đặc điểm của ánh xạ liên kết toàn phần?",
+    "options": [
+      "Kích thước bộ so sánh lớn",
+      "Tốc độ giảm (do bộ so sánh phức tạp)",
+      "Xác suất cache hit thấp",
+      "Cần một thuật toán thay thế khi cache đầy"
+    ],
+    "answer": "Xác suất cache hit thấp"
+  },
+  {
+    "question": "Phương pháp ánh xạ liên kết tập hợp (Set-Associative) là sự kết hợp của hai phương pháp nào?",
+    "options": [
+      "Trực tiếp và Ngẫu nhiên",
+      "Trực tiếp và Liên kết toàn phần",
+      "Liên kết toàn phần và Ngẫu nhiên",
+      "Trực tiếp và Block"
+    ],
+    "answer": "Trực tiếp và Liên kết toàn phần"
+  },
+  {
+    "question": "Trong phương pháp ánh xạ liên kết tập hợp, nếu số line trong mỗi set (k) bằng 1, thì phương pháp này tương đương với phương pháp nào?",
+    "options": [
+      "Ánh xạ trực tiếp",
+      "Ánh xạ liên kết toàn phần",
+      "Ánh xạ ngẫu nhiên",
+      "Ánh xạ Block"
+    ],
+    "answer": "Ánh xạ trực tiếp"
+  },
+  {
+    "question": "Giả sử không gian địa chỉ bộ nhớ là 4GB, dung lượng cache 256KB, kích thước block 32 byte, cache tổ chức theo ánh xạ liên kết tập hợp với 8 line/set. số bit địa chỉ bộ nhớ chính (n) là bao nhiêu?",
+    "options": [
+      "26 (bit)",
+      "32 (bit)",
+      "30 (bit)",
+      "28 (bit)"
+    ],
+    "answer": "32 (bit)"
+  },
+  {
+    "question": "Giả sử không gian địa chỉ bộ nhớ là 4GB, dung lượng cache 256KB, kích thước block 32 byte, cache tổ chức theo ánh xạ liên kết tập hợp với 8 line/set, kích thước block 32 byte tương ứng với bao nhiêu bit cho trường WORD ?",
+    "options": [
+      "4 (bit)",
+      "5 (bit)",
+      "8 (bit)",
+      "32 (bit)"
+    ],
+    "answer": "5 (bit)"
+  },
+  {
+    "question": "Giả sử không gian địa chỉ bộ nhớ là 4GB, dung lượng cache 256KB, kích thước block 32 byte, cache tổ chức theo ánh xạ liên kết tập hợp với 8 line/set số bit cho trường TAG (s-d) là bao nhiêu?",
+    "options": [
+      "11 (bit)",
+      "13 (bit)",
+      "16 (bit)",
+      "17 (bit)"
+    ],
+    "answer": "17 (bit)"
+  },
+  {
+    "question": "Một máy tính có bộ nhớ chính 32 bit địa chỉ hóa byte, cache 128KB tổ chức theo ánh xạ liên kết tập hợp 4 line/set, có 1024 set; kích thước Block là 32 byte. Số bit địa chỉ bộ nhớ chính (n) là bao nhiêu?",
+    "options": [
+      "17 (bit)",
+      "32 (bit)",
+      "10 (bit)",
+      "4 (bit)"
+    ],
+    "answer": "32 (bit)"
+  },
+  {
+    "question": "Một máy tính có bộ nhớ chính 32 bit địa chỉ hóa byte, cache 128KB tổ chức theo ánh xạ liên kết tập hợp 4 line/set, có 1024 set; kích thước Block là 32 byte, tương ứng với bao nhiêu bit cho trường WORD (w)?",
+    "options": [
+      "4 (bit)",
+      "5 (bit)",
+      "8 (bit)",
+      "10 (bit)"
+    ],
+    "answer": "5 (bit)"
+  },
+  {
+    "question": "Một máy tính có bộ nhớ chính 32 bit địa chỉ hóa byte, cache 128KB tổ chức theo ánh xạ liên kết tập hợp 4 line/set, có 1024 set;, số bit cho trường SET (d) là bao nhiêu?",
+    "options": [
+      "4 (bit)",
+      "10 (bit)",
+      "12 (bit)",
+      "17 (bit)"
+    ],
+    "answer": "10 (bit)"
+  },
+  {
+    "question": "Một máy tính có bộ nhớ chính 32 bit địa chỉ hóa byte, cache 128KB tổ chức theo ánh xạ liên kết tập hợp 4 line/set, có 1024 set; địa chỉ bộ nhớ 003D02AF (H) được ánh xạ vào Set nào trong cache? (Chuyển địa chỉ sang nhị phân và xác định trường SET).",
+    "options": [
+      "Set 5",
+      "Set 10",
+      "Set 15",
+      "Set 2A (H)"
+    ],
+    "answer": "Set 2A (H)"
+  },
+  {
+    "question": "Phương pháp ánh xạ cache nào có bộ so sánh lớn nhất và phức tạp nhất?",
+    "options": [
+      "Ánh xạ trực tiếp",
+      "Ánh xạ liên kết toàn phần",
+      "Ánh xạ liên kết tập hợp (với k nhỏ)",
+      "Ánh xạ liên kết tập hợp (với k lớn)"
+    ],
+    "answer": "Ánh xạ liên kết toàn phần"
+  },
+  {
+    "question": "Phương pháp ánh xạ cache nào có xác suất cache hit cao nhất?",
+    "options": [
+      "Ánh xạ trực tiếp",
+      "Ánh xạ liên kết toàn phần",
+      "Ánh xạ liên kết tập hợp (với k nhỏ)",
+      "Ánh xạ trực tiếp và Liên kết toàn phần có xác suất hit bằng nhau"
+    ],
+    "answer": "Ánh xạ liên kết toàn phần"
+  },
+  {
+    "question": "Đối với bộ nhớ ROM, phát biểu nào sau đây là sai:",
+    "options": [
+      "Có tất cả 5 loại ROM",
+      "Là loại bộ nhớ khả biến",
+      "Là nơi chứa các chương trình hệ thống (BIOS)",
+      "Là nơi chứa các vi chương trình"
+    ],
+    "answer": "Là loại bộ nhớ khả biến"
+  },
+  {
+    "question": "Đối với bộ nhớ RAM, phát biểu nào sau đây là sai:",
+    "options": [
+      "Là loại bộ nhớ không khả biến",
+      "Là nơi lưu giữ thông tin tạm thời",
+      "Có hai loại RAM",
+      "Là bộ nhớ đọc/ghi tuỳ ý"
+    ],
+    "answer": "Là loại bộ nhớ không khả biến"
+  },
+  {
+    "question": "Đối với bộ nhớ RAM, phát biểu nào sau đây là đúng:",
+    "options": [
+      "Là loại bộ nhớ không khả biến",
+      "RAM là viết tắt của: Read Access Memory",
+      "SRAM được chế tạo từ các tụ điện",
+      "Là nơi lưu giữ thông tin mà máy tính đang xử lý"
+    ],
+    "answer": "Là nơi lưu giữ thông tin mà máy tính đang xử lý"
+  },
+  {
+    "question": "Cho chip nhớ SRAM có dung lượng 64K x 4 bit, phát biểu nào sau đây là đúng",
+    "options": [
+      "Các đường địa chỉ là: A0 -> A15",
+      "Các đường dữ liệu là: D0 -> D15",
+      "Các đường dữ liệu là: A0 -> A3",
+      "Các đường dữ liệu là: D1 -> D8"
+    ],
+    "answer": "Các đường địa chỉ là: A0 -> A15"
+  },
+  {
+    "question": "Trong các bộ nhớ bán dẫn, có những phương pháp cơ bản nào để mở rộng dung lượng bộ nhớ?",
+    "options": [
+      "Thiết kế tăng tốc độ truy cập và giảm giá thành mỗi bit.",
+      "Thiết kế tăng độ dài từ nhớ và thiết kế tăng số lượng từ nhớ, hoặc kết hợp cả hai cách này.",
+      "Sử dụng bộ nhớ cache và bộ nhớ ảo.",
+      "Giảm số lượng chân địa chỉ và tăng số lượng chân dữ liệu."
+    ],
+    "answer": "Thiết kế tăng độ dài từ nhớ và thiết kế tăng số lượng từ nhớ, hoặc kết hợp cả hai cách này."
+  },
+  {
+    "question": "Để thiết kế một mô-đun nhớ 4K x 8 bit từ chip nhớ SRAM 4K x 4 bit, cần bao nhiêu IC trên mỗi hàng và mỗi cột tương ứng?",
+    "options": [
+      "1 IC trên một hàng, 2 IC trên một cột.",
+      "4 IC trên một hàng, 1 IC trên một cột.",
+      "2 IC trên một hàng, 1 IC trên một cột.",
+      "1 IC trên một hàng, 4 IC trên một cột."
+    ],
+    "answer": "1 IC trên một hàng, 2 IC trên một cột."
+  },
+  {
+    "question": "Để thiết kế một mô-đun nhớ 8K x 8 bit từ chip nhớ SRAM 4K x 8 bit, cần bao nhiêu IC trên mỗi hàng và mỗi cột tương ứng?",
+    "options": [
+      "2 IC trên một hàng, 1 IC trên một cột.",
+      "1 IC trên một hàng, 4 IC trên một cột.",
+      "4 IC trên một hàng, 1 IC trên một cột.",
+      "1 IC trên một hàng, 2 IC trên một cột."
+    ],
+    "answer": "2 IC trên một hàng, 1 IC trên một cột."
+  },
+  {
+    "question": "Trong hệ thống phân cấp bộ nhớ, mối quan hệ giữa dung lượng, tốc độ và giá thành trên một bit là gì?",
+    "options": [
+      "Dung lượng tăng dần, tốc độ tăng dần, giá thành/bit tăng dần.",
+      "Dung lượng giảm dần, tốc độ tăng dần, giá thành/bit giảm dần.",
+      "Dung lượng tăng dần, tốc độ giảm dần, giá thành/bit giảm dần.",
+      "Dung lượng giảm dần, tốc độ giảm dần, giá thành/bit tăng dần."
+    ],
+    "answer": "Dung lượng tăng dần, tốc độ giảm dần, giá thành/bit giảm dần."
+  },
+  {
+    "question": "Đặc điểm chính của bộ nhớ RAM động (DRAM) so với RAM tĩnh (SRAM) là gì?",
+    "options": [
+      "Cấu trúc đơn giản, dung lượng lớn, cần làm tươi, tốc độ chậm hơn, rẻ tiền hơn.",
+      "Cấu trúc phức tạp, dung lượng nhỏ, không cần làm tươi, tốc độ nhanh hơn, đắt tiền hơn.",
+      "Tốc độ truy cập nhanh hơn, được dùng làm bộ nhớ cache.",
+      "Chỉ đọc, không khả biến, dùng để lưu trữ BIOS."
+    ],
+    "answer": "Cấu trúc đơn giản, dung lượng lớn, cần làm tươi, tốc độ chậm hơn, rẻ tiền hơn."
+  },
+  {
+    "question": "Bộ nhớ nào sau đây được phân loại là bộ nhớ không khả biến và thường chỉ được phép đọc ra từ nó?",
+    "options": [
+      "RAM tĩnh.",
+      "DRAM.",
+      "ROM.",
+      "Bộ nhớ cache."
+    ],
+    "answer": "ROM."
+  },
+  {
+    "question": "Mục đích chính của việc sử dụng bộ nhớ cache trong hệ thống máy tính là gì?",
+    "options": [
+      "Để tăng dung lượng lưu trữ dài hạn của hệ thống.",
+      "Để làm bộ nhớ ảo khi chạy chương trình.",
+      "Để giảm giá thành tổng thể của hệ thống nhớ.",
+      "Để tăng tốc độ CPU truy cập bộ nhớ bằng cách dự đoán và nạp trước lệnh/dữ liệu cần thiết."
+    ],
+    "answer": "Để tăng tốc độ CPU truy cập bộ nhớ bằng cách dự đoán và nạp trước lệnh/dữ liệu cần thiết."
+  },
+  {
+    "question": "Phương pháp ánh xạ nào trong bộ nhớ cache cho phép mỗi Block của bộ nhớ chính có thể được nạp vào bất kỳ Line nào của cache miễn là Line đó còn rỗng?",
+    "options": [
+      "Ánh xạ trực tiếp.",
+      "Ánh xạ liên kết toàn phần.",
+      "Ánh xạ liên kết tập hợp.",
+      "Ánh xạ tuyến tính."
+    ],
+    "answer": "Ánh xạ liên kết toàn phần."
+  },
+  {
+    "question": "Thuật toán thay thế nào được coi là tối ưu nhất trong việc quản lý bộ nhớ cache, dựa trên việc thay thế Block ít được tham chiếu tới nhất trong một khoảng thời gian dài?",
+    "options": [
+      "FIFO (First In First Out).",
+      "LFU (Least Frequently Used).",
+      "Random (Ngẫu nhiên).",
+      "LRU (Least Recently Used)."
+    ],
+    "answer": "LRU (Least Recently Used)."
+  },
+  {
+    "question": "Phương pháp ghi dữ liệu \"ghi xuyên qua\" (Write-through) trong cache có đặc điểm gì?",
+    "options": [
+      "Chỉ ghi ra cache và sau đó ghi trả Block về bộ nhớ chính khi bị thay thế.",
+      "Ghi đồng thời vào cả cache và bộ nhớ chính, tốc độ chậm hơn.",
+      "Chỉ ghi vào bộ nhớ chính, bỏ qua cache.",
+      "Giảm thời gian truy cập cho các thao tác ghi."
+    ],
+    "answer": "Ghi đồng thời vào cả cache và bộ nhớ chính, tốc độ chậm hơn."
+  },
+  {
+    "question": "Đĩa từ (ổ cứng) có hai nhiệm vụ chính trong máy tính là gì?",
+    "options": [
+      "Cung cấp bộ nhớ cache và bộ nhớ đệm cho CPU.",
+      "Lưu trữ dài hạn các tập tin và thiết lập một cấp bộ nhớ bên dưới bộ nhớ trong để làm bộ nhớ ảo.",
+      "Đảm bảo tính khả biến và tốc độ truy cập ngẫu nhiên cho dữ liệu.",
+      "Biểu diễn dữ liệu số và ký tự trong máy tính."
+    ],
+    "answer": "Lưu trữ dài hạn các tập tin và thiết lập một cấp bộ nhớ bên dưới bộ nhớ trong để làm bộ nhớ ảo."
+  },
+  {
+    "question": "Các thiết bị lưu trữ quang (như CD, DVD) rất thích hợp cho mục đích nào?",
+    "options": [
+      "Làm bộ nhớ chính cho hệ thống.",
+      "Phát hành các sản phẩm văn hóa và sao lưu dữ liệu trên các hệ thống máy tính.",
+      "Tăng tốc độ xử lý của CPU.",
+      "Lưu trữ thông tin chương trình khởi động máy (BIOS)."
+    ],
+    "answer": "Phát hành các sản phẩm văn hóa và sao lưu dữ liệu trên các hệ thống máy tính."
+  },
+  {
+    "question": "Đặc điểm nào sau đây là của băng từ so với đĩa từ?",
+    "options": [
+      "Truy nhập ngẫu nhiên, dung lượng hạn chế.",
+      "Tốc độ truy cập nhanh hơn, giá thành cao hơn.",
+      "Truy nhập tuần tự, dung lượng rất lớn với chi phí thấp, dùng rộng rãi trong việc lưu trữ dữ liệu dự phòng.",
+      "Sử dụng công nghệ bán dẫn để lưu trữ dữ liệu."
+    ],
+    "answer": "Truy nhập tuần tự, dung lượng rất lớn với chi phí thấp, dùng rộng rãi trong việc lưu trữ dữ liệu dự phòng."
+  },
+  {
+    "question": "Hệ thống đĩa dự phòng (RAID) được sử dụng với mục đích chính là gì?",
+    "options": [
+      "Giảm giá thành của ổ đĩa cứng.",
+      "Tăng cường độ an toàn của thông tin trên đĩa từ thông qua việc lưu trữ dư thừa và khả năng phục hồi dữ liệu.",
+      "Tăng tốc độ quay của đĩa từ.",
+      "Giảm số lượng ổ đĩa vật lý trong hệ thống."
+    ],
+    "answer": "Tăng cường độ an toàn của thông tin trên đĩa từ thông qua việc lưu trữ dư thừa và khả năng phục hồi dữ liệu."
+  },
+  {
+    "question": "Một chip nhớ có 12 chân địa chỉ và 8 chân dữ liệu. Dung lượng của chip nhớ này là bao nhiêu?",
+    "options": [
+      "1K x 8 bit",
+      "2K x 8 bit",
+      "4K x 8 bit",
+      "8K x 8 bit"
+    ],
+    "answer": "4K x 8 bit"
+  },
+  {
+    "question": "Để thiết kế một mô-đun nhớ 8K x 8 bit sử dụng các chip nhớ SRAM 4K x 8 bit, cần bao nhiêu chip nhớ SRAM?",
+    "options": [
+      "1 chip",
+      "2 chip",
+      "4 chip",
+      "8 chip"
+    ],
+    "answer": "2 chip"
+  },
+  {
+    "question": "Để thiết kế một mô-đun nhớ 8K x 8 bit sử dụng các chip nhớ SRAM 2K x 4 bit, cần bao nhiêu chip nhớ SRAM?",
+    "options": [
+      "1 chip",
+      "2 chip",
+      "4 chip",
+      "8 chip"
+    ],
+    "answer": "8 chip"
+  },
+  {
+    "question": "Để thiết kế một mô-đun nhớ 8K x 16 bit sử dụng các chip nhớ SRAM 4K x 8 bit, cần sử dụng IC giải mã nào?",
+    "options": [
+      "GM 1-2",
+      "GM 2-4",
+      "GM 3-8",
+      "GM 0-1"
+    ],
+    "answer": "GM 1-2"
+  },
+  {
+    "question": "Trong thiết kế mô-đun bộ nhớ, IC giải mã có chức năng gì?",
+    "options": [
+      "Tăng số lượng địa chỉ khả dụng",
+      "Chuyển đổi dữ liệu từ song song sang nối tiếp",
+      "Chọn các chip nhớ tương ứng khi truy cập",
+      "Mã hóa địa chỉ để tăng bảo mật"
+    ],
+    "answer": "Chọn các chip nhớ tương ứng khi truy cập"
+  },
+  {
+    "question": "Một IC giải mã 2-4 có thể điều khiển tối đa bao nhiêu chip nhớ?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "8"
+    ],
+    "answer": "4"
+  },
+  {
+    "question": "Trong một mô-đun nhớ 16K x 8 bit, nếu sử dụng các chip SRAM 4K x 8 bit, cần tối thiểu bao nhiêu chip?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": "4"
+  },
+  {
+    "question": "Giả thiết rằng máy tính có 128KB Cache tổ chức theo kiểu ánh xạ liên kết tập hợp 4 line, Cache có tất cả 1024 set tính từ s0-s1023. Địa chỉ bộ nhớ chính là 32 bit và được đánh địa chỉ cho từng byte. Tính số bit cho từng trường địa chỉ cho từng bộ nhớ Cache",
+    "options": [
+      "TAG: 17 bit | SET: 10 bit | WORD: 5 bit",
+      "TAG: 18 bit | SET: 10 bit | WORD: 4 bit",
+      "TAG: 17 bit | SET: 11 bit | WORD: 4 bit",
+      "TAG: 18 bit | SET: 11 bit | WORD: 3 bit"
+    ],
+    "answer": "TAG: 17 bit | SET: 10 bit | WORD: 5 bit"
+  },
+  {
+    "question": "Giả thiết rằng máy tính có 128KB Cache tổ chức theo kiểu ánh xạ liên kết tập hợp 4 line, Cache có tất cả 1024 set tính từ s0-s1023. Địa chỉ bộ nhớ chính là 32 bit và được đánh địa chỉ cho từng byte. Tính số bit cho từng trường địa chỉ cho từng bộ nhớ Cache Hãy xác định byte nhớ địa chỉ 003D02AF (H) được xác định vào set nào trong bộ nhớ Cache\n| TAG | SET | WORD |\n| :--- | :--- | :--- |\n| 18 bit | 11 bit | 3 bit |",
+    "options": [
+      "S21",
+      "S22",
+      "S23",
+      "S24"
+    ],
+    "answer": "S21"
+  },
+  {
+    "question": "Chức năng chính của hệ thống vào/ra trong máy tính là gì?",
+    "options": [
+      "Xử lý thông tin và thực hiện các phép toán.",
+      "Trao đổi thông tin giữa máy tính với thế giới bên ngoài.",
+      "Lưu trữ dài hạn các tập tin và chương trình.",
+      "Quản lý bộ nhớ chính và bộ nhớ cache."
+    ],
+    "answer": "Trao đổi thông tin giữa máy tính với thế giới bên ngoài."
+  },
+  {
+    "question": "Các thao tác cơ bản của hệ thống vào-ra là gì?",
+    "options": [
+      "Tính toán và lưu trữ.",
+      "Vào dữ liệu (Input) và Ra dữ liệu (Output).",
+      "Giải mã và thực thi lệnh.",
+      "Truy cập ngẫu nhiên và truy cập tuần tự."
+    ],
+    "answer": "Vào dữ liệu (Input) và Ra dữ liệu (Output)."
+  },
+  {
+    "question": "Thành phần chính nào không phải là một phần của hệ thống vào-ra theo cấu trúc cơ bản?",
+    "options": [
+      "Các thiết bị ngoại vi.",
+      "Các mô-đun vào-ra.",
+      "Bộ xử lý trung tâm (CPU).",
+      "Cả A và B đều đúng."
+    ],
+    "answer": "Bộ xử lý trung tâm (CPU)."
+  },
+  {
+    "question": "Đặc điểm nào sau đây mô tả đúng về các thiết bị ngoại vi?",
+    "options": [
+      "Tất cả các thiết bị ngoại vi đều nhanh hơn CPU.",
+      "Các thiết bị ngoại vi có tính đa dạng về nguyên tắc hoạt động, tốc độ và khuôn dạng dữ liệu.",
+      "Thiết bị ngoại vi không cần mô-đun vào-ra để nối ghép với CPU.",
+      "Thiết bị ngoại vi chỉ có thể truyền dữ liệu song song."
+    ],
+    "answer": "Các thiết bị ngoại vi có tính đa dạng về nguyên tắc hoạt động, tốc độ và khuôn dạng dữ liệu."
+  },
+  {
+    "question": "Tại sao cần có các mô-đun vào-ra trong hệ thống máy tính?",
+    "options": [
+      "Để tăng tốc độ của CPU.",
+      "Để quản lý bộ nhớ RAM.",
+      "Để nối ghép các thiết bị ngoại vi với CPU và bộ nhớ chính, vì các thiết bị ngoại vi thường chậm hơn CPU và RAM.",
+      "Để thực hiện các phép tính số học phức tạp."
+    ],
+    "answer": "Để nối ghép các thiết bị ngoại vi với CPU và bộ nhớ chính, vì các thiết bị ngoại vi thường chậm hơn CPU và RAM."
+  },
+  {
+    "question": "Chức năng của các thiết bị ngoại vi là gì?",
+    "options": [
+      "Xử lý chính các tác vụ của hệ thống.",
+      "Chuyển đổi dữ liệu giữa bên trong và bên ngoài máy tính.",
+      "Chỉ lưu trữ dữ liệu lâu dài.",
+      "Cung cấp năng lượng cho máy tính."
+    ],
+    "answer": "Chuyển đổi dữ liệu giữa bên trong và bên ngoài máy tính."
+  },
+  {
+    "question": "Thiết bị ngoại vi nào sau đây thuộc loại giao tiếp người với máy?",
+    "options": [
+      "Modem.",
+      "Network Interface Card (NIC).",
+      "Bàn phím.",
+      "Thiết bị theo dõi và kiểm tra."
+    ],
+    "answer": "Bàn phím."
+  },
+  {
+    "question": "Thiết bị ngoại vi nào sau đây thuộc loại giao tiếp máy với máy?",
+    "options": [
+      "Máy in.",
+      "Màn hình.",
+      "Thiết bị theo dõi và kiểm tra.",
+      "Chuột máy tính."
+    ],
+    "answer": "Thiết bị theo dõi và kiểm tra."
+  },
+  {
+    "question": "Thành phần nào trong cấu trúc chung của thiết bị ngoại vi có chức năng chuyển đổi dữ liệu giữa bên ngoài với bên trong máy tính?",
+    "options": [
+      "Bộ đệm dữ liệu.",
+      "Khối logic điều khiển.",
+      "Bộ chuyển đổi tín hiệu (Transducer).",
+      "Cổng nối ghép."
+    ],
+    "answer": "Bộ chuyển đổi tín hiệu (Transducer)."
+  },
+  {
+    "question": "Thành phần nào trong cấu trúc chung của thiết bị ngoại vi dùng để đệm dữ liệu khi truyền giữa mô-đun vào-ra với thiết bị ngoại vi?",
+    "options": [
+      "Bộ chuyển đổi tín hiệu.",
+      "Khối logic điều khiển.",
+      "Bộ đệm dữ liệu.",
+      "Tín hiệu điều khiển."
+    ],
+    "answer": "Bộ đệm dữ liệu."
+  },
+  {
+    "question": "Chức năng nào sau đây không phải là một chức năng chính của mô-đun vào-ra?",
+    "options": [
+      "Điều khiển và định thời.",
+      "Trao đổi thông tin với CPU hoặc bộ nhớ chính.",
+      "Thực hiện các phép tính số học phức tạp.",
+      "Phát hiện lỗi của thiết bị ngoại vi."
+    ],
+    "answer": "Thực hiện các phép tính số học phức tạp."
+  },
+  {
+    "question": "Thành phần nào của mô-đun vào-ra chứa địa chỉ xác định và kết nối với thiết bị ngoại vi?",
+    "options": [
+      "Thanh ghi đệm dữ liệu.",
+      "Khối logic điều khiển.",
+      "Thanh ghi trạng thái/điều khiển.",
+      "Các cổng vào ra (I/O port)."
+    ],
+    "answer": "Các cổng vào ra (I/O port)."
+  },
+  {
+    "question": "Thanh ghi trạng thái/điều khiển trong mô-đun vào-ra có chức năng gì?",
+    "options": [
+      "Lưu trữ dữ liệu tạm thời.",
+      "Lưu giữ thông tin trạng thái/điều khiển cho các cổng vào ra.",
+      "Thực hiện các phép toán logic.",
+      "Chuyển đổi tín hiệu analog sang digital."
+    ],
+    "answer": "Lưu giữ thông tin trạng thái/điều khiển cho các cổng vào ra."
+  },
+  {
+    "question": "Bộ đệm dữ liệu trong mô-đun vào-ra được sử dụng với mục đích gì?",
+    "options": [
+      "Lưu trữ chương trình khởi động máy.",
+      "Đệm dữ liệu trong quá trình trao đổi giữa máy tính và thiết bị ngoại vi.",
+      "Quản lý các thanh ghi của CPU.",
+      "Điều khiển tốc độ quay của đĩa cứng."
+    ],
+    "answer": "Đệm dữ liệu trong quá trình trao đổi giữa máy tính và thiết bị ngoại vi."
+  },
+  {
+    "question": "Phương pháp địa chỉ hóa cổng vào-ra nào sử dụng các lệnh vào-ra chuyên dụng (In, Out)?",
+    "options": [
+      "Vào-ra theo bản đồ bộ nhớ.",
+      "Vào-ra riêng biệt.",
+      "Truy nhập bộ nhớ trực tiếp (DMA).",
+      "Vào-ra điều khiển bằng ngắt."
+    ],
+    "answer": "Vào-ra riêng biệt."
+  },
+  {
+    "question": "Trong phương pháp vào-ra theo bản đồ bộ nhớ, cổng vào-ra được đánh địa chỉ như thế nào?",
+    "options": [
+      "Theo một không gian địa chỉ riêng biệt hoàn toàn độc lập.",
+      "Theo không gian địa chỉ bộ nhớ.",
+      "Chỉ bằng cách sử dụng các thanh ghi.",
+      "Bằng cách sử dụng các tín hiệu điều khiển đặc biệt."
+    ],
+    "answer": "Theo không gian địa chỉ bộ nhớ."
+  },
+  {
+    "question": "Phương pháp địa chỉ hóa cổng vào-ra nào có thể thực hiện trên mọi hệ thống?",
+    "options": [
+      "Vào-ra riêng biệt.",
+      "Vào-ra theo bản đồ bộ nhớ.",
+      "Chỉ các hệ thống có quản lý không gian địa chỉ vào-ra riêng biệt.",
+      "Cả A và B đều không đúng."
+    ],
+    "answer": "Vào-ra theo bản đồ bộ nhớ."
+  },
+  {
+    "question": "Nguyên tắc chung của phương pháp vào-ra bằng chương trình là gì?",
+    "options": [
+      "CPU không tham gia trực tiếp vào quá trình vào-ra.",
+      "CPU điều khiển trực tiếp vào-ra bằng chương trình và phải lập trình vào-ra.",
+      "Mô-đun vào-ra tự động trao đổi dữ liệu với bộ nhớ chính.",
+      "Thiết bị ngoại vi phát tín hiệu ngắt để bắt đầu quá trình vào-ra."
+    ],
+    "answer": "CPU điều khiển trực tiếp vào-ra bằng chương trình và phải lập trình vào-ra."
+  },
+  {
+    "question": "Trong phương pháp vào-ra bằng chương trình, tín hiệu điều khiển nào yêu cầu mô-đun vào-ra nhận dữ liệu từ thiết bị ngoại vi và đưa vào thanh ghi đệm dữ liệu?",
+    "options": [
+      "Tín hiệu điều khiển (control).",
+      "Tín hiệu kiểm tra (test).",
+      "Tín hiệu điều khiển đọc (read).",
+      "Tín hiệu điều khiển ghi (write)."
+    ],
+    "answer": "Tín hiệu điều khiển đọc (read)."
+  },
+  {
+    "question": "Đặc điểm nào sau đây không đúng về phương pháp vào-ra bằng chương trình?",
+    "options": [
+      "Vào-ra do ý muốn của người lập trình.",
+      "CPU trực tiếp điều khiển vào-ra.",
+      "CPU không phải đợi mô-đun vào-ra, nên hiệu quả sử dụng CPU tốt hơn.",
+      "CPU đợi mô-đun vào-ra, nên tiêu tốn thời gian của CPU."
+    ],
+    "answer": "CPU không phải đợi mô-đun vào-ra, nên hiệu quả sử dụng CPU tốt hơn."
+  },
+  {
+    "question": "Phương pháp vào-ra bằng chương trình tiêu tốn thời gian của CPU vì:",
+    "options": [
+      "CPU phải thực hiện các phép tính phức tạp cho quá trình vào-ra.",
+      "CPU phải liên tục kiểm tra trạng thái của mô-đun vào-ra để biết khi nào sẵn sàng.",
+      "Dữ liệu phải đi qua nhiều bus trước khi đến CPU.",
+      "Mô-đun vào-ra quá nhanh so với CPU."
+    ],
+    "answer": "CPU phải liên tục kiểm tra trạng thái của mô-đun vào-ra để biết khi nào sẵn sàng."
+  },
+  {
+    "question": "Nguyên tắc chung của phương pháp vào-ra điều khiển bằng ngắt là gì?",
+    "options": [
+      "CPU phải đợi mô-đun vào-ra sẵn sàng để trao đổi dữ liệu.",
+      "CPU không phải đợi mô-đun vào-ra, mà thực hiện chương trình khác cho đến khi mô-đun phát tín hiệu ngắt.",
+      "Mô-đun vào-ra tự động trao đổi dữ liệu với bộ nhớ chính mà không cần CPU.",
+      "Thiết bị ngoại vi tự động ghi dữ liệu vào CPU."
+    ],
+    "answer": "CPU không phải đợi mô-đun vào-ra, mà thực hiện chương trình khác cho đến khi mô-đun phát tín hiệu ngắt."
+  },
+  {
+    "question": "Khi CPU bị ngắt để phục vụ vào-ra dữ liệu, điều gì sẽ xảy ra đầu tiên?",
+    "options": [
+      "CPU ngay lập tức trao đổi dữ liệu với mô-đun vào-ra.",
+      "CPU cất ngữ cảnh (nội dung các thanh ghi) của chương trình đang thực hiện.",
+      "Mô-đun vào-ra tự động chuyển dữ liệu đến CPU.",
+      "Chương trình con ngắt được khởi động mà không cần cất ngữ cảnh."
+    ],
+    "answer": "CPU cất ngữ cảnh (nội dung các thanh ghi) của chương trình đang thực hiện."
+  },
+  {
+    "question": "Phương pháp nối ghép ngắt nào có nhược điểm là chậm do CPU phải thực hiện hỏi lần lượt từng mô-đun vào-ra bằng phần mềm?",
+    "options": [
+      "Hỏi vòng bằng phần cứng.",
+      "Sử dụng bộ điều khiển ngắt (PIC).",
+      "Hỏi vòng bằng phần mềm.",
+      "Sử dụng nhiều đường yêu cầu ngắt."
+    ],
+    "answer": "Hỏi vòng bằng phần mềm."
+  },
+  {
+    "question": "Trong phương pháp nối ghép ngắt hỏi vòng bằng phần cứng, thứ tự ưu tiên của các mô-đun vào-ra được xác định như thế nào?",
+    "options": [
+      "Do người lập trình quy định.",
+      "Tùy thuộc vào tốc độ phản hồi của từng mô-đun.",
+      "Theo thứ tự các mô-đun vào-ra trong chuỗi.",
+      "Bằng cách ngẫu nhiên."
+    ],
+    "answer": "Theo thứ tự các mô-đun vào-ra trong chuỗi."
+  },
+  {
+    "question": "Chức năng chính của Bộ điều khiển ngắt khả trình (PIC) là gì?",
+    "options": [
+      "Trực tiếp trao đổi dữ liệu giữa thiết bị ngoại vi và bộ nhớ.",
+      "Quản lý nhiều yêu cầu ngắt và chọn yêu cầu có mức ưu tiên cao nhất gửi đến CPU.",
+      "Thực hiện các phép tính số học cho CPU.",
+      "Cung cấp năng lượng cho các thiết bị ngoại vi."
+    ],
+    "answer": "Quản lý nhiều yêu cầu ngắt và chọn yêu cầu có mức ưu tiên cao nhất gửi đến CPU."
+  },
+  {
+    "question": "Đặc điểm nào sau đây là ưu điểm nổi bật của vào-ra điều khiển bằng ngắt so với vào-ra bằng chương trình?",
+    "options": [
+      "CPU không cần tham gia vào quá trình vào-ra.",
+      "Tốc độ truyền dữ liệu cao hơn nhiều.",
+      "CPU không phải đợi mô-đun vào-ra nên hiệu quả sử dụng CPU tốt hơn.",
+      "Quá trình hoàn toàn bằng phần cứng."
+    ],
+    "answer": "CPU không phải đợi mô-đun vào-ra nên hiệu quả sử dụng CPU tốt hơn."
+  },
+  {
+    "question": "Mục đích chính của việc sử dụng DMA là gì?",
+    "options": [
+      "Tăng cường khả năng lập trình của CPU.",
+      "Giảm tải cho CPU bằng cách cho DMAC điều khiển trao đổi dữ liệu giữa mô-đun vào-ra và bộ nhớ chính.",
+      "Chỉ để quản lý các thiết bị ngoại vi tốc độ thấp.",
+      "Để CPU có thể thực hiện mọi thao tác vào-ra."
+    ],
+    "answer": "Giảm tải cho CPU bằng cách cho DMAC điều khiển trao đổi dữ liệu giữa mô-đun vào-ra và bộ nhớ chính."
+  },
+  {
+    "question": "DMAC (Bộ điều khiển truy nhập bộ nhớ trực tiếp) chứa các thành phần nào sau đây?",
+    "options": [
+      "Thanh ghi dữ liệu, thanh ghi địa chỉ, bộ đếm dữ liệu, và logic điều khiển.",
+      "Chỉ có thanh ghi dữ liệu và logic điều khiển.",
+      "CPU và RAM.",
+      "Thiết bị ngoại vi và mô-đun vào-ra."
+    ],
+    "answer": "Thanh ghi dữ liệu, thanh ghi địa chỉ, bộ đếm dữ liệu, và logic điều khiển."
+  },
+  {
+    "question": "Trước khi DMAC bắt đầu hoạt động, CPU cần \"nói\" cho DMAC những thông tin nào?",
+    "options": [
+      "Loại thiết bị ngoại vi và kiểu kết nối.",
+      "Địa chỉ thiết bị vào-ra, địa chỉ đầu của mảng nhớ dữ liệu, và số từ dữ liệu cần truyền.",
+      "Tốc độ clock của hệ thống.",
+      "Các lệnh xử lý dữ liệu phức tạp."
+    ],
+    "answer": "Địa chỉ thiết bị vào-ra, địa chỉ đầu của mảng nhớ dữ liệu, và số từ dữ liệu cần truyền."
+  },
+  {
+    "question": "Khi DMAC hoàn thành việc truyền dữ liệu (bộ đếm dữ liệu bằng 0), nó sẽ làm gì?",
+    "options": [
+      "Tự động tắt hệ thống.",
+      "Gửi tín hiệu ngắt CPU để báo kết thúc DMA.",
+      "Bắt đầu một quá trình truyền dữ liệu mới.",
+      "Yêu cầu CPU kiểm tra lỗi."
+    ],
+    "answer": "Gửi tín hiệu ngắt CPU để báo kết thúc DMA."
+  },
+  {
+    "question": "Kiểu thực hiện DMA nào mà DMAC cưỡng bức CPU treo tạm thời từng chu kỳ bus để truyền một từ dữ liệu?",
+    "options": [
+      "DMA truyền theo khối.",
+      "DMA lấy chu kỳ.",
+      "DMA trong suốt.",
+      "DMA điều khiển bằng chương trình."
+    ],
+    "answer": "DMA lấy chu kỳ."
+  },
+  {
+    "question": "Đặc điểm nào sau đây là ưu điểm nổi bật của DMA?",
+    "options": [
+      "CPU trực tiếp điều khiển quá trình trao đổi dữ liệu.",
+      "Phù hợp với những yêu cầu trao đổi dữ liệu nhỏ lẻ.",
+      "Tốc độ trao đổi dữ liệu nhanh do CPU không tham gia.",
+      "Yêu cầu lập trình phức tạp cho mỗi lần trao đổi."
+    ],
+    "answer": "Tốc độ trao đổi dữ liệu nhanh do CPU không tham gia."
+  },
+  {
+    "question": "Trong phương pháp kênh vào-ra (hay bộ xử lý vào-ra), ai là người thực hiện điều khiển vào-ra?",
+    "options": [
+      "CPU chính.",
+      "Mô-đun vào-ra.",
+      "Một bộ xử lý vào-ra chuyên dụng.",
+      "Thiết bị ngoại vi."
+    ],
+    "answer": "Một bộ xử lý vào-ra chuyên dụng."
+  },
+  {
+    "question": "Hoạt động của bộ xử lý vào-ra dựa trên nguyên tắc nào?",
+    "options": [
+      "Điều khiển trực tiếp từ CPU.",
+      "Hoạt động theo chương trình riêng của nó.",
+      "Luôn luôn yêu cầu ngắt CPU.",
+      "Chỉ truyền dữ liệu theo kiểu song song."
+    ],
+    "answer": "Hoạt động theo chương trình riêng của nó."
+  },
+  {
+    "question": "Kiểu nối ghép vào-ra nào có đặc điểm là truyền nhiều bit song song và tốc độ nhanh?",
+    "options": [
+      "Nối ghép nối tiếp.",
+      "Nối ghép song song.",
+      "Nối ghép đa năng.",
+      "Nối ghép gián tiếp."
+    ],
+    "answer": "Nối ghép song song."
+  },
+  {
+    "question": "Kiểu nối ghép vào-ra nào yêu cầu truyền lần lượt từng bit và tốc độ chậm hơn?",
+    "options": [
+      "Nối ghép song song.",
+      "Nối ghép đa kênh.",
+      "Nối ghép nối tiếp.",
+      "Nối ghép trực tiếp."
+    ],
+    "answer": "Nối ghép nối tiếp."
+  },
+  {
+    "question": "Cấu hình ghép nối nào cho phép một cổng vào-ra nối ghép với một thiết bị ngoại vi duy nhất?",
+    "options": [
+      "Điểm tới đa điểm (Point to Multipoint).",
+      "Điểm tới điểm (Point to point).",
+      "Nối ghép chuỗi.",
+      "Nối ghép mạng."
+    ],
+    "answer": "Điểm tới điểm (Point to point)."
+  },
+  {
+    "question": "Chuẩn SCSI (Small Computer System Interface) là một ví dụ của cấu hình ghép nối nào, cho phép kết nối nhiều thiết bị?",
+    "options": [
+      "Điểm tới điểm.",
+      "Điểm tới đa điểm.",
+      "Nối ghép nối tiếp.",
+      "Nối ghép song song trực tiếp."
+    ],
+    "answer": "Điểm tới đa điểm."
+  },
+  {
+    "question": "Các thành phần chính của hệ thống vào/ra trong máy tính là gì?",
+    "options": [
+      "CPU và RAM.",
+      "Bộ nguồn và bản mạch chính.",
+      "Các thiết bị ngoại vi và các mô-đun vào/ra.",
+      "Bộ nhớ cố định (ROM) và bộ nhớ ghi/đọc (RAM)."
+    ],
+    "answer": "Các thiết bị ngoại vi và các mô-đun vào/ra."
+  },
+  {
+    "question": "Tại sao cần có các mô-đun vào/ra để nối ghép các thiết bị ngoại vi với CPU và bộ nhớ chính?",
+    "options": [
+      "Để tăng dung lượng lưu trữ cho hệ thống.",
+      "Để giảm giá thành của các thiết bị ngoại vi.",
+      "Vì tất cả các thiết bị ngoại vi đều chậm hơn CPU và RAM.",
+      "Để đảm bảo tính tương thích phần mềm."
+    ],
+    "answer": "Vì tất cả các thiết bị ngoại vi đều chậm hơn CPU và RAM."
+  },
+  {
+    "question": "Thiết bị ngoại vi có chức năng chính là gì?",
+    "options": [
+      "Lưu trữ dữ liệu lâu dài.",
+      "Xử lý các phép tính số học và logic.",
+      "Chuyển đổi dữ liệu giữa bên trong và bên ngoài máy tính.",
+      "Điều khiển luồng dữ liệu trong CPU."
+    ],
+    "answer": "Chuyển đổi dữ liệu giữa bên trong và bên ngoài máy tính."
+  },
+  {
+    "question": "Thanh ghi đệm dữ liệu trong mô-đun vào/ra có vai trò gì?",
+    "options": [
+      "Chứa địa chỉ của cổng vào/ra.",
+      "Lưu giữ thông tin trạng thái/điều khiển.",
+      "Đệm dữ liệu trong quá trình trao đổi.",
+      "Thực hiện các phép toán số học."
+    ],
+    "answer": "Đệm dữ liệu trong quá trình trao đổi."
+  },
+  {
+    "question": "Phương pháp địa chỉ hóa cổng vào/ra nào cho phép cổng vào/ra được đánh địa chỉ theo không gian địa chỉ bộ nhớ và trao đổi dữ liệu giống như đọc/ghi bộ nhớ?",
+    "options": [
+      "Vào/ra riêng biệt.",
+      "Vào/ra theo bản đồ bộ nhớ.",
+      "Vào/ra bằng chương trình.",
+      "Vào/ra điều khiển bằng ngắt."
+    ],
+    "answer": "Vào/ra theo bản đồ bộ nhớ."
+  },
+  {
+    "question": "Trong phương pháp vào/ra bằng chương trình, hoạt động nào sau đây tiêu tốn thời gian của CPU?",
+    "options": [
+      "CPU thực hiện một chương trình khác trong khi mô-đun I/O xử lý.",
+      "CPU phải đợi mô-đun vào/ra sẵn sàng.",
+      "DMAC điều khiển việc trao đổi dữ liệu trực tiếp.",
+      "PIC quản lý các yêu cầu ngắt."
+    ],
+    "answer": "CPU phải đợi mô-đun vào/ra sẵn sàng."
+  },
+  {
+    "question": "Ưu điểm chính của phương pháp vào/ra điều khiển bằng ngắt so với vào/ra bằng chương trình là gì?",
+    "options": [
+      "Tốc độ truyền dữ liệu nhanh hơn nhiều.",
+      "CPU không cần tham gia vào quá trình trao đổi dữ liệu.",
+      "Hiệu quả sử dụng CPU tốt hơn vì CPU không phải đợi mô-đun vào/ra.",
+      "Dữ liệu được trao đổi hoàn toàn bằng phần cứng."
+    ],
+    "answer": "Hiệu quả sử dụng CPU tốt hơn vì CPU không phải đợi mô-đun vào/ra."
+  },
+  {
+    "question": "Phương pháp trao đổi dữ liệu nào điều khiển I/O bởi một bộ xử lý I/O chuyên dụng và hoạt động theo chương trình riêng của nó?",
+    "options": [
+      "Vào/ra bằng chương trình.",
+      "Vào/ra điều khiển bằng ngắt.",
+      "Truy nhập bộ nhớ trực tiếp (DMA).",
+      "Kênh vào/ra hay bộ xử lý vào/ra."
+    ],
+    "answer": "Kênh vào/ra hay bộ xử lý vào/ra."
+  },
+  {
+    "question": "Đặc điểm của nối ghép song song trong hệ thống vào/ra là gì?",
+    "options": [
+      "Truyền lần lượt từng bit, tốc độ chậm.",
+      "Truyền nhiều bit song song, tốc độ nhanh, cần nhiều đường truyền dữ liệu.",
+      "Cần bộ chuyển đổi dữ liệu từ song song sang nối tiếp.",
+      "Chỉ thích hợp cho các thiết bị ngoại vi đơn giản."
+    ],
+    "answer": "Truyền nhiều bit song song, tốc độ nhanh, cần nhiều đường truyền dữ liệu."
+  },
+  {
+    "question": "Giao diện nào sau đây được biết đến với tính năng \"cắm là chạy\" (plug-and-play) và hỗ trợ kết nối điểm tới đa điểm với nhiều thiết bị ngoại vi?",
+    "options": [
+      "Giao diện song song.",
+      "Giao diện nối tiếp RS-232.",
+      "Giao diện IEEE 1394.",
+      "Giao diện đa năng USB."
+    ],
+    "answer": "Giao diện đa năng USB."
+  },
+  {
+    "question": "Chuẩn USB 3.0 có tốc độ tối đa theo lý thuyết là bao nhiêu?",
+    "options": [
+      "480 Mbps.",
+      "100 Mbps.",
+      "4.8 - 5 Gbps.",
+      "60 - 625 MB/s."
+    ],
+    "answer": "4.8 - 5 Gbps."
+  },
+  {
+    "question": "Vi mạch tương thích với ngoại vi khả trình 8255A (PPI) có bao nhiêu cổng I/O hai chiều?",
+    "options": [
+      "1 cổng (A).",
+      "2 cổng (A và B).",
+      "3 cổng (A, B và C).",
+      "4 cổng."
+    ],
+    "answer": "3 cổng (A, B và C)."
+  },
+  {
+    "question": "Mạch kiểm soát ngắt khả trình 8259A (PIC) có chức năng gì trong việc xử lý ngắt?",
+    "options": [
+      "Điều khiển trực tiếp thiết bị ngoại vi.",
+      "Chọn một yêu cầu ngắt không bị cấm có mức ưu tiên cao nhất gửi đến CPU.",
+      "Lưu trữ dữ liệu tạm thời cho CPU.",
+      "Thực hiện các phép toán số học phức tạp."
+    ],
+    "answer": "Chọn một yêu cầu ngắt không bị cấm có mức ưu tiên cao nhất gửi đến CPU."
+  },
+  {
+    "question": "Đối với chức năng của Modul vào/ra, phát biểu nào sau đây là sai:",
+    "options": [
+      "Điều khiển và định thời gian",
+      "Một Modul chỉ nối ghép được với một TBNV",
+      "Trao đổi thông tin với BXL, với TBNV",
+      "Bộ đếm dữ liệu, phát hiện lỗi"
+    ],
+    "answer": "Một Modul chỉ nối ghép được với một TBNV"
+  }
+]

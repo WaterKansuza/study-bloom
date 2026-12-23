@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <title>StudyBloom 🌸</title>
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80'>🌸</text></svg>">
+  <link rel="stylesheet" href="src/css/style.css">
+  <link rel="stylesheet" href="src/css/themes.css">
+  <link rel="stylesheet" href="src/css/navigation.css">
+  <link rel="stylesheet" href="src/css/popup.css">
+  <link rel="stylesheet" href="src/css/button.css">
+  <link rel="stylesheet" href="src/css/input.css">
+</head>
+
+<body>
+  <div class="custom-loader"></div>
+  <header id="navbar">
+    <section class="top-left">
+      <div class="container">
+
+        <span class="nav-left-icon">🌸</span>
+
+        <div class="nav-left-label">
+          <p class="up">Study</p>
+          <p class="down">Bloom</p>
+        </div>
+      </div>
+    </section>
+    <nav class="goto">
+
+      <button class="nav-button" id="gotoHome" data-page="home">
+        <span class="nav-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-house-icon lucide-house">
+            <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" />
+            <path
+              d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+          </svg>
+        </span>
+        <span class="nav-label">Home</span>
+      </button>
+
+      <button class="nav-button" id="gotoTimer" data-page="timer">
+        <span class="nav-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-clock3-icon lucide-clock-3">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 6v6h4" />
+          </svg>
+        </span>
+        <span class="nav-label">Timer</span>
+      </button>
+
+      <button class="nav-button" id="gotoMusic" data-page="music">
+        <span class="nav-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-music-icon lucide-music">
+            <path d="M9 18V5l12-2v13" />
+            <circle cx="6" cy="18" r="3" />
+            <circle cx="18" cy="16" r="3" />
+          </svg>
+        </span>
+        <span class="nav-label">Music</span>
+      </button>
+
+      <button class="nav-button" id="gotoQuiz" data-page="quiz">
+        <span class="nav-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-book-open-text-icon lucide-book-open-text">
+            <path d="M12 5v16" />
+            <path d="M16 13h2" />
+            <path d="M16 9h2" />
+            <path
+              d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" />
+            <path d="M6 13h2" />
+            <path d="M6 9h2" />
+          </svg>
+        </span>
+        <span class="nav-label">Quiz</span>
+      </button>
+
+    </nav>
+    <section class="top-right">
+
+      <div class="btn-light-dark">
+        <button class="btn-icon" id="themeToggle" title="Đổi giao diện">🌙</button>
+      </div>
+      <div class="profile-page"></div>
+    </section>
+  </header>
+
+  <main>
+    <div class="home-page" id="homePage">
+
+    </div>
+
+    <div class="popup-overlay hidden" id="popupOverlay">
+
+    </div>
+
+    <div class="timer-page" id="timerPage">
+
+    </div>
+
+    <div class="music-page" id="musicPage">
+
+    </div>
+
+    <div class="quiz-page" id="quizPage">
+
+    </div>
+
+    <div class="inner-quiz" id="innerQuiz">
+
+    </div>
+  </main>
+  <script type="module" src="src/main.js"></script>
+  <!-- Font -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Jersey+10&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double:wght@100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Mali:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap');
+  </style>
+
+  <footer>
+
+  </footer>
+</body>
+
+</html>
