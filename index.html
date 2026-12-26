@@ -6,18 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#1F1E1B" id="metaThemeColor" />
     <meta name="description" content="Study Bloom — Công cụ ôn tập trắc nghiệm offline tối giản" />
-    <meta property="og:type" content="website" />
-    <meta property="og:title" content="Study Bloom — Ôn tập trắc nghiệm" />
-    <meta property="og:description" content="Ôn tập trắc nghiệm tối giản, lưu trực tiếp trên thiết bị và sẵn sàng dùng offline." />
-    <meta property="og:image" content="./assets/social-preview.svg" />
-    <meta property="og:image:alt" content="Study Bloom — giao diện ôn tập trắc nghiệm tối giản" />
-    <meta property="og:image:type" content="image/svg+xml" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Study Bloom — Ôn tập trắc nghiệm" />
-    <meta name="twitter:description" content="Ôn tập trắc nghiệm tối giản, lưu trực tiếp trên thiết bị và sẵn sàng dùng offline." />
-    <meta name="twitter:image" content="./assets/social-preview.svg" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <title>Study Bloom — Ôn tập trắc nghiệm</title>
@@ -26,13 +14,11 @@
     <link rel="apple-touch-icon" href="./assets/icon.svg" />
     <link rel="manifest" href="./manifest.json" />
 
-    <!-- KaTeX (Toán học, tự động cache offline qua Service Worker) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css"
         crossorigin="anonymous" />
     <link rel="stylesheet" href="./css/style.css" />
 
     <script>
-        // Áp dụng theme sớm tránh chớp sáng khi tải trang
         (function () {
             const saved = localStorage.getItem('sb_theme') || 'dark';
             document.documentElement.setAttribute('data-theme', saved);
@@ -58,15 +44,17 @@
                     <span class="brand-name">Study Bloom</span>
                 </a>
 
-                <nav class="nav-pills" aria-label="Điều hướng chính">
-                    <button type="button" class="nav-pill active" data-view="decks" aria-current="page">Bộ đề</button>
-                    <button type="button" class="nav-pill" data-view="import">Nạp đề</button>
-                    <button type="button" class="nav-pill" data-view="dashboard">Thống kê</button>
+                <!-- Apple Sliding Pill Nav (Trên Desktop ở giữa, trên Mobile nổi ở đáy) -->
+                <nav class="nav-pills" id="mainNavPills" aria-label="Điều hướng chính">
+                    <span class="nav-indicator" id="mainNavIndicator" aria-hidden="true"></span>
+                    <button class="nav-pill active" data-view="decks" type="button">Bộ đề</button>
+                    <button class="nav-pill" data-view="import" type="button">Nạp đề</button>
+                    <button class="nav-pill" data-view="dashboard" type="button">Thống kê</button>
                 </nav>
 
                 <div class="topbar-actions">
                     <span id="offlineBadge" class="offline-badge hidden" title="Đang chạy không cần mạng">Offline</span>
-                    <button id="backupBtn" class="icon-btn" title="Sao lưu / Khôi phục dữ liệu"
+                    <button id="backupBtn" class="icon-btn" type="button" title="Sao lưu / Khôi phục dữ liệu"
                         aria-label="Sao lưu và khôi phục">
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -75,8 +63,8 @@
                             <line x1="12" y1="15" x2="12" y2="3" />
                         </svg>
                     </button>
-                    <button id="themeToggle" class="icon-btn" title="Đổi giao diện Sáng / Tối"
-                        aria-label="Đổi giao diện">
+                    <button id="themeToggle" class="icon-btn theme-toggle-btn" type="button"
+                        title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện">
                         <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none"
                             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                             <circle cx="12" cy="12" r="5" />
@@ -101,20 +89,20 @@
         <!-- Main Content -->
         <main class="main-container">
             <!-- VIEW 1: DECKS -->
-            <section id="view-decks" class="view active" aria-hidden="false">
+            <section id="view-decks" class="view active is-visible">
                 <div class="section-header">
                     <div>
                         <h1>Bộ đề của bạn</h1>
                         <p class="subtitle">Lưu trực tiếp trên thiết bị, sẵn sàng ôn tập ngay cả khi mất mạng.</p>
                     </div>
-                    <button id="goImportBtn" class="btn btn-primary">+ Thêm bộ đề</button>
+                    <button id="goImportBtn" class="btn btn-primary" type="button">+ Thêm bộ đề</button>
                 </div>
 
                 <div id="decksGrid" class="decks-grid"></div>
             </section>
 
             <!-- VIEW 2: IMPORT -->
-            <section id="view-import" class="view" aria-hidden="true" inert>
+            <section id="view-import" class="view">
                 <div class="section-header">
                     <div>
                         <h1>Nạp bộ câu hỏi mới</h1>
@@ -130,14 +118,16 @@
                             placeholder="Ví dụ: Kiến trúc máy tính - Chương 3" />
                     </div>
 
-                    <!-- Import Tabs -->
-                    <div class="segmented-control" role="tablist">
-                        <button class="seg-btn active" data-import-tab="word">Từ Word (.docx) / Văn bản</button>
-                        <button class="seg-btn" data-import-tab="json">Từ JSON</button>
+                    <!-- Apple Sliding Segmented Control -->
+                    <div class="segmented-control" id="importSegmentedControl" role="tablist">
+                        <span class="seg-indicator" id="importSegIndicator" aria-hidden="true"></span>
+                        <button class="seg-btn active" data-import-tab="word" type="button">Từ Word (.docx) / Văn
+                            bản</button>
+                        <button class="seg-btn" data-import-tab="json" type="button">Từ JSON</button>
                     </div>
 
                     <!-- TAB WORD / REGEX -->
-                    <div id="import-tab-word" class="import-panel active">
+                    <div id="import-tab-word" class="import-panel active is-visible">
                         <div class="upload-dropzone" id="wordDropzone">
                             <input type="file" id="wordFileInput" accept=".docx,.txt" hidden />
                             <div class="dropzone-content">
@@ -157,7 +147,6 @@
                                 placeholder="Câu 1: Máy tính điện tử là gì?&#10;A. Thiết bị lưu trữ thông tin&#10;B. Thiết bị số hóa và biến đổi thông tin&#10;C. Thiết bị lưu trữ và xử lý thông tin&#10;D. Thiết bị tạo và biến đổi thông tin&#10;ANSWER: Thiết bị lưu trữ và xử lý thông tin"></textarea>
                         </div>
 
-                        <!-- Preset & Friendly Mode -->
                         <div class="preset-box">
                             <div class="form-group">
                                 <label for="presetSelect">Định dạng nhận diện câu hỏi</label>
@@ -170,8 +159,7 @@
                                 </select>
                             </div>
 
-                            <!-- Advanced Regex & AI Prompt (Ẩn mặc định cho user không rành IT) -->
-                            <div id="advancedRegexBox" class="advanced-box hidden">
+                            <div id="advancedRegexBox" class="advanced-box">
                                 <div class="ai-helper-banner">
                                     <div>
                                         <strong>File Word có 400+ câu và định dạng lạ?</strong>
@@ -234,7 +222,7 @@
                     </div>
 
                     <!-- Live Preview Area -->
-                    <div id="importPreviewArea" class="preview-area hidden">
+                    <div id="importPreviewArea" class="preview-area">
                         <div class="preview-header">
                             <div>
                                 <h3 id="previewSummary">Đã nhận diện 0 câu hỏi</h3>
@@ -248,7 +236,7 @@
             </section>
 
             <!-- VIEW 3: DASHBOARD -->
-            <section id="view-dashboard" class="view" aria-hidden="true" inert>
+            <section id="view-dashboard" class="view">
                 <div class="section-header">
                     <div>
                         <h1>Thống kê ôn tập</h1>
@@ -278,27 +266,18 @@
             </section>
 
             <!-- VIEW 4: QUIZ RUNNER -->
-            <section id="view-quiz" class="view" aria-hidden="true" inert>
-                <!-- Rendered dynamically by quiz.js -->
-            </section>
+            <section id="view-quiz" class="view"></section>
         </main>
-
-        <nav class="nav-pills bottom-nav" aria-label="Điều hướng chính">
-            <button type="button" class="nav-pill active" data-view="decks" aria-current="page">Bộ đề</button>
-            <button type="button" class="nav-pill" data-view="import">Nạp đề</button>
-            <button type="button" class="nav-pill" data-view="dashboard">Thống kê</button>
-        </nav>
     </div>
 
-    <!-- Modal: Exam Config / Backup / Confirm -->
-    <div id="modalBackdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <!-- Modal -->
+    <div id="modalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-hidden="true">
         <div class="modal-card" id="modalContent"></div>
     </div>
 
     <!-- Toast -->
     <div id="toastContainer" class="toast-container" aria-live="polite"></div>
 
-    <!-- Libraries (Cached offline by Service Worker) -->
     <script src="https://cdn.jsdelivr.net/npm/mammoth@1.13.1/mammoth.browser.min.js" crossorigin="anonymous"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" crossorigin="anonymous"></script>
     <script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/auto-render.min.js"

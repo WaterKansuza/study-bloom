@@ -1,11 +1,10 @@
-const CACHE_NAME = 'study-bloom-v4';
+const CACHE_NAME = 'study-bloom-v2';
 
 const CORE_ASSETS = [
     './',
     './index.html',
     './manifest.json',
     './assets/icon.svg',
-    './assets/social-preview.svg',
     './css/style.css',
     './js/app.js',
     './js/db.js',
@@ -28,7 +27,6 @@ self.addEventListener('install', (event) => {
         const cache = await caches.open(CACHE_NAME);
         await cache.addAll(CORE_ASSETS);
 
-        // Tự động cache các file JSON mặc định được khai báo trong questJSON/index.json
         try {
             const res = await fetch('./questJSON/index.json');
             if (res.ok) {
@@ -36,11 +34,8 @@ self.addEventListener('install', (event) => {
                 const jsonUrls = list.map((item) => `./questJSON/${item.file}`);
                 await cache.addAll(jsonUrls);
             }
-        } catch (_) {
-            // Bỏ qua nếu chưa có mạng khi install
-        }
+        } catch (_) { }
 
-        // Cache CDN thư viện phục vụ đọc Word & Toán học offline
         await Promise.allSettled(
             CDN_ASSETS.map(async (url) => {
                 try {
@@ -68,20 +63,31 @@ self.addEventListener('fetch', (event) => {
 
     const url = new URL(request.url);
 
-    // Cache-first cho tài nguyên nội bộ & CDN (bao gồm font của KaTeX)
+    // App nội bộ: Network-First (luôn lấy bản mới trên GitHub khi có mạng, mất mạng lùi về Cache)
+    if (url.origin === self.location.origin) {
+        event.respondWith((async () => {
+            const cache = await caches.open(CACHE_NAME);
+            try {
+                const networkResponse = await fetch(request);
+                if (networkResponse && networkResponse.ok) {
+                    cache.put(request, networkResponse.clone());
+                }
+                return networkResponse;
+            } catch (_) {
+                const cached = await cache.match(request);
+                if (cached) return cached;
+                if (request.mode === 'navigate') return cache.match('./index.html');
+                return new Response('Offline', { status: 503 });
+            }
+        })());
+        return;
+    }
+
+    // CDN (KaTeX, Mammoth, Fonts): Cache-First để mở offline siêu nhanh
     event.respondWith((async () => {
         const cache = await caches.open(CACHE_NAME);
-        const cached = await cache.match(request, { ignoreSearch: false });
-        if (cached) {
-            // Stale-while-revalidate nhẹ cho file nội bộ khi có mạng
-            if (url.origin === self.location.origin) {
-                fetch(request).then((netResp) => {
-                    if (netResp && netResp.ok) cache.put(request, netResp.clone());
-                }).catch(() => { });
-            }
-            return cached;
-        }
-
+        const cached = await cache.match(request);
+        if (cached) return cached;
         try {
             const networkResponse = await fetch(request);
             if (networkResponse && networkResponse.ok) {
@@ -89,11 +95,7 @@ self.addEventListener('fetch', (event) => {
             }
             return networkResponse;
         } catch (_) {
-            // Fallback về trang chủ nếu điều hướng offline
-            if (request.mode === 'navigate') {
-                return cache.match('./index.html');
-            }
-            return new Response('Offline', { status: 503, statusText: 'Offline' });
+            return new Response('Offline', { status: 503 });
         }
     })());
 });

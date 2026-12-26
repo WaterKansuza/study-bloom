@@ -19,6 +19,8 @@ import { renderDashboard } from './dashboard.js';
 
 let decksCache = [];
 let pendingParsedQuestions = [];
+let currentViewName = 'decks';
+let viewSwitchTimer = null;
 
 const quiz = new QuizController(document.getElementById('view-quiz'), {
     onExit: async () => {
@@ -34,6 +36,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     setupOfflineIndicator();
     setupThemeToggle();
     setupNavigation();
+    setupPillObservers();
     setupImportHandlers();
     setupBackupModal();
 
@@ -55,52 +58,135 @@ function setupOfflineIndicator() {
     update();
 }
 
+// ---------- Apple Circular Ripple Dark/Light Toggle ----------
 function setupThemeToggle() {
     const btn = document.getElementById('themeToggle');
-    btn.addEventListener('click', () => {
-        const root = document.documentElement;
-        const current = root.getAttribute('data-theme') || 'dark';
+    if (!btn) return;
+    let isSwitching = false;
+
+    btn.addEventListener('click', (e) => {
+        if (isSwitching) return;
+        const current = document.documentElement.getAttribute('data-theme') || 'dark';
         const next = current === 'dark' ? 'light' : 'dark';
+
         const applyTheme = () => {
-            root.setAttribute('data-theme', next);
+            document.documentElement.setAttribute('data-theme', next);
             localStorage.setItem('sb_theme', next);
-            document.getElementById('metaThemeColor')?.setAttribute('content', next === 'dark' ? '#1F1E1B' : '#F5F4EF');
+            document.getElementById('metaThemeColor')?.setAttribute(
+                'content',
+                next === 'dark' ? '#1F1E1B' : '#F5F4EF'
+            );
         };
 
-        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
-            typeof document.startViewTransition !== 'function') {
+        const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (typeof document.startViewTransition !== 'function' || prefersReduced) {
+            document.documentElement.classList.add('theme-transitioning');
             applyTheme();
+            setTimeout(() => document.documentElement.classList.remove('theme-transitioning'), 450);
             return;
         }
 
+        isSwitching = true;
         const rect = btn.getBoundingClientRect();
-        const originX = rect.left + rect.width / 2;
-        const originY = rect.top + rect.height / 2;
-        const radius = Math.ceil(Math.max(
-            Math.hypot(originX, originY),
-            Math.hypot(window.innerWidth - originX, originY),
-            Math.hypot(originX, window.innerHeight - originY),
-            Math.hypot(window.innerWidth - originX, window.innerHeight - originY)
-        ));
+        const isPointer = e.detail !== 0 && typeof e.clientX === 'number';
+        const x = isPointer ? e.clientX : rect.left + rect.width / 2;
+        const y = isPointer ? e.clientY : rect.top + rect.height / 2;
+        const endRadius = Math.hypot(
+            Math.max(x, window.innerWidth - x),
+            Math.max(y, window.innerHeight - y)
+        );
 
-        root.style.setProperty('--theme-origin-x', `${originX}px`);
-        root.style.setProperty('--theme-origin-y', `${originY}px`);
-        root.style.setProperty('--theme-reveal-radius', `${radius}px`);
-        root.setAttribute('data-theme-transition', next === 'dark' ? 'to-dark' : 'to-light');
+        try {
+            document.documentElement.classList.add('vt-active');
+            const transition = document.startViewTransition(() => {
+                applyTheme();
+            });
 
-        const transition = document.startViewTransition(applyTheme);
-        const clearTransitionState = () => {
-            root.removeAttribute('data-theme-transition');
-            root.style.removeProperty('--theme-origin-x');
-            root.style.removeProperty('--theme-origin-y');
-            root.style.removeProperty('--theme-reveal-radius');
-        };
-        transition.finished.then(clearTransitionState, clearTransitionState);
+            transition.ready
+                .then(() => {
+                    document.documentElement.animate(
+                        {
+                            clipPath: [
+                                `circle(0px at ${x}px ${y}px)`,
+                                `circle(${endRadius}px at ${x}px ${y}px)`
+                            ]
+                        },
+                        {
+                            duration: 520,
+                            easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+                            pseudoElement: '::view-transition-new(root)'
+                        }
+                    );
+                })
+                .catch(() => { });
+
+            transition.finished.finally(() => {
+                document.documentElement.classList.remove('vt-active');
+                isSwitching = false;
+            });
+        } catch {
+            document.documentElement.classList.remove('vt-active');
+            applyTheme();
+            isSwitching = false;
+        }
     });
 }
 
+// ---------- Apple Sliding Pill Helpers ----------
+function movePillIndicator(indicator, targetBtn, instant = false) {
+    if (!indicator || !targetBtn || !targetBtn.offsetWidth) return;
+    if (instant) {
+        indicator.style.transition = 'none';
+    }
+    indicator.style.width = `${targetBtn.offsetWidth}px`;
+    indicator.style.transform = `translateX(${targetBtn.offsetLeft}px)`;
+    if (instant) {
+        void indicator.offsetWidth;
+        indicator.style.transition = '';
+    }
+}
+
+function syncMainNavIndicator(instant = false) {
+    const active = document.querySelector('#mainNavPills .nav-pill.active');
+    movePillIndicator(document.getElementById('mainNavIndicator'), active, instant);
+}
+
+function syncImportSegIndicator(instant = false) {
+    const active = document.querySelector('#importSegmentedControl .seg-btn.active');
+    movePillIndicator(document.getElementById('importSegIndicator'), active, instant);
+}
+
+function setupPillObservers() {
+    syncMainNavIndicator(true);
+    syncImportSegIndicator(true);
+
+    if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(() => {
+            syncMainNavIndicator(true);
+            syncImportSegIndicator(true);
+        });
+    }
+
+    window.addEventListener('resize', () => {
+        syncMainNavIndicator(true);
+        syncImportSegIndicator(true);
+    });
+
+    if (typeof ResizeObserver === 'function') {
+        const ro = new ResizeObserver(() => {
+            syncMainNavIndicator(true);
+            syncImportSegIndicator(true);
+        });
+        const nav = document.getElementById('mainNavPills');
+        const seg = document.getElementById('importSegmentedControl');
+        if (nav) ro.observe(nav);
+        if (seg) ro.observe(seg);
+    }
+}
+
+// ---------- Navigation & Smooth View Fade + Nâng Nhẹ ----------
 function setupNavigation() {
-    document.querySelectorAll('.nav-pill[data-view]').forEach((btn) => {
+    document.querySelectorAll('.nav-pill').forEach((btn) => {
         btn.addEventListener('click', () => switchView(btn.dataset.view));
     });
     document.getElementById('brandHome').addEventListener('click', (e) => {
@@ -112,28 +198,58 @@ function setupNavigation() {
 }
 
 function switchView(viewName) {
-    const targetView = document.getElementById(`view-${viewName}`);
-    if (!targetView) return;
+    if (viewName !== 'quiz') quiz.cleanup();
 
-    const isQuiz = viewName === 'quiz';
-    if (!isQuiz) quiz.cleanup();
+    document.body.classList.toggle('in-quiz', viewName === 'quiz');
 
-    document.querySelectorAll('.view').forEach((view) => {
-        const isActive = view === targetView;
-        view.classList.toggle('active', isActive);
-        view.inert = !isActive;
-        view.setAttribute('aria-hidden', String(!isActive));
+    document.querySelectorAll('.nav-pill').forEach((p) => {
+        p.classList.toggle('active', p.dataset.view === viewName);
     });
+    if (viewName !== 'quiz') {
+        syncMainNavIndicator(false);
+    }
 
-    document.querySelectorAll('.nav-pill[data-view]').forEach((button) => {
-        const isActive = !isQuiz && button.dataset.view === viewName;
-        button.classList.toggle('active', isActive);
-        if (isActive) button.setAttribute('aria-current', 'page');
-        else button.removeAttribute('aria-current');
-    });
+    if (viewName === currentViewName) {
+        if (viewName === 'dashboard') renderDashboard(decksCache);
+        return;
+    }
 
-    if (viewName === 'dashboard') {
-        renderDashboard(decksCache);
+    if (viewSwitchTimer) {
+        clearTimeout(viewSwitchTimer);
+        viewSwitchTimer = null;
+    }
+
+    const oldView = document.getElementById(`view-${currentViewName}`);
+    const newView = document.getElementById(`view-${viewName}`);
+    currentViewName = viewName;
+
+    const activateTarget = () => {
+        document.querySelectorAll('.view').forEach((v) => {
+            if (v !== newView) {
+                v.classList.remove('active', 'is-visible');
+            }
+        });
+        if (!newView) return;
+        newView.classList.add('active');
+        void newView.offsetWidth;
+        newView.classList.add('is-visible');
+
+        if (viewName === 'import') {
+            syncImportSegIndicator(true);
+        } else if (viewName === 'dashboard') {
+            renderDashboard(decksCache);
+        }
+    };
+
+    if (oldView && oldView !== newView) {
+        oldView.classList.remove('is-visible');
+        viewSwitchTimer = setTimeout(() => {
+            oldView.classList.remove('active');
+            activateTarget();
+            viewSwitchTimer = null;
+        }, 180);
+    } else {
+        activateTarget();
     }
 }
 
@@ -177,13 +293,13 @@ function renderDecksGrid() {
 
       <div class="deck-actions">
         <div class="deck-actions-row">
-          <button class="btn btn-primary btn-sm practice-btn">Ôn tập</button>
-          <button class="btn btn-secondary btn-sm exam-btn">Thi thử</button>
+          <button class="btn btn-primary btn-sm practice-btn" type="button">Ôn tập</button>
+          <button class="btn btn-secondary btn-sm exam-btn" type="button">Thi thử</button>
         </div>
-        ${wrongCount > 0 ? `<button class="btn btn-ghost btn-sm retry-wrong-btn">Làm lại ${wrongCount} câu sai</button>` : ''}
+        ${wrongCount > 0 ? `<button class="btn btn-ghost btn-sm retry-wrong-btn" type="button">Làm lại ${wrongCount} câu sai</button>` : ''}
         <div class="deck-footer-tools">
-          <button class="link-btn export-json-btn">Xuất JSON</button>
-          <button class="btn btn-danger-ghost btn-sm delete-deck-btn">Xóa bộ đề</button>
+          <button class="link-btn export-json-btn" type="button">Xuất JSON</button>
+          <button class="btn btn-danger-ghost btn-sm delete-deck-btn" type="button">Xóa bộ đề</button>
         </div>
       </div>
     `;
@@ -193,7 +309,7 @@ function renderDecksGrid() {
             quiz.start({ deck, mode: 'practice' });
         });
 
-        card.querySelector('.exam-btn').addEventListener('click', (event) => openExamModal(deck, event.currentTarget));
+        card.querySelector('.exam-btn').addEventListener('click', () => openExamModal(deck));
 
         const retryBtn = card.querySelector('.retry-wrong-btn');
         if (retryBtn) {
@@ -221,7 +337,7 @@ function renderDecksGrid() {
     });
 }
 
-function openExamModal(deck, trigger) {
+function openExamModal(deck) {
     const suggestedMins = Math.max(5, Math.ceil(deck.questions.length * 0.75));
     openModal(`
     <h3>Cài đặt Thi thử</h3>
@@ -231,10 +347,10 @@ function openExamModal(deck, trigger) {
       <input type="number" id="examMinutesInput" class="input" min="0" max="240" value="${suggestedMins}" />
     </div>
     <div style="display:flex; justify-content:flex-end; gap:8px;">
-      <button class="btn btn-ghost" id="closeModalBtn">Hủy</button>
-      <button class="btn btn-primary" id="startExamNowBtn">Bắt đầu thi</button>
+      <button class="btn btn-ghost" id="closeModalBtn" type="button">Hủy</button>
+      <button class="btn btn-primary" id="startExamNowBtn" type="button">Bắt đầu thi</button>
     </div>
-  `, trigger);
+  `);
 
     document.getElementById('closeModalBtn').onclick = closeModal;
     document.getElementById('startExamNowBtn').onclick = () => {
@@ -247,24 +363,48 @@ function openExamModal(deck, trigger) {
 
 // ---------- Import Handlers ----------
 function setupImportHandlers() {
-    // Segmented tabs
+    let importTabTimer = null;
+
     document.querySelectorAll('.seg-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
-            document.querySelectorAll('.seg-btn').forEach((b) => b.classList.remove('active'));
-            document.querySelectorAll('.import-panel').forEach((p) => p.classList.remove('active'));
-            btn.classList.add('active');
-            document.getElementById(`import-tab-${btn.dataset.importTab}`).classList.add('active');
+            const targetKey = btn.dataset.importTab;
+            const targetPanel = document.getElementById(`import-tab-${targetKey}`);
+            const activePanel = document.querySelector('.import-panel.active');
+
+            document.querySelectorAll('.seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+            syncImportSegIndicator(false);
+
+            if (activePanel === targetPanel) return;
+            if (importTabTimer) clearTimeout(importTabTimer);
+
+            const showTarget = () => {
+                document.querySelectorAll('.import-panel').forEach((p) => {
+                    if (p !== targetPanel) p.classList.remove('active', 'is-visible');
+                });
+                targetPanel.classList.add('active');
+                void targetPanel.offsetWidth;
+                targetPanel.classList.add('is-visible');
+            };
+
+            if (activePanel) {
+                activePanel.classList.remove('is-visible');
+                importTabTimer = setTimeout(() => {
+                    activePanel.classList.remove('active');
+                    showTarget();
+                }, 160);
+            } else {
+                showTarget();
+            }
         });
     });
 
-    // Preset toggle advanced regex
+    // Smooth Accordion cho Custom Regex
     const presetSelect = document.getElementById('presetSelect');
     const advBox = document.getElementById('advancedRegexBox');
     presetSelect.addEventListener('change', () => {
-        advBox.classList.toggle('hidden', presetSelect.value !== 'custom-regex');
+        advBox.classList.toggle('is-open', presetSelect.value === 'custom-regex');
     });
 
-    // Copy AI Regex Prompt
     document.getElementById('copyAiPromptBtn').addEventListener('click', async () => {
         const raw = document.getElementById('rawTextInput').value;
         const prompt = buildAiRegexPrompt(raw);
@@ -276,7 +416,6 @@ function setupImportHandlers() {
         }
     });
 
-    // Word dropzone
     setupDropzone('wordDropzone', 'wordFileInput', async (file) => {
         try {
             if (!document.getElementById('deckTitleInput').value.trim()) {
@@ -295,7 +434,6 @@ function setupImportHandlers() {
         }
     });
 
-    // JSON dropzone
     setupDropzone('jsonDropzone', 'jsonFileInput', async (file) => {
         if (!document.getElementById('deckTitleInput').value.trim()) {
             document.getElementById('deckTitleInput').value = file.name.replace(/\.json$/i, '');
@@ -304,7 +442,6 @@ function setupImportHandlers() {
         showToast('Đã tải nội dung JSON.');
     });
 
-    // Sample buttons
     document.getElementById('loadSampleWordBtn').addEventListener('click', () => {
         document.getElementById('rawTextInput').value =
             `Câu 1: Máy tính điện tử là gì?
@@ -337,7 +474,6 @@ ANSWER: B`;
         ], null, 2);
     });
 
-    // Parse Word / Regex
     document.getElementById('parseWordBtn').addEventListener('click', () => {
         const text = document.getElementById('rawTextInput').value;
         const mode = presetSelect.value;
@@ -352,7 +488,6 @@ ANSWER: B`;
         showImportPreview(res);
     });
 
-    // Parse JSON
     document.getElementById('parseJsonBtn').addEventListener('click', () => {
         try {
             const res = parseJsonDeck(document.getElementById('jsonTextInput').value);
@@ -365,7 +500,6 @@ ANSWER: B`;
         }
     });
 
-    // Save deck
     document.getElementById('saveDeckBtn').addEventListener('click', async () => {
         if (!pendingParsedQuestions.length) {
             showToast('Chưa có câu hỏi hợp lệ để lưu.');
@@ -378,7 +512,7 @@ ANSWER: B`;
         document.getElementById('deckTitleInput').value = '';
         document.getElementById('rawTextInput').value = '';
         document.getElementById('jsonTextInput').value = '';
-        document.getElementById('importPreviewArea').classList.add('hidden');
+        document.getElementById('importPreviewArea').classList.remove('is-open');
 
         await refreshDecks();
         showToast(`Đã lưu "${title}"!`);
@@ -393,7 +527,7 @@ function showImportPreview({ questions, warnings }) {
     const warnEl = document.getElementById('previewWarning');
     const listEl = document.getElementById('previewList');
 
-    area.classList.remove('hidden');
+    area.classList.add('is-open');
     summary.textContent = `Đã nhận diện ${questions.length} câu hỏi hợp lệ`;
 
     if (warnings && warnings.length) {
@@ -441,22 +575,22 @@ function setupDropzone(zoneId, inputId, onFile) {
 
 // ---------- Backup & Restore Modal ----------
 function setupBackupModal() {
-    document.getElementById('backupBtn').addEventListener('click', (event) => {
+    document.getElementById('backupBtn').addEventListener('click', () => {
         openModal(`
       <h3>Sao lưu & Đồng bộ Offline</h3>
       <p class="subtitle">Chuyển toàn bộ bộ đề và lịch sử điểm số giữa máy tính Windows và điện thoại.</p>
       <div style="display:flex; flex-direction:column; gap:10px;">
-        <button class="btn btn-primary" id="exportBackupBtn">Tải xuống file sao lưu (.json)</button>
+        <button class="btn btn-primary" id="exportBackupBtn" type="button">Tải xuống file sao lưu (.json)</button>
         <label class="btn btn-secondary" style="cursor:pointer;">
           Khôi phục từ file sao lưu
           <input type="file" id="importBackupInput" accept=".json" hidden />
         </label>
-        <button class="btn btn-ghost" id="restoreDefaultsBtn">Khôi phục các bộ đề mặc định (questJSON)</button>
+        <button class="btn btn-ghost" id="restoreDefaultsBtn" type="button">Khôi phục các bộ đề mặc định (questJSON)</button>
       </div>
       <div style="display:flex; justify-content:flex-end;">
-        <button class="btn btn-ghost btn-sm" id="closeModalBtn">Đóng</button>
+        <button class="btn btn-ghost btn-sm" id="closeModalBtn" type="button">Đóng</button>
       </div>
-    `, event.currentTarget);
+    `);
 
         document.getElementById('closeModalBtn').onclick = closeModal;
 
@@ -488,23 +622,21 @@ function setupBackupModal() {
     });
 }
 
-// ---------- Helpers ----------
-function openModal(html, trigger = document.activeElement) {
+// ---------- Smooth Modal & Toast Helpers ----------
+function openModal(html) {
     const backdrop = document.getElementById('modalBackdrop');
     const content = document.getElementById('modalContent');
     content.innerHTML = html;
-    backdrop.classList.remove('hidden');
-    if (trigger instanceof HTMLElement) {
-        const triggerRect = trigger.getBoundingClientRect();
-        const modalRect = content.getBoundingClientRect();
-        content.style.setProperty('--modal-origin-x', `${triggerRect.left + triggerRect.width / 2 - modalRect.left}px`);
-        content.style.setProperty('--modal-origin-y', `${triggerRect.top + triggerRect.height / 2 - modalRect.top}px`);
-    }
+    backdrop.setAttribute('aria-hidden', 'false');
+    void backdrop.offsetWidth;
+    backdrop.classList.add('open');
     backdrop.onclick = (e) => { if (e.target === backdrop) closeModal(); };
 }
 
 function closeModal() {
-    document.getElementById('modalBackdrop').classList.add('hidden');
+    const backdrop = document.getElementById('modalBackdrop');
+    backdrop.classList.remove('open');
+    backdrop.setAttribute('aria-hidden', 'true');
 }
 
 function showToast(msg) {
@@ -513,7 +645,12 @@ function showToast(msg) {
     toast.className = 'toast';
     toast.textContent = msg;
     container.appendChild(toast);
-    setTimeout(() => toast.remove(), 3200);
+
+    requestAnimationFrame(() => toast.classList.add('show'));
+    setTimeout(() => {
+        toast.classList.remove('show');
+        setTimeout(() => toast.remove(), 320);
+    }, 2900);
 }
 
 function downloadFile(filename, content) {
