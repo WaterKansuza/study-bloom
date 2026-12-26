@@ -1,10 +1,11 @@
-const CACHE_NAME = 'study-bloom-v1';
+const CACHE_NAME = 'study-bloom-v3';
 
 const CORE_ASSETS = [
     './',
     './index.html',
     './manifest.json',
     './assets/icon.svg',
+    './assets/social-preview.svg',
     './css/style.css',
     './js/app.js',
     './js/db.js',

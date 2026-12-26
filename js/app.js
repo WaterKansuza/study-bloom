@@ -19,6 +19,9 @@ import { renderDashboard } from './dashboard.js';
 
 let decksCache = [];
 let pendingParsedQuestions = [];
+const PRIMARY_VIEW_NAMES = ['decks', 'import', 'dashboard'];
+let activePrimaryViewIndex = 0;
+let swipeStart = null;
 
 const quiz = new QuizController(document.getElementById('view-quiz'), {
     onExit: async () => {
@@ -33,7 +36,9 @@ document.addEventListener('DOMContentLoaded', async () => {
     registerServiceWorker();
     setupOfflineIndicator();
     setupThemeToggle();
+    setupPrimaryViewTrack();
     setupNavigation();
+    setupSwipeNavigation();
     setupImportHandlers();
     setupBackupModal();
 
@@ -58,16 +63,49 @@ function setupOfflineIndicator() {
 function setupThemeToggle() {
     const btn = document.getElementById('themeToggle');
     btn.addEventListener('click', () => {
-        const current = document.documentElement.getAttribute('data-theme') || 'dark';
+        const root = document.documentElement;
+        const current = root.getAttribute('data-theme') || 'dark';
         const next = current === 'dark' ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', next);
-        localStorage.setItem('sb_theme', next);
-        document.getElementById('metaThemeColor')?.setAttribute('content', next === 'dark' ? '#1F1E1B' : '#F5F4EF');
+        const applyTheme = () => {
+            root.setAttribute('data-theme', next);
+            localStorage.setItem('sb_theme', next);
+            document.getElementById('metaThemeColor')?.setAttribute('content', next === 'dark' ? '#1F1E1B' : '#F5F4EF');
+        };
+
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+            typeof document.startViewTransition !== 'function') {
+            applyTheme();
+            return;
+        }
+
+        const rect = btn.getBoundingClientRect();
+        const originX = rect.left + rect.width / 2;
+        const originY = rect.top + rect.height / 2;
+        const radius = Math.ceil(Math.max(
+            Math.hypot(originX, originY),
+            Math.hypot(window.innerWidth - originX, originY),
+            Math.hypot(originX, window.innerHeight - originY),
+            Math.hypot(window.innerWidth - originX, window.innerHeight - originY)
+        ));
+
+        root.style.setProperty('--theme-origin-x', `${originX}px`);
+        root.style.setProperty('--theme-origin-y', `${originY}px`);
+        root.style.setProperty('--theme-reveal-radius', `${radius}px`);
+        root.setAttribute('data-theme-transition', next === 'dark' ? 'to-dark' : 'to-light');
+
+        const transition = document.startViewTransition(applyTheme);
+        const clearTransitionState = () => {
+            root.removeAttribute('data-theme-transition');
+            root.style.removeProperty('--theme-origin-x');
+            root.style.removeProperty('--theme-origin-y');
+            root.style.removeProperty('--theme-reveal-radius');
+        };
+        transition.finished.then(clearTransitionState, clearTransitionState);
     });
 }
 
 function setupNavigation() {
-    document.querySelectorAll('.nav-pill').forEach((btn) => {
+    document.querySelectorAll('.nav-pill[data-view]').forEach((btn) => {
         btn.addEventListener('click', () => switchView(btn.dataset.view));
     });
     document.getElementById('brandHome').addEventListener('click', (e) => {
@@ -78,18 +116,102 @@ function setupNavigation() {
     document.getElementById('goImportBtn').addEventListener('click', () => switchView('import'));
 }
 
+function setupPrimaryViewTrack() {
+    const views = document.querySelectorAll('.primary-view');
+    if ('ResizeObserver' in window) {
+        const observer = new ResizeObserver(updateActiveViewHeight);
+        views.forEach((view) => observer.observe(view));
+    } else {
+        window.addEventListener('resize', updateActiveViewHeight);
+    }
+
+    syncPrimaryViewTrack();
+}
+
+function syncPrimaryViewTrack() {
+    const track = document.getElementById('primaryViewsTrack');
+    track.style.setProperty('--track-offset', `${-activePrimaryViewIndex * 100 / PRIMARY_VIEW_NAMES.length}%`);
+    requestAnimationFrame(updateActiveViewHeight);
+}
+
+function updateActiveViewHeight() {
+    const viewport = document.getElementById('primaryViewsViewport');
+    if (viewport.classList.contains('hidden')) return;
+
+    const activeView = document.getElementById(`view-${PRIMARY_VIEW_NAMES[activePrimaryViewIndex]}`);
+    viewport.style.height = `${Math.ceil(activeView.getBoundingClientRect().height)}px`;
+}
+
+function setupSwipeNavigation() {
+    const viewport = document.getElementById('primaryViewsViewport');
+    viewport.addEventListener('pointerdown', (event) => {
+        if (event.pointerType !== 'touch' || !event.isPrimary || isSwipeExcluded(event.target)) return;
+        swipeStart = {
+            x: event.clientX,
+            y: event.clientY,
+            pointerId: event.pointerId,
+            viewIndex: activePrimaryViewIndex
+        };
+    }, { passive: true });
+
+    window.addEventListener('pointerup', (event) => {
+        const start = swipeStart;
+        swipeStart = null;
+        if (!start || event.pointerId !== start.pointerId || isSwipeExcluded(event.target)) return;
+
+        const selection = window.getSelection();
+        if (selection && !selection.isCollapsed) return;
+
+        const deltaX = event.clientX - start.x;
+        const deltaY = event.clientY - start.y;
+        if (Math.abs(deltaX) < 56 || Math.abs(deltaX) < Math.abs(deltaY) * 1.25) return;
+
+        const nextIndex = start.viewIndex + (deltaX < 0 ? 1 : -1);
+        if (nextIndex >= 0 && nextIndex < PRIMARY_VIEW_NAMES.length) {
+            switchView(PRIMARY_VIEW_NAMES[nextIndex]);
+        }
+    }, { passive: true });
+
+    window.addEventListener('pointercancel', () => { swipeStart = null; }, { passive: true });
+}
+
+function isSwipeExcluded(target) {
+    return target instanceof Element && Boolean(target.closest(
+        'button, a, input, textarea, select, label, [contenteditable="true"], ' +
+        '.upload-dropzone, .table-scroll, .stats-table-wrap, .preview-list, [data-no-swipe]'
+    ));
+}
+
 function switchView(viewName) {
-    if (viewName !== 'quiz') quiz.cleanup();
+    const isQuiz = viewName === 'quiz';
+    const nextIndex = PRIMARY_VIEW_NAMES.indexOf(viewName);
+    if (!isQuiz && nextIndex === -1) return;
+    if (!isQuiz) quiz.cleanup();
 
-    document.querySelectorAll('.view').forEach((v) => v.classList.remove('active'));
-    document.getElementById(`view-${viewName}`)?.classList.add('active');
+    if (!isQuiz) activePrimaryViewIndex = nextIndex;
+    document.getElementById('primaryViewsViewport').classList.toggle('hidden', isQuiz);
+    document.getElementById('view-quiz').classList.toggle('active', isQuiz);
+    document.getElementById('view-quiz').inert = !isQuiz;
+    document.getElementById('view-quiz').setAttribute('aria-hidden', String(!isQuiz));
 
-    document.querySelectorAll('.nav-pill').forEach((p) => {
-        p.classList.toggle('active', p.dataset.view === viewName);
+    document.querySelectorAll('.primary-view').forEach((view, index) => {
+        const isActive = !isQuiz && index === activePrimaryViewIndex;
+        view.classList.toggle('active', isActive);
+        view.inert = !isActive;
+        view.setAttribute('aria-hidden', String(!isActive));
     });
 
+    document.querySelectorAll('.nav-pill[data-view]').forEach((button) => {
+        const isActive = !isQuiz && button.dataset.view === viewName;
+        button.classList.toggle('active', isActive);
+        if (isActive) button.setAttribute('aria-current', 'page');
+        else button.removeAttribute('aria-current');
+    });
+
+    syncPrimaryViewTrack();
     if (viewName === 'dashboard') {
         renderDashboard(decksCache);
+        requestAnimationFrame(updateActiveViewHeight);
     }
 }
 
@@ -149,7 +271,7 @@ function renderDecksGrid() {
             quiz.start({ deck, mode: 'practice' });
         });
 
-        card.querySelector('.exam-btn').addEventListener('click', () => openExamModal(deck));
+        card.querySelector('.exam-btn').addEventListener('click', (event) => openExamModal(deck, event.currentTarget));
 
         const retryBtn = card.querySelector('.retry-wrong-btn');
         if (retryBtn) {
@@ -177,7 +299,7 @@ function renderDecksGrid() {
     });
 }
 
-function openExamModal(deck) {
+function openExamModal(deck, trigger) {
     const suggestedMins = Math.max(5, Math.ceil(deck.questions.length * 0.75));
     openModal(`
     <h3>Cài đặt Thi thử</h3>
@@ -190,7 +312,7 @@ function openExamModal(deck) {
       <button class="btn btn-ghost" id="closeModalBtn">Hủy</button>
       <button class="btn btn-primary" id="startExamNowBtn">Bắt đầu thi</button>
     </div>
-  `);
+  `, trigger);
 
     document.getElementById('closeModalBtn').onclick = closeModal;
     document.getElementById('startExamNowBtn').onclick = () => {
@@ -397,7 +519,7 @@ function setupDropzone(zoneId, inputId, onFile) {
 
 // ---------- Backup & Restore Modal ----------
 function setupBackupModal() {
-    document.getElementById('backupBtn').addEventListener('click', () => {
+    document.getElementById('backupBtn').addEventListener('click', (event) => {
         openModal(`
       <h3>Sao lưu & Đồng bộ Offline</h3>
       <p class="subtitle">Chuyển toàn bộ bộ đề và lịch sử điểm số giữa máy tính Windows và điện thoại.</p>
@@ -412,7 +534,7 @@ function setupBackupModal() {
       <div style="display:flex; justify-content:flex-end;">
         <button class="btn btn-ghost btn-sm" id="closeModalBtn">Đóng</button>
       </div>
-    `);
+    `, event.currentTarget);
 
         document.getElementById('closeModalBtn').onclick = closeModal;
 
@@ -445,11 +567,17 @@ function setupBackupModal() {
 }
 
 // ---------- Helpers ----------
-function openModal(html) {
+function openModal(html, trigger = document.activeElement) {
     const backdrop = document.getElementById('modalBackdrop');
     const content = document.getElementById('modalContent');
     content.innerHTML = html;
     backdrop.classList.remove('hidden');
+    if (trigger instanceof HTMLElement) {
+        const triggerRect = trigger.getBoundingClientRect();
+        const modalRect = content.getBoundingClientRect();
+        content.style.setProperty('--modal-origin-x', `${triggerRect.left + triggerRect.width / 2 - modalRect.left}px`);
+        content.style.setProperty('--modal-origin-y', `${triggerRect.top + triggerRect.height / 2 - modalRect.top}px`);
+    }
     backdrop.onclick = (e) => { if (e.target === backdrop) closeModal(); };
 }
 

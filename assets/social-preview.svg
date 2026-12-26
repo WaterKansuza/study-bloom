@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" rx="36" fill="#1F1E1B"/>
+  <circle cx="1020" cy="94" r="205" fill="#D97757" fill-opacity=".08"/>
+  <circle cx="140" cy="580" r="240" fill="#D97757" fill-opacity=".06"/>
+  <rect x="76" y="72" width="52" height="52" rx="17" fill="#D97757" fill-opacity=".18"/>
+  <path d="M102 82C102 91 109 98 118 98C109 98 102 105 102 114C102 105 95 98 86 98C95 98 102 91 102 82Z" fill="#E38566"/>
+  <text x="146" y="109" fill="#F2F0EA" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700">Study Bloom</text>
+  <text x="76" y="248" fill="#F2F0EA" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="700" letter-spacing="-2">Ôn tập, thật nhẹ nhàng.</text>
+  <text x="80" y="302" fill="#A19D93" font-family="Arial, Helvetica, sans-serif" font-size="27">Bộ đề của bạn, luôn sẵn sàng — kể cả khi offline.</text>
+  <rect x="76" y="366" width="1048" height="184" rx="24" fill="#2A2925" stroke="#3E3C36" stroke-width="2"/>
+  <rect x="104" y="394" width="52" height="52" rx="18" fill="#D97757"/>
+  <path d="M130 406V434M116 420H144" stroke="#FAF9F5" stroke-width="3" stroke-linecap="round"/>
+  <text x="180" y="417" fill="#F2F0EA" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Kiến trúc máy tính</text>
+  <text x="180" y="448" fill="#A19D93" font-family="Arial, Helvetica, sans-serif" font-size="18">48 câu · Hoàn thành 3 lần</text>
+  <rect x="103" y="476" width="466" height="48" rx="24" fill="#D97757"/>
+  <text x="336" y="507" text-anchor="middle" fill="#FAF9F5" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Ôn tập</text>
+  <rect x="587" y="476" width="506" height="48" rx="24" fill="#34322D" stroke="#3E3C36" stroke-width="2"/>
+  <text x="840" y="507" text-anchor="middle" fill="#F2F0EA" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">Thi thử</text>
+</svg>
