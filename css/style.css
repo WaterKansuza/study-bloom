@@ -257,54 +257,24 @@ select:focus-visible {
     flex: 1;
 }
 
-.primary-views-viewport {
-    width: 100%;
-    min-width: 0;
-    overflow: hidden;
-    touch-action: pan-y;
-    transition: height 220ms var(--ease-move);
-}
-
-.primary-views-track {
-    display: flex;
-    align-items: flex-start;
-    width: 300%;
-    transform: translateX(var(--track-offset, 0%));
-    transition: transform 240ms var(--ease-move);
-    will-change: transform;
-}
-
-.primary-view {
-    display: block;
-    flex: 0 0 33.333333%;
-    width: 33.333333%;
-    min-width: 0;
-}
-
 .view {
     display: none;
 }
 
-.view.primary-view {
+.view.active {
     display: block;
-}
-
-.view.active:not(.primary-view) {
-    display: block;
-    animation: view-enter 220ms var(--ease-enter) both;
-    will-change: transform;
+    animation: view-enter 180ms var(--ease-enter) both;
+    will-change: opacity, filter;
 }
 
 @keyframes view-enter {
     from {
         opacity: 0;
-        transform: translateY(8px) scale(0.95);
         filter: blur(2px);
     }
 
     to {
         opacity: 1;
-        transform: translateY(0) scale(1);
         filter: blur(0);
     }
 }
