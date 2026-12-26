@@ -44,14 +44,6 @@
                     <span class="brand-name">Study Bloom</span>
                 </a>
 
-                <!-- Apple Sliding Pill Nav (Trên Desktop ở giữa, trên Mobile nổi ở đáy) -->
-                <nav class="nav-pills" id="mainNavPills" aria-label="Điều hướng chính">
-                    <span class="nav-indicator" id="mainNavIndicator" aria-hidden="true"></span>
-                    <button class="nav-pill active" data-view="decks" type="button">Bộ đề</button>
-                    <button class="nav-pill" data-view="import" type="button">Nạp đề</button>
-                    <button class="nav-pill" data-view="dashboard" type="button">Thống kê</button>
-                </nav>
-
                 <div class="topbar-actions">
                     <span id="offlineBadge" class="offline-badge hidden" title="Đang chạy không cần mạng">Offline</span>
                     <button id="backupBtn" class="icon-btn" type="button" title="Sao lưu / Khôi phục dữ liệu"
@@ -85,6 +77,14 @@
                 </div>
             </div>
         </header>
+
+        <!-- Đưa ra ngoài header để position: fixed bám đúng mép dưới màn hình iPhone/Android -->
+        <nav class="nav-pills" id="mainNavPills" aria-label="Điều hướng chính">
+            <span class="nav-indicator" id="mainNavIndicator" aria-hidden="true"></span>
+            <button class="nav-pill active" data-view="decks" type="button">Bộ đề</button>
+            <button class="nav-pill" data-view="import" type="button">Nạp đề</button>
+            <button class="nav-pill" data-view="dashboard" type="button">Thống kê</button>
+        </nav>
 
         <!-- Main Content -->
         <main class="main-container">

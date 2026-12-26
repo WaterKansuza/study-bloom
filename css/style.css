@@ -150,6 +150,7 @@ body {
     max-width: 980px;
     margin: 0 auto;
     padding: 12px 20px;
+    min-height: 62px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -173,8 +174,13 @@ body {
 }
 
 /* ---------- Apple Sliding Pill Nav ---------- */
+/* Desktop: Cố định gọn gàng ngay chính giữa thanh Topbar */
 .nav-pills {
-    position: relative;
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 45;
     display: inline-flex;
     align-items: center;
     background: var(--surface);
@@ -1310,19 +1316,18 @@ label {
 }
 
 /* ---------- Mobile: Floating Bottom Bar kiểu iPhone ---------- */
-@media (max-width: 640px) {
+@media (max-width: 680px) {
     .topbar-inner {
         padding: 10px 14px;
+        min-height: 58px;
     }
 
     .nav-pills {
-        position: fixed;
-        left: 50%;
+        top: auto;
         bottom: calc(14px + env(safe-area-inset-bottom, 0px));
-        transform: translateX(-50%);
         z-index: 60;
         padding: 5px;
-        background: color-mix(in srgb, var(--surface) 76%, transparent);
+        background: color-mix(in srgb, var(--surface) 78%, transparent);
         backdrop-filter: blur(22px) saturate(180%);
         -webkit-backdrop-filter: blur(22px) saturate(180%);
         border: 1px solid color-mix(in srgb, var(--border) 85%, rgba(255, 255, 255, 0.08));
@@ -1340,7 +1345,6 @@ label {
         font-size: 0.86rem;
     }
 
-    /* Ẩn thanh nổi mượt mà khi vào làm bài để không che nút Câu tiếp theo */
     body.in-quiz .nav-pills {
         transform: translate(-50%, 110px);
         opacity: 0;

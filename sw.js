@@ -1,4 +1,4 @@
-const CACHE_NAME = 'study-bloom-v2';
+const CACHE_NAME = 'study-bloom-v3';
 
 const CORE_ASSETS = [
     './',

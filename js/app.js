@@ -45,9 +45,20 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
 
 function registerServiceWorker() {
-    if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register('./sw.js').catch(() => { });
-    }
+    if (!('serviceWorker' in navigator)) return;
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    let reloaded = false;
+
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (hadController && !reloaded) {
+            reloaded = true;
+            window.location.reload();
+        }
+    });
+
+    navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' })
+        .then((reg) => reg.update().catch(() => { }))
+        .catch(() => { });
 }
 
 function setupOfflineIndicator() {
@@ -134,7 +145,12 @@ function setupThemeToggle() {
 
 // ---------- Apple Sliding Pill Helpers ----------
 function movePillIndicator(indicator, targetBtn, instant = false) {
-    if (!indicator || !targetBtn || !targetBtn.offsetWidth) return;
+    if (!indicator) return;
+    if (!targetBtn || !targetBtn.offsetWidth) {
+        indicator.style.opacity = '0';
+        return;
+    }
+    indicator.style.opacity = '1';
     if (instant) {
         indicator.style.transition = 'none';
     }
@@ -586,6 +602,7 @@ function setupBackupModal() {
           <input type="file" id="importBackupInput" accept=".json" hidden />
         </label>
         <button class="btn btn-ghost" id="restoreDefaultsBtn" type="button">Khôi phục các bộ đề mặc định (questJSON)</button>
+        <button class="btn btn-ghost" id="forceRefreshCacheBtn" type="button">Làm mới giao diện (Xóa cache cũ)</button>
       </div>
       <div style="display:flex; justify-content:flex-end;">
         <button class="btn btn-ghost btn-sm" id="closeModalBtn" type="button">Đóng</button>
@@ -618,6 +635,20 @@ function setupBackupModal() {
             await refreshDecks();
             closeModal();
             showToast(added ? `Đã khôi phục ${added} bộ đề mặc định.` : 'Các bộ đề mặc định đều đã có sẵn.');
+        };
+
+        document.getElementById('forceRefreshCacheBtn').onclick = async () => {
+            try {
+                if ('caches' in window) {
+                    const keys = await caches.keys();
+                    await Promise.all(keys.map((k) => caches.delete(k)));
+                }
+                if ('serviceWorker' in navigator) {
+                    const regs = await navigator.serviceWorker.getRegistrations();
+                    await Promise.all(regs.map((r) => r.update()));
+                }
+            } catch (_) { }
+            window.location.reload();
         };
     });
 }
